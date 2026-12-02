@@ -1,0 +1,30 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/06553861000183/compras/2026/66/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06553861000183/compras/2026/66/arquivos/2",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "statusAtivo": true,
+        "cnpj": "06553861000183",
+        "anoCompra": 2026,
+        "sequencialCompra": 66,
+        "dataPublicacaoPncp": "2026-10-23T13:35:12",
+        "sequencialDocumento": 2,
+        "titulo": "05. ETP 981167_000140_2026.pdf",
+        "tipoDocumentoId": 7
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/06553861000183/compras/2026/66/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06553861000183/compras/2026/66/arquivos/3",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "cnpj": "06553861000183",
+        "anoCompra": 2026,
+        "sequencialCompra": 66,
+        "dataPublicacaoPncp": "2026-10-27T10:51:27",
+        "sequencialDocumento": 3,
+        "titulo": "16. EDITAL. PE - LOCACAO DE OXIGENIO.pdf",
+        "tipoDocumentoId": 2
+    }
+]

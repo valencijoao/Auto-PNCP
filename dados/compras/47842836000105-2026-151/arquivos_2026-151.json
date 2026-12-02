@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/47842836000105/compras/2026/151/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/47842836000105/compras/2026/151/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-14T09:53:32",
+        "cnpj": "47842836000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 151,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL E ANEXOS - PREGAO 70.2026.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 198478.74,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "22078679000174-1-000043/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15303205003452026",
+    "linkProcessoEletronico": "https://sei.ufla.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?mxtoRlaLl-lylkH7LV_fNR0iSNsnfae0bHfi8oAjydUNHtmKfzA0myj8UdYgbcV1PdDSp9vqNmfnE6pE_S96chFIherNO9KKxpAxAPlHuUH7TFxa9LsmOuU8KClGkMIS",
+    "anoCompra": 2026,
+    "sequencialCompra": 43,
+    "numeroCompra": "345",
+    "processo": "23090.011716/2026-13",
+    "orgaoEntidade": {
+        "cnpj": "22078679000174",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DE LAVRAS",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Lavras",
+        "codigoUnidade": "153032",
+        "nomeUnidade": "UNIVERSIDADE FEDERAL DE LAVRAS/MEC/MG",
+        "codigoIbge": "3138203"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de gases engarrafados em regime de comodato e materiais laboratoriais conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-06T04:00:26"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-06T04:00:24",
+    "dataAberturaProposta": "2026-10-06T08:00:00",
+    "dataEncerramentoProposta": "2026-10-23T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-06T04:00:24",
+    "dataAtualizacao": "2026-10-06T04:00:24",
+    "dataAtualizacaoGlobal": "2026-10-06T04:09:29",
+    "usuarioNome": "Compras.gov.br"
+}

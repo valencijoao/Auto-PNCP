@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-03T14:44:35",
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "06903553000130",
+        "compraAno": 2026,
+        "compraSequencial": 56,
+        "itemResultadoNumero": null,
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "STARTGOV SOLUCOES EM TECNOLOGIA LTDA",
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-03T14:44:40",
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "06903553000130",
+        "compraAno": 2026,
+        "compraSequencial": 56,
+        "itemResultadoNumero": null,
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "EDITAL_PE_024_2026_INSUMOS_HOSPITALARES_OK_assinado.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "STARTGOV SOLUCOES EM TECNOLOGIA LTDA",
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

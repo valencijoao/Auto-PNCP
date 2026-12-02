@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/06170517000105/compras/2026/146/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06170517000105/compras/2026/146/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "06170517000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 146,
+        "dataPublicacaoPncp": "2026-10-29T04:00:17",
+        "sequencialDocumento": 1,
+        "titulo": "Termo de Referencia - Anexo I.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/06170517000105/compras/2026/146/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06170517000105/compras/2026/146/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "06170517000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 146,
+        "dataPublicacaoPncp": "2026-10-29T04:01:10",
+        "sequencialDocumento": 3,
+        "titulo": "SEI_TRE-RJ - 5210704 - IE - estudos preliminares - contratacoes VEICULO.pdf",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "tipoDocumentoId": 7
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/06170517000105/compras/2026/146/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06170517000105/compras/2026/146/arquivos/4",
+        "statusAtivo": true,
+        "cnpj": "06170517000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 146,
+        "dataPublicacaoPncp": "2026-10-29T04:01:17",
+        "sequencialDocumento": 4,
+        "titulo": "Quadro Estimativo de Precos_Anexo II.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/06170517000105/compras/2026/146/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06170517000105/compras/2026/146/arquivos/5",
+        "statusAtivo": true,
+        "cnpj": "06170517000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 146,
+        "dataPublicacaoPncp": "2026-11-03T06:56:03",
+        "sequencialDocumento": 5,
+        "titulo": "1. Edital.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

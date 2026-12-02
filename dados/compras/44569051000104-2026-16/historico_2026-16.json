@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-13T09:37:30",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraAno": 2026,
+        "compraSequencial": 16,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "44569051000104",
+        "usuarioNome": "Fiorilli Software",
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-13T09:37:31",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Edital_-_Eletronico_Oxigenio_2026-2027.pdf.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraAno": 2026,
+        "compraSequencial": 16,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "44569051000104",
+        "usuarioNome": "Fiorilli Software",
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

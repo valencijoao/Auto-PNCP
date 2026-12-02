@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/45132495000140/compras/2026/611/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45132495000140/compras/2026/611/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-28T13:33:49",
+        "cnpj": "45132495000140",
+        "anoCompra": 2026,
+        "sequencialCompra": 611,
+        "sequencialDocumento": 1,
+        "titulo": "\"edital.190-26-pre-139-26-kit.lanche.eleitorial.pdf\"",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

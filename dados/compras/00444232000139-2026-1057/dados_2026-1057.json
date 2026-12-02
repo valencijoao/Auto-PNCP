@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "00444232000139-1-001057/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16800505001772026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 1057,
+    "numeroCompra": "177",
+    "processo": "2026PR000062",
+    "orgaoEntidade": {
+        "cnpj": "00444232000139",
+        "razaoSocial": "INDUSTRIA DE MATERIAL BELICO DO BRASIL IMBEL",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "codigoUnidade": "168005",
+        "nomeUnidade": "INDUSTRIA DE MATERIAL BELICO DO BRASIL/FI",
+        "ufSigla": "MG",
+        "municipioNome": "Itajubá",
+        "codigoIbge": "3132404"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;",
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "codigo": 113
+    },
+    "objetoCompra": "GÁS NITROGÊNIO (GRANEL)",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-03T04:00:08"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-03T04:00:08",
+    "dataAberturaProposta": "2026-09-15T08:00:00",
+    "dataEncerramentoProposta": "2026-09-22T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-03T04:00:08",
+    "dataAtualizacao": "2026-09-15T04:04:08",
+    "dataAtualizacaoGlobal": "2026-09-15T04:04:08",
+    "usuarioNome": "Compras.gov.br"
+}

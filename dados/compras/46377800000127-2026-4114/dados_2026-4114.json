@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 14900.42,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46377800000127-1-004114/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=18018706000332026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=141694349",
+    "anoCompra": 2026,
+    "sequencialCompra": 4114,
+    "numeroCompra": "33",
+    "processo": "20260465971",
+    "orgaoEntidade": {
+        "cnpj": "46377800000127",
+        "poderId": "E",
+        "esferaId": "E",
+        "razaoSocial": "SAO PAULO SECRETARIA DA SEGURANCA PUBLICA"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoUnidade": "180187",
+        "nomeUnidade": "ESP-CPA. METROP-3-CPA/M-3-CEL.HILDA MA",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "codigo": 19,
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras"
+    },
+    "objetoCompra": "Contratação de serviço de instalação de cameras de segurança",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-24T08:54:40"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-24T08:54:39",
+    "dataAberturaProposta": "2026-09-24T08:00:00",
+    "dataEncerramentoProposta": "2026-09-30T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-24T08:54:39",
+    "dataAtualizacao": "2026-09-24T08:54:39",
+    "dataAtualizacaoGlobal": "2026-09-24T08:55:41",
+    "usuarioNome": "Compras.gov.br"
+}

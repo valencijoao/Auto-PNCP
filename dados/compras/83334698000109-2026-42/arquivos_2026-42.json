@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83334698000109/compras/2026/42/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83334698000109/compras/2026/42/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-16T23:30:20",
+        "cnpj": "83334698000109",
+        "anoCompra": 2026,
+        "sequencialCompra": 42,
+        "sequencialDocumento": 1,
+        "titulo": "Edital - 5:2026 gas medicinal.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

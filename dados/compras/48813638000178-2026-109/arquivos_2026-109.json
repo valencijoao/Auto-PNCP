@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/48813638000178/compras/2026/109/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/48813638000178/compras/2026/109/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-13T13:12:04",
+        "cnpj": "48813638000178",
+        "anoCompra": 2026,
+        "sequencialCompra": 109,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/48813638000178/compras/2026/109/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/48813638000178/compras/2026/109/arquivos/2",
+        "tipoDocumentoNome": "Termo de Referência",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-13T13:18:20",
+        "cnpj": "48813638000178",
+        "anoCompra": 2026,
+        "sequencialCompra": 109,
+        "sequencialDocumento": 2,
+        "titulo": "TERMO DE REFERENCIA",
+        "tipoDocumentoId": 4,
+        "tipoDocumentoDescricao": "Termo de Referência"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/48813638000178/compras/2026/109/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/48813638000178/compras/2026/109/arquivos/3",
+        "tipoDocumentoNome": "Minuta do Contrato",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-13T13:19:29",
+        "cnpj": "48813638000178",
+        "anoCompra": 2026,
+        "sequencialCompra": 109,
+        "sequencialDocumento": 3,
+        "titulo": "MINUTA CONTRATO",
+        "tipoDocumentoId": 3,
+        "tipoDocumentoDescricao": "Minuta do Contrato"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/48813638000178/compras/2026/109/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/48813638000178/compras/2026/109/arquivos/4",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-13T13:19:41",
+        "cnpj": "48813638000178",
+        "anoCompra": 2026,
+        "sequencialCompra": 109,
+        "sequencialDocumento": 4,
+        "titulo": "ETP",
+        "tipoDocumentoId": 7,
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    }
+]

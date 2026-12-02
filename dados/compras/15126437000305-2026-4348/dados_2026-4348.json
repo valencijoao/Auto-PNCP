@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "15126437000305-1-004348/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15501705000712026",
+    "linkProcessoEletronico": "https://www.gov.br/ebserh/pt-br/acesso-a-informacao/licitacoes-e-contratos/inteiro-teor-dos-processos-de-compra",
+    "anoCompra": 2026,
+    "sequencialCompra": 4348,
+    "numeroCompra": "71",
+    "processo": "23530.025171/2026-04",
+    "orgaoEntidade": {
+        "cnpj": "15126437000305",
+        "razaoSocial": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Sergipe",
+        "ufSigla": "SE",
+        "municipioNome": "Aracaju",
+        "codigoUnidade": "155017",
+        "nomeUnidade": "HOSPITAL UNIVERSITÁRIO DE SERGIPE",
+        "codigoIbge": "2800308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preços para a aquisição de Produtos para Saúde - INSUMOS PARA GASES MEDICINAIS a fim de atender às necessidades do Hospital Universitário de Sergipe HU-UFS/HU Brasil, Unidade Gestora (UG) 155017, pertencente à Rede da Empresa Brasileira de Serviços Hospitalares (Rede HU Brasil), por um período de 12 (doze) meses",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-22T04:03:22"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-22T04:03:21",
+    "dataAberturaProposta": "2026-10-22T08:00:00",
+    "dataEncerramentoProposta": "2026-11-05T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-22T04:03:21",
+    "dataAtualizacao": "2026-10-22T04:03:21",
+    "dataAtualizacaoGlobal": "2026-10-22T04:06:36",
+    "usuarioNome": "Compras.gov.br"
+}

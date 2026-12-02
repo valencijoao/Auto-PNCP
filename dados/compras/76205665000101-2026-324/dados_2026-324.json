@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 429898.8,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "76205665000101-1-000324/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45452405000722026",
+    "linkProcessoEletronico": "https://marmeleiro.atende.net/transparencia/item/licitacoes-gerais#conteudo",
+    "anoCompra": 2026,
+    "sequencialCompra": 324,
+    "numeroCompra": "72",
+    "processo": "092/2026",
+    "orgaoEntidade": {
+        "cnpj": "76205665000101",
+        "poderId": "N",
+        "esferaId": "M",
+        "razaoSocial": "MUNICIPIO DE MARMELEIRO"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Marmeleiro",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE MARMELEIRO - PR",
+        "codigoUnidade": "454524",
+        "codigoIbge": "4115408"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa para fornecimento de 01 (um) veículo tipo van adaptada, zero\nquilômetro, destinado ao atendimento das demandas do Departamento Municipal de Assistência Social.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-09T11:14:06"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-09T11:14:05",
+    "dataAberturaProposta": "2026-11-10T08:00:00",
+    "dataEncerramentoProposta": "2026-11-23T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-09T11:14:05",
+    "dataAtualizacao": "2026-11-09T11:14:05",
+    "dataAtualizacaoGlobal": "2026-11-09T11:15:06",
+    "usuarioNome": "Compras.gov.br"
+}

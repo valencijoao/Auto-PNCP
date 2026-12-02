@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-02T12:35:46",
+        "compraAno": 2026,
+        "compraSequencial": 325,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "11022597001597",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação",
+        "usuarioNome": "Secretaria de Administração do Estado de Pernambuco"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-02T12:35:46",
+        "compraAno": 2026,
+        "compraSequencial": 325,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "11022597001597",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "wbc202610010949240722083.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "usuarioNome": "Secretaria de Administração do Estado de Pernambuco"
+    }
+]

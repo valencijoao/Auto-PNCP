@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/82939380000199/compras/2026/324/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82939380000199/compras/2026/324/arquivos/1",
+        "cnpj": "82939380000199",
+        "anoCompra": 2026,
+        "sequencialCompra": 324,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-17T16:37:10",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL PE N 392026",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/82939380000199/compras/2026/324/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82939380000199/compras/2026/324/arquivos/2",
+        "cnpj": "82939380000199",
+        "anoCompra": 2026,
+        "sequencialCompra": 324,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-17T16:37:29",
+        "sequencialDocumento": 2,
+        "titulo": "Minuta do Contrato assinado",
+        "tipoDocumentoDescricao": "Minuta do Contrato",
+        "tipoDocumentoNome": "Minuta do Contrato",
+        "tipoDocumentoId": 3
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/82939380000199/compras/2026/324/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82939380000199/compras/2026/324/arquivos/3",
+        "cnpj": "82939380000199",
+        "anoCompra": 2026,
+        "sequencialCompra": 324,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-17T16:37:31",
+        "sequencialDocumento": 3,
+        "titulo": "DFDOXIGENIOassinado",
+        "tipoDocumentoDescricao": "Documento de Formalização da Demanda - DFD",
+        "tipoDocumentoNome": "Documento de Formalização da Demanda - DFD",
+        "tipoDocumentoId": 10
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/82939380000199/compras/2026/324/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82939380000199/compras/2026/324/arquivos/4",
+        "cnpj": "82939380000199",
+        "anoCompra": 2026,
+        "sequencialCompra": 324,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-17T16:38:40",
+        "sequencialDocumento": 4,
+        "titulo": "ETPOXIGENIOassinado",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoId": 7
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/82939380000199/compras/2026/324/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82939380000199/compras/2026/324/arquivos/5",
+        "cnpj": "82939380000199",
+        "anoCompra": 2026,
+        "sequencialCompra": 324,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-17T16:38:41",
+        "sequencialDocumento": 5,
+        "titulo": "TR  OXIGENIO",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoId": 4
+    }
+]

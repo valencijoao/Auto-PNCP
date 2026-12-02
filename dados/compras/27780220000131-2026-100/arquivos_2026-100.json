@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/27780220000131/compras/2026/100/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27780220000131/compras/2026/100/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "27780220000131",
+        "anoCompra": 2026,
+        "sequencialCompra": 100,
+        "dataPublicacaoPncp": "2026-11-10T17:19:21",
+        "sequencialDocumento": 1,
+        "titulo": "PE000034__AQUISIO_DE_REAGENTES_ANALTICOS",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

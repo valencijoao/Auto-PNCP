@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-11-16T17:01:46",
+        "usuarioNome": "EDDYDATA SERVICOS DE INFORMATICA LTDA",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação",
+        "compraOrgaoCnpj": "45307980000108",
+        "compraAno": 2026,
+        "compraSequencial": 154,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-11-16T17:01:46",
+        "usuarioNome": "EDDYDATA SERVICOS DE INFORMATICA LTDA",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Licitacao_000682026_2026-11-16-17-01-46",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "compraOrgaoCnpj": "45307980000108",
+        "compraAno": 2026,
+        "compraSequencial": 154,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

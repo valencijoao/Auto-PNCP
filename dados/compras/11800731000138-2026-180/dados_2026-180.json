@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1869400.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "11800731000138-1-000180/2026",
+    "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]q7LVNeaB74HjAmRvtJGGqU4IYdV9g3dYQpfNR_69tpWByAUAGKhqvQOEEjnld66xY7rJQwX9y9ZORp1TiuSWrNgNfb_t3hIlQ6rKOv9FLtw=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 180,
+    "numeroCompra": "PE 325",
+    "processo": "RSD-020116/006329/2026",
+    "orgaoEntidade": {
+        "cnpj": "11800731000138",
+        "razaoSocial": "FUNDO MUNICIPAL DE SAUDE/SUS DO MUNICIPIO DE RESENDE",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Resende",
+        "codigoIbge": "3304201",
+        "codigoUnidade": "1405",
+        "nomeUnidade": "FUNDO MUNICIPAL DE SAÚDE DE RESENDE - SUS"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "RSD-020116/006329/2026 - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇO DE FORNECIMENTO, INSTALAÇÃO, MANUTENÇÃO DE SISTEMA DE GASES MEDICINAIS E CILINDROS EM COMODATO, ATRAVÉS DA SECRETARIA MUNICIPAL DE SAÚDE.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-25T13:46:29"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-08-25T13:46:28",
+    "dataAberturaProposta": "2026-08-28T08:00:00",
+    "dataEncerramentoProposta": "2026-10-21T13:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-25T13:46:28",
+    "dataAtualizacao": "2026-10-02T12:26:29",
+    "dataAtualizacaoGlobal": "2026-10-02T12:26:32",
+    "usuarioNome": "Bolsa Nacional De Compras - BNC"
+}

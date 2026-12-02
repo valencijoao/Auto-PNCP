@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "00394502000144-1-013594/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=74205005002622026",
+    "linkProcessoEletronico": "https://licitacoescontratos.marinha.mil.br/licitacoes",
+    "anoCompra": 2026,
+    "sequencialCompra": 13594,
+    "numeroCompra": "262",
+    "processo": "63229.050726/2025-03",
+    "orgaoEntidade": {
+        "cnpj": "00394502000144",
+        "razaoSocial": "COMANDO DA MARINHA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "nomeUnidade": "CENTRO DE INTENDÊNCIA TECNO.DA MARINHA SP",
+        "codigoIbge": "3550308",
+        "codigoUnidade": "742050"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 6,
+    "modoDisputaNome": "Fechado-Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de acumuladores de energia (nobreak)",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-15T04:03:06"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-15T04:03:06",
+    "dataAberturaProposta": "2026-10-15T09:00:00",
+    "dataEncerramentoProposta": "2026-10-29T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-15T04:03:06",
+    "dataAtualizacao": "2026-10-15T04:03:06",
+    "dataAtualizacaoGlobal": "2026-10-15T04:04:07",
+    "usuarioNome": "Compras.gov.br"
+}

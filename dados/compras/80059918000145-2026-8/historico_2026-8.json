@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-08-28T08:52:02",
+        "usuarioNome": "BLL Compras",
+        "compraOrgaoCnpj": "80059918000145",
+        "compraAno": 2026,
+        "itemNumero": null,
+        "itemResultadoSequencial": null,
+        "compraSequencial": 8,
+        "itemResultadoNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-08-28T08:52:03",
+        "usuarioNome": "BLL Compras",
+        "compraOrgaoCnpj": "80059918000145",
+        "compraAno": 2026,
+        "itemNumero": null,
+        "itemResultadoSequencial": null,
+        "compraSequencial": 8,
+        "itemResultadoNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Minuta_Edital__CILINDROS_OXIGENIO__PRECO_GLOBAL_POR_LOTE",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

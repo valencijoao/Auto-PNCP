@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 3892678.85,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394502000144-1-000238/2027",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=78470005000372027",
+    "linkProcessoEletronico": "https://prod.sigad.mar.mil.br/apps/tarefas/administrativo/compartilhadas/outros-usuarios/tarefa/8871364/processo/410953/visualizar/capa",
+    "anoCompra": 2027,
+    "sequencialCompra": 238,
+    "numeroCompra": "37",
+    "processo": "63061000793/2026-18",
+    "orgaoEntidade": {
+        "cnpj": "00394502000144",
+        "razaoSocial": "COMANDO DA MARINHA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pará",
+        "ufSigla": "PA",
+        "municipioNome": "Belém",
+        "codigoIbge": "1501402",
+        "codigoUnidade": "784700",
+        "nomeUnidade": "HOSPITAL NAVAL DE BELEM"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Contratação de empresa para o eventual fornecimento contínuo de gases medicinais, com fornecimento de modo continuado e sob demanda, utilizado em diversos pontos de consumo, com concessão dos cilindros em regime de comodato para o Hospital Naval de Belém",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-15T04:00:21"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-15T04:00:21",
+    "dataAberturaProposta": "2026-09-25T08:00:00",
+    "dataEncerramentoProposta": "2026-10-07T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-15T04:00:21",
+    "dataAtualizacao": "2026-09-25T04:04:08",
+    "dataAtualizacaoGlobal": "2026-09-25T04:04:08",
+    "usuarioNome": "Compras.gov.br"
+}

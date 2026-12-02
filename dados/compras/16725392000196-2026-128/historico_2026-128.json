@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-11-18T12:22:02",
+        "itemResultadoSequencial": null,
+        "categoriaLogManutencaoNome": "Contratação",
+        "compraAno": 2026,
+        "compraOrgaoCnpj": "16725392000196",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraSequencial": 128,
+        "itemResultadoNumero": null,
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-11-18T12:22:02",
+        "itemResultadoSequencial": null,
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "compraAno": 2026,
+        "compraOrgaoCnpj": "16725392000196",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Edital_Veiculos.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraSequencial": 128,
+        "itemResultadoNumero": null,
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online"
+    }
+]

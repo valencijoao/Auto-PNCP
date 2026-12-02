@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "37115383000153-1-000133/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=11320605000422026",
+    "linkProcessoEletronico": "https://www.inb.gov.br/Acesso-a-Informacao/Licitacoes-e-contratos/Licitacoes",
+    "anoCompra": 2026,
+    "sequencialCompra": 133,
+    "numeroCompra": "42",
+    "processo": "CMANT.M-2025/10/0116",
+    "orgaoEntidade": {
+        "cnpj": "37115383000153",
+        "razaoSocial": "MINISTERIO DE MINAS E ENERGIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "codigoUnidade": "113206",
+        "nomeUnidade": "INDUSTRIAS NUCLEARES DO BRASIL S/A",
+        "codigoIbge": "3304557"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Fornecimento de uma motobomba anfíbia montada em balsa e com todos os itens e acessórios necessários para seu funcionamento, posto CIF nas Indústrias Nucleares do Brasil S/A - INB, localizada no município de Caetité/BA, em conformidade com o Termo de Referência.",
+    "informacaoComplementar": "Edital e suplementos: https://www.gov.br/compras/edital/113206-5-91089-2026 e https://www.inb.gov.br/licitacoes. ",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-16T08:52:21"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-16T08:52:20",
+    "dataAberturaProposta": "2026-10-16T10:00:00",
+    "dataEncerramentoProposta": "2026-10-29T09:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-16T08:52:20",
+    "dataAtualizacao": "2026-10-16T08:52:20",
+    "dataAtualizacaoGlobal": "2026-10-16T08:53:21",
+    "usuarioNome": "Compras.gov.br"
+}

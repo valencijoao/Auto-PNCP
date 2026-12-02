@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-30T16:38:38",
+        "itemResultadoSequencial": null,
+        "compraAno": 2026,
+        "compraSequencial": 111,
+        "itemResultadoNumero": null,
+        "categoriaLogManutencaoNome": "Contratação",
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "Elotech Gestão Pública Ltda",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "compraOrgaoCnpj": "76247386000100"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-30T16:38:38",
+        "itemResultadoSequencial": null,
+        "compraAno": 2026,
+        "compraSequencial": 111,
+        "itemResultadoNumero": null,
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "documentoTitulo": "05 Edital Nº 120-2026 PGE Nº054-2026.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "Elotech Gestão Pública Ltda",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "compraOrgaoCnpj": "76247386000100"
+    }
+]

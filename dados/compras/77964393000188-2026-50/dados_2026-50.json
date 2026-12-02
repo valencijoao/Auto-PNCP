@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "77964393000188-1-000050/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=93297005000202026",
+    "linkProcessoEletronico": "http://www.gov.br/compras/pt-br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 50,
+    "numeroCompra": "20",
+    "processo": "26.452.859-3",
+    "orgaoEntidade": {
+        "cnpj": "77964393000188",
+        "razaoSocial": "TECPAR",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "932970",
+        "nomeUnidade": "EPR-INSTITUTO DE TECNOLOGIA DO PARANA",
+        "ufSigla": "PR",
+        "municipioNome": "Curitiba",
+        "codigoIbge": "4106902"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de Carga de Nitrogênio Líquido.",
+    "informacaoComplementar": "Em caso de divergência entre a especificação do sistema e do edital/TR, prevalecerão as do edital.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-17T14:53:41"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-17T14:53:40",
+    "dataAberturaProposta": "2026-09-18T08:00:00",
+    "dataEncerramentoProposta": "2026-10-06T09:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-17T14:53:40",
+    "dataAtualizacao": "2026-09-17T14:53:40",
+    "dataAtualizacaoGlobal": "2026-09-17T14:54:44",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 87639.64,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "07722779000106-1-000119/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15450305004042026",
+    "linkProcessoEletronico": "https://sig.ufabc.edu.br/sipac/protocolo/mesa_virtual/processo.jsf",
+    "anoCompra": 2026,
+    "sequencialCompra": 119,
+    "numeroCompra": "404",
+    "processo": "23006.007318/2026-12",
+    "orgaoEntidade": {
+        "cnpj": "07722779000106",
+        "esferaId": "F",
+        "razaoSocial": "FUNDACAO UNIVERSIDADE FEDERAL DO ABC - UFABC",
+        "poderId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Santo André",
+        "codigoUnidade": "154503",
+        "nomeUnidade": "FUNDAÇÃO UNIVERSIDADE FEDERAL DO ABC",
+        "codigoIbge": "3547809"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de material de consumo - Reagentes para os cursos de graduação da FUNDAÇÃO UNIVERSIDADE FEDERAL DO ABC – UFABC",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-07T04:00:16"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-07T04:00:15",
+    "dataAberturaProposta": "2026-10-21T08:00:00",
+    "dataEncerramentoProposta": "2026-11-04T09:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-07T04:00:15",
+    "dataAtualizacao": "2026-10-21T04:04:18",
+    "dataAtualizacaoGlobal": "2026-10-21T04:04:18",
+    "usuarioNome": "Compras.gov.br"
+}

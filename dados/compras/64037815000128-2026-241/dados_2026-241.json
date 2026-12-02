@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 347780.8,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "64037815000128-1-000241/2026",
+    "linkSistemaOrigem": "",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 241,
+    "numeroCompra": "61",
+    "processo": "552/2026",
+    "orgaoEntidade": {
+        "cnpj": "64037815000128",
+        "razaoSocial": "MUNICIPIO DE CAJATI",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "6.2026",
+        "nomeUnidade": "SECRETARIA MUNICIPAL DE SAÚDE/FUNDO MUNICIPAL DE SAÚDE",
+        "ufSigla": "SP",
+        "municipioNome": "Cajati",
+        "codigoIbge": "3509254"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": "",
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição gradativa de oxigênio gás medicinal e ar comprimido medicinal para suprir as demandas do Pronto Atendimento da Secretaria Municipal de Cajati/SP, através de SRP (Sistema de Registro de Preços)",
+    "informacaoComplementar": "Pregão, por meio de sistema ELETRÔNICO, através de SRP (Sistema de Registro de Preços), sob nº 061/2026 - Fundamento legal: Artigo 28, inciso I, Artigo 78, inciso IV e Artigo 82 da Lei Federal nº 14133/2021.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-13T17:34:52"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-13T17:34:52",
+    "dataAberturaProposta": "2026-08-04T08:00:00",
+    "dataEncerramentoProposta": "2026-08-31T08:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-13T17:34:52",
+    "dataAtualizacao": "2026-08-13T17:34:52",
+    "dataAtualizacaoGlobal": "2026-08-13T17:34:52",
+    "usuarioNome": "JL Alves Gestão"
+}

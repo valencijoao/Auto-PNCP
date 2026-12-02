@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1284.33,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394502000144-1-015828/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=79110006001692026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 15828,
+    "numeroCompra": "169",
+    "processo": "63089.001288/2026-74",
+    "orgaoEntidade": {
+        "cnpj": "00394502000144",
+        "razaoSocial": "COMANDO DA MARINHA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "São Pedro da Aldeia",
+        "codigoUnidade": "791100",
+        "nomeUnidade": "COMANDO DA FORCA AERONAVAL",
+        "codigoIbge": "3305208"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "codigo": 19
+    },
+    "objetoCompra": "Inversor de voltagem Tipo: inversor de onda senoidal pura Forma de onda da tensão de saída: onda senoidal pura Tensão de saída: 110v Tensão de entrada: 24v Frequência: 60Hz Potência máxima: 10000w Potência contínua: 4000w Detalhes do Embalagem: 1 cabo grosso da bateria 1 certificado de conformidade",
+    "informacaoComplementar": "    • Reforço que deverá seguir como referencia as especificações contidas no aviso de dispensa O Material deverá ser entregue no Prédio da Capelania da Assistência Religiosa do Comando da Força Aeronaval, sediado à Rua Comandante Ituriel, s/nº – Bairro: Fluminense – Cidade: São Pedro da Aldeia - RJ – CEP: 28944-054. Dúvidas e Agendamentos de entrega - 22 98802-5519  (Marinheiro FIGUEIREDO) ou pelo e-mail: pietro.figueiredo@marinha.mil.br. Salienta-se que o preço ofertado deverá levar em consideração todos os custos da contratação (inclusive o frete). Solicita-se que o fornecedor vencedor encaminhe a proposta comercial para o e-mail supracitado. Observando que a aquisição será por empenho.\n",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-10T10:04:07"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-10T10:04:06",
+    "dataAberturaProposta": "2026-11-10T10:54:00",
+    "dataEncerramentoProposta": "2026-11-16T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-10T10:04:06",
+    "dataAtualizacao": "2026-11-10T10:04:06",
+    "dataAtualizacaoGlobal": "2026-11-10T10:05:10",
+    "usuarioNome": "Compras.gov.br"
+}

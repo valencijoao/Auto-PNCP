@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 4801972.62,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "38299379000155-1-000051/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92619605000512026",
+    "linkProcessoEletronico": "https://www.mprr.mp.br/sei/",
+    "anoCompra": 2026,
+    "sequencialCompra": 51,
+    "numeroCompra": "51",
+    "processo": "19.26.1000000.0009545/2026-77",
+    "orgaoEntidade": {
+        "cnpj": "38299379000155",
+        "razaoSocial": "PROCURADORIA-GERAL DO ESTADO DE RORAIMA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Roraima",
+        "ufSigla": "RR",
+        "municipioNome": "Boa Vista",
+        "codigoIbge": "1400100",
+        "codigoUnidade": "926196",
+        "nomeUnidade": "PROCURADORIA GERAL DE JUSTIÇA DO ESTADO DE RR"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Formação de Registro de Preços para eventual aquisição de veículos de passeio (tipo hatch), caminhonetes (tipo picape média) e utilitários esportivos (tipo SUV) de porte médio com motorização híbrida plug-in (PHEV), destinados à composição e renovação da frota do Ministério Público do Estado de Roraima.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-20T11:09:31"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-20T11:09:31",
+    "dataAberturaProposta": "2026-10-29T08:00:00",
+    "dataEncerramentoProposta": "2026-11-11T09:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-20T11:09:31",
+    "dataAtualizacao": "2026-10-27T16:14:37",
+    "dataAtualizacaoGlobal": "2026-10-27T16:14:37",
+    "usuarioNome": "Compras.gov.br"
+}

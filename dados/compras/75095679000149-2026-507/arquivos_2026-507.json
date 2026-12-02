@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/75095679000149/compras/2026/507/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/75095679000149/compras/2026/507/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-24T15:55:38",
+        "cnpj": "75095679000149",
+        "anoCompra": 2026,
+        "sequencialCompra": 507,
+        "sequencialDocumento": 1,
+        "titulo": "SEI_9251881_Termo_de_Referencia.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/75095679000149/compras/2026/507/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/75095679000149/compras/2026/507/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-24T15:56:39",
+        "cnpj": "75095679000149",
+        "anoCompra": 2026,
+        "sequencialCompra": 507,
+        "sequencialDocumento": 2,
+        "titulo": "SEI_9264682_Contratacao_Direta__Aviso_de_Dispensa_Eletronica.pdf",
+        "tipoDocumentoNome": "Aviso de Contratação Direta",
+        "tipoDocumentoDescricao": "Aviso de Contratação Direta",
+        "tipoDocumentoId": 1
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/75095679000149/compras/2026/507/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/75095679000149/compras/2026/507/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-24T15:57:36",
+        "cnpj": "75095679000149",
+        "anoCompra": 2026,
+        "sequencialCompra": 507,
+        "sequencialDocumento": 3,
+        "titulo": "SEI_9248355_Contratacao_Direta__Aprovacao_ETP_e_TR.pdf",
+        "tipoDocumentoNome": "Ato que autoriza a Contratação Direta",
+        "tipoDocumentoDescricao": "Ato que autoriza a Contratação Direta",
+        "tipoDocumentoId": 20
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/75095679000149/compras/2026/507/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/75095679000149/compras/2026/507/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-24T16:04:17",
+        "cnpj": "75095679000149",
+        "anoCompra": 2026,
+        "sequencialCompra": 507,
+        "sequencialDocumento": 4,
+        "titulo": "SEI_9248355_Contratacao_Direta__Aprovacao_ETP_e_TR.pdf-24092026-160339.zip",
+        "tipoDocumentoNome": "Ato que autoriza a Contratação Direta",
+        "tipoDocumentoDescricao": "Ato que autoriza a Contratação Direta",
+        "tipoDocumentoId": 20
+    }
+]

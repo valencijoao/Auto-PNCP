@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "45685872000179-1-000439/2026",
+    "linkSistemaOrigem": "",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 439,
+    "numeroCompra": "130",
+    "processo": "9515/2026",
+    "orgaoEntidade": {
+        "cnpj": "45685872000179",
+        "razaoSocial": "MUNICIPIO DE REGISTRO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Registro",
+        "codigoUnidade": "6.2026",
+        "codigoIbge": "3542602",
+        "nomeUnidade": "SECRETARIA MUNICIPAL DE SAÚDE"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": "",
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Pregão Eletrônico nº 100/2026: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE OXIGÊNIO MEDICINAL, ACONDICIONADO EM CILINDROS COM CAPACIDADES DE 0,45 M³ (QUARENTA E CINCO DECÍMETROS CÚBICOS), 1 M³ (UM METRO CÚBICO), 2,5 M³ (DOIS METROS CÚBICOS E MEIO) E 10 M³ (DEZ METROS CÚBICOS), PARA ATENDIMENTO DAS NECESSIDADES DA REDE MUNICIPAL DE SAÚDE DO MUNICÍPIO DE REGISTRO/SP",
+    "informacaoComplementar": "",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-18T16:16:43"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-18T16:16:42",
+    "dataAberturaProposta": "2026-11-19T09:00:00",
+    "dataEncerramentoProposta": "2026-12-07T09:15:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-18T16:16:42",
+    "dataAtualizacao": "2026-11-18T16:16:42",
+    "dataAtualizacaoGlobal": "2026-11-18T16:16:43",
+    "usuarioNome": "GCASPP CONSULTORIA CONTABIL E SISTEMAS LTDA"
+}

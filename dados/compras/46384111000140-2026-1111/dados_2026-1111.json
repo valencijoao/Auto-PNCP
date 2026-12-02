@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 52826.04,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46384111000140-1-001111/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=08031806000072026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=128873195",
+    "anoCompra": 2026,
+    "sequencialCompra": 1111,
+    "numeroCompra": "7",
+    "processo": "015.00454310/2026-10",
+    "orgaoEntidade": {
+        "cnpj": "46384111000140",
+        "razaoSocial": "SAO PAULO SECRETARIA DA EDUCACAO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Jundiaí",
+        "codigoUnidade": "080318",
+        "nomeUnidade": "ESP-DIR.ENS.-REG.JUNDIAI",
+        "codigoIbge": "3525904"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "codigo": 19
+    },
+    "objetoCompra": "Contratação dos serviços de Pintura das instalações e Manutenção de Divisórias no prédio sede  da Unidade Regional de Ensino - Região de Jundiaí.",
+    "informacaoComplementar": "As informações detalhadas dos serviços contratado estão disponibilizadas no Termo de Referência que faz parte do Aviso de Contratação Direta desta Dispensa de Licitação.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-01T10:38:56"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-01T10:38:55",
+    "dataAberturaProposta": "2026-10-02T14:00:00",
+    "dataEncerramentoProposta": "2026-10-13T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-01T10:38:55",
+    "dataAtualizacao": "2026-10-02T13:54:25",
+    "dataAtualizacaoGlobal": "2026-10-02T13:54:25",
+    "usuarioNome": "Compras.gov.br"
+}

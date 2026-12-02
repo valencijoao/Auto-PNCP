@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01611213000112/compras/2026/45/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01611213000112/compras/2026/45/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-14T10:53:31",
+        "cnpj": "01611213000112",
+        "anoCompra": 2026,
+        "sequencialCompra": 45,
+        "sequencialDocumento": 1,
+        "titulo": "14._Edital_PE_24.SL.2026_OXIGENIO_2026.pdf.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

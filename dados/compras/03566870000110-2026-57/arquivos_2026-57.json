@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/03566870000110/compras/2026/57/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03566870000110/compras/2026/57/arquivos/1",
+        "tipoDocumentoId": 7,
+        "statusAtivo": true,
+        "cnpj": "03566870000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 57,
+        "dataPublicacaoPncp": "2026-11-16T09:07:36",
+        "sequencialDocumento": 1,
+        "titulo": "ETP_PAC_2026_004_Van_Escritorio_Movel_ASS.pdf",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/03566870000110/compras/2026/57/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03566870000110/compras/2026/57/arquivos/2",
+        "tipoDocumentoId": 3,
+        "statusAtivo": true,
+        "cnpj": "03566870000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 57,
+        "dataPublicacaoPncp": "2026-11-16T09:08:37",
+        "sequencialDocumento": 2,
+        "titulo": "2026-004 - MINUTA CON - ESCRITORIO MOVEL.pdf",
+        "tipoDocumentoNome": "Minuta do Contrato",
+        "tipoDocumentoDescricao": "Minuta do Contrato"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/03566870000110/compras/2026/57/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03566870000110/compras/2026/57/arquivos/4",
+        "tipoDocumentoId": 4,
+        "statusAtivo": true,
+        "cnpj": "03566870000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 57,
+        "dataPublicacaoPncp": "2026-11-16T09:08:39",
+        "sequencialDocumento": 4,
+        "titulo": "TR_PAC_2026_004_Van_Escritorio_Movel_ASS.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/03566870000110/compras/2026/57/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03566870000110/compras/2026/57/arquivos/5",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "cnpj": "03566870000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 57,
+        "dataPublicacaoPncp": "2026-11-16T09:18:47",
+        "sequencialDocumento": 5,
+        "titulo": "PE 50-2026 - EDITAL - ESCRITORIO MOVEL.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-11-06T13:20:15",
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "compraAno": 2026,
+        "compraSequencial": 123,
+        "itemResultadoNumero": null,
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação",
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "18187815000197"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-11-06T13:20:15",
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "compraAno": 2026,
+        "compraSequencial": 123,
+        "itemResultadoNumero": null,
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "PRC_1502026_REGISTRO_DE_PRECO_652026__RECARGA_DE_OXIGENIO_E_ALUGUEL_DE_CILINDROS.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "18187815000197"
+    }
+]

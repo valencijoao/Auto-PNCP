@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/02973240000106/compras/2026/54/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/02973240000106/compras/2026/54/arquivos/1",
+        "tipoDocumentoId": 7,
+        "statusAtivo": true,
+        "cnpj": "02973240000106",
+        "anoCompra": 2026,
+        "sequencialCompra": 54,
+        "dataPublicacaoPncp": "2026-10-16T16:20:22",
+        "sequencialDocumento": 1,
+        "titulo": "SEI_017315963_Anexo PE 25-2026 COMPRASNET 28-2026.pdf",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/02973240000106/compras/2026/54/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/02973240000106/compras/2026/54/arquivos/2",
+        "tipoDocumentoId": 16,
+        "statusAtivo": true,
+        "cnpj": "02973240000106",
+        "anoCompra": 2026,
+        "sequencialCompra": 54,
+        "dataPublicacaoPncp": "2026-10-16T16:21:24",
+        "sequencialDocumento": 2,
+        "titulo": "SEI_018063679_Aviso PE 25-2026 COMPRASNET 28-2026.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/02973240000106/compras/2026/54/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/02973240000106/compras/2026/54/arquivos/3",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "cnpj": "02973240000106",
+        "anoCompra": 2026,
+        "sequencialCompra": 54,
+        "dataPublicacaoPncp": "2026-10-16T16:21:24",
+        "sequencialDocumento": 3,
+        "titulo": "Edital_PE_n_C2_BA_025-2026-CPC-SES-MA_e_PE_n_C2_BA_28-2026-COMPRASNET_Servicos_Locacao_de_Usinas_de_Gases_Medicinais_Proc_SEI_final_25709_Proc_STARTGOV_1503-2026_assinado-1.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

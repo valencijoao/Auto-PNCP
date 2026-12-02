@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "15126437000305-1-004525/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15665405001022026",
+    "linkProcessoEletronico": "https://sei.ebserh.gov.br/sei/modulos/ebserh/tlc/md_ebserh_tlc_processo_exibir.php?hash=MjgxM2UzODY0M2E2MmVhMDM5NmJlNTFlMWY1ZTcxODI0MTRjZjA4MmMzSnpQWHg4ZVdOcVIzaHpMMUI2T0RROWZId3pOVEF3T1h4OA==",
+    "anoCompra": 2026,
+    "sequencialCompra": 4525,
+    "numeroCompra": "102",
+    "processo": "23860.017723/2025-80",
+    "orgaoEntidade": {
+        "cnpj": "15126437000305",
+        "razaoSocial": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Uberlândia",
+        "nomeUnidade": "HOSPITAL DAS CLIN DA UNIV FED DE UBERLÂNDIA",
+        "codigoIbge": "3170206",
+        "codigoUnidade": "156654"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "NOBREAKS e BATERIAS",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-04T04:00:11"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-04T04:00:11",
+    "dataAberturaProposta": "2026-11-04T08:00:00",
+    "dataEncerramentoProposta": "2026-11-19T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-04T04:00:11",
+    "dataAtualizacao": "2026-11-04T04:00:11",
+    "dataAtualizacaoGlobal": "2026-11-04T04:05:01",
+    "usuarioNome": "Compras.gov.br"
+}

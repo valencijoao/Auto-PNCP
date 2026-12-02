@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 5302346.4,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46643466000106-1-001075/2026",
+    "linkSistemaOrigem": "https://servicos.sjc.sp.gov.br/sa/licitacoes/confirma_download_edital.aspx?id=21614",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 1075,
+    "numeroCompra": "207 AB 1",
+    "processo": "102143/2026",
+    "orgaoEntidade": {
+        "cnpj": "46643466000106",
+        "razaoSocial": "MUNICIPIO DE SAO JOSE DOS CAMPOS",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São José dos Campos",
+        "codigoIbge": "3549904",
+        "codigoUnidade": "020",
+        "nomeUnidade": "SECRETARIA DE GESTAO ADMINISTRATIVA E FINANCAS"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "PRESTACAO DE SERVICOS COM CAMINHAO BASCULANTE, TIPO TOCO, COM CAPACIDADE DE CARGA SUPERIOR A 5M3, COM MOTORISTA",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-25T11:02:58"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-25T11:02:57",
+    "dataAberturaProposta": "2026-09-25T08:00:00",
+    "dataEncerramentoProposta": "2026-10-13T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-25T11:02:57",
+    "dataAtualizacao": "2026-09-25T11:02:57",
+    "dataAtualizacaoGlobal": "2026-09-25T11:02:57",
+    "usuarioNome": "Município de São José dos Campos"
+}

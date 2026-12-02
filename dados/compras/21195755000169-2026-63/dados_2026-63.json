@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 32222.18,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "21195755000169-1-000063/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15306105004642026",
+    "linkProcessoEletronico": "https://www2.ufjf.br/cosup/licitacoes-ufjf/pregoes-eletronicos/",
+    "anoCompra": 2026,
+    "sequencialCompra": 63,
+    "numeroCompra": "464",
+    "processo": "23071.002894/2026-81",
+    "orgaoEntidade": {
+        "cnpj": "21195755000169",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DE JUIZ DE FORA UFJF",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Juiz de Fora",
+        "codigoUnidade": "153061",
+        "nomeUnidade": "MEC/UNIVERSIDADE FEDERAL DE JUIZ DE FORA",
+        "codigoIbge": "3136702"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de GASES, para atender as demandas do Programa de Pós-Graduação em Química - Departamento de Química no Instituto de Ciências Exatas e do Departamento de Medicina Veterinária",
+    "informacaoComplementar": "Havendo divergência entre as especificações dos itens no Compras.gov e no Edital, prevalecerá a do Edital.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-05T04:01:00"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-05T04:00:59",
+    "dataAberturaProposta": "2026-10-05T08:00:00",
+    "dataEncerramentoProposta": "2026-10-19T14:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-05T04:00:59",
+    "dataAtualizacao": "2026-10-05T04:00:59",
+    "dataAtualizacaoGlobal": "2026-10-05T04:23:54",
+    "usuarioNome": "Compras.gov.br"
+}

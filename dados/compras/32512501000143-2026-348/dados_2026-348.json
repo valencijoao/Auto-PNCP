@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 822264.05,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "32512501000143-1-000348/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45006805001952026",
+    "linkProcessoEletronico": "https://voltaredonda.sei.rj.gov.br/sei",
+    "anoCompra": 2026,
+    "sequencialCompra": 348,
+    "numeroCompra": "195",
+    "processo": "SEI VR-12.059-00005649/2026",
+    "orgaoEntidade": {
+        "cnpj": "32512501000143",
+        "razaoSocial": "MUNICIPIO DE VOLTA REDONDA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Volta Redonda",
+        "codigoUnidade": "450068",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE VOLTA REDONDA-RJ",
+        "codigoIbge": "3306305"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Aquisição de Micro Ônibus e Micro Ônibus Adaptado Para Atender às Necessidades da SMAS.",
+    "informacaoComplementar": "Favor atentar para as especificações contidas no edital",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-26T14:52:59"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-08-26T14:52:59",
+    "dataAberturaProposta": "2026-09-29T08:00:00",
+    "dataEncerramentoProposta": "2026-10-15T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-26T14:52:59",
+    "dataAtualizacao": "2026-09-28T15:22:29",
+    "dataAtualizacaoGlobal": "2026-09-28T15:22:29",
+    "usuarioNome": "Compras.gov.br"
+}

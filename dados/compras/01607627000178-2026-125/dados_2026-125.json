@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 225686.9,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "01607627000178-1-000125/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98085805000072026",
+    "linkProcessoEletronico": "https://www.goioxim.pr.gov.br/site/",
+    "anoCompra": 2026,
+    "sequencialCompra": 125,
+    "numeroCompra": "7",
+    "processo": "34/2026",
+    "orgaoEntidade": {
+        "cnpj": "01607627000178",
+        "razaoSocial": "MUNICIPIO DE GOIOXIM",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "980858",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE GOIOXIM - PR",
+        "ufSigla": "PR",
+        "municipioNome": "Goioxim",
+        "codigoIbge": "4108650"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de recargas de oxigênio medicinal e oxigênio industrial com cessão de cilindros em regime de comodato, destinados aos setores de Saúde e Obras do Município de Goioxim.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-15T10:34:57"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-15T10:34:57",
+    "dataAberturaProposta": "2026-09-16T08:00:00",
+    "dataEncerramentoProposta": "2026-09-29T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-15T10:34:57",
+    "dataAtualizacao": "2026-09-15T10:34:57",
+    "dataAtualizacaoGlobal": "2026-09-15T10:36:26",
+    "usuarioNome": "Compras.gov.br"
+}

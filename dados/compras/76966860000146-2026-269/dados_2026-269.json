@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 588888.89,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "76966860000146-1-000269/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92655205000232026",
+    "linkProcessoEletronico": "https://jacarezinho.cidade360.cloud/portal-servicos/servico/autenticidade-processo/executar.html?identificador=0002874-86-2026-3-00-0627-00&verificador=EEUU.NPKI",
+    "anoCompra": 2026,
+    "sequencialCompra": 269,
+    "numeroCompra": "23",
+    "processo": "2874/2026",
+    "orgaoEntidade": {
+        "cnpj": "76966860000146",
+        "razaoSocial": "MUNICIPIO DE JACAREZINHO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "926552",
+        "nomeUnidade": "MPR-PREFEITURA MUNICIPAL DE JACAREZINHO",
+        "ufSigla": "PR",
+        "municipioNome": "Jacarezinho",
+        "codigoIbge": "4111803"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para aquisição de um Caminhão novo zero quilômetro, equipado com baú destinado à coleta seletiva e transporte de materiais , destinado à Secretaria Municipal de Agricultura, Pecuária e Meio Ambiente, através de recursos destinados pelo Fundo Municipal do Meio Ambiente.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-09T10:16:22"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-09T10:16:22",
+    "dataAberturaProposta": "2026-09-11T08:00:00",
+    "dataEncerramentoProposta": "2026-09-23T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-09T10:16:22",
+    "dataAtualizacao": "2026-09-09T10:16:22",
+    "dataAtualizacaoGlobal": "2026-09-09T10:17:27",
+    "usuarioNome": "Compras.gov.br"
+}

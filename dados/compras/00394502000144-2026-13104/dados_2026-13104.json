@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 7787029.06,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394502000144-1-013104/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=78580005000102026",
+    "linkProcessoEletronico": "https://licitacoescontratos.marinha.mil.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 13104,
+    "numeroCompra": "10",
+    "processo": "63195.000104/2026-41",
+    "orgaoEntidade": {
+        "cnpj": "00394502000144",
+        "razaoSocial": "COMANDO DA MARINHA",
+        "esferaId": "F",
+        "poderId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Sul",
+        "ufSigla": "RS",
+        "municipioNome": "Rio Grande",
+        "codigoIbge": "4315602",
+        "codigoUnidade": "785800",
+        "nomeUnidade": "ESTACAO NAVAL DO RIO GRANDE"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para fornecimento de serviços de elétrica e locação de geradores.",
+    "informacaoComplementar": "Em caso de divergência entre a especificação do item no sistema (CATSER) e a descrição do Termo de Referência, prevalece a do Termo de Referência.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-07T04:03:07"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-07T04:03:04",
+    "dataAberturaProposta": "2026-10-07T09:30:00",
+    "dataEncerramentoProposta": "2026-10-23T09:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-07T04:03:04",
+    "dataAtualizacao": "2026-10-07T04:03:04",
+    "dataAtualizacaoGlobal": "2026-10-07T04:25:13",
+    "usuarioNome": "Compras.gov.br"
+}

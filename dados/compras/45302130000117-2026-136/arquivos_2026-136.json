@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/45302130000117/compras/2026/136/arquivos/2",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45302130000117/compras/2026/136/arquivos/2",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-18T14:44:58",
+        "cnpj": "45302130000117",
+        "anoCompra": 2026,
+        "sequencialCompra": 136,
+        "sequencialDocumento": 2,
+        "titulo": "edital_camerase512026.pdf"
+    }
+]

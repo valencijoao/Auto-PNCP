@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-02T11:47:01",
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "categoriaLogManutencaoNome": "Contratação",
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemNumero": null,
+        "usuarioNome": "Licitações-E BB",
+        "compraOrgaoCnpj": "92787118000120",
+        "itemResultadoSequencial": null,
+        "compraAno": 2026,
+        "compraSequencial": 947,
+        "itemResultadoNumero": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-02T11:47:01",
+        "documentoTipo": "Edital",
+        "documentoTitulo": "EDITAL0363-2026.pdf",
+        "documentoSequencial": 1,
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemNumero": null,
+        "usuarioNome": "Licitações-E BB",
+        "compraOrgaoCnpj": "92787118000120",
+        "itemResultadoSequencial": null,
+        "compraAno": 2026,
+        "compraSequencial": 947,
+        "itemResultadoNumero": null
+    }
+]

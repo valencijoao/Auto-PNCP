@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83102467000170/compras/2026/65/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83102467000170/compras/2026/65/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-08T08:54:07",
+        "cnpj": "83102467000170",
+        "anoCompra": 2026,
+        "sequencialCompra": 65,
+        "sequencialDocumento": 1,
+        "titulo": "PREGAO ELETRONICO 0232026 OXIGENIO.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

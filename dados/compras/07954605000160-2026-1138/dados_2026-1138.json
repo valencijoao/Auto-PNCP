@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "07954605000160-1-001138/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92774405001222026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 1138,
+    "numeroCompra": "122",
+    "processo": "P356952/2026",
+    "orgaoEntidade": {
+        "cnpj": "07954605000160",
+        "razaoSocial": "MUNICIPIO DE FORTALEZA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Ceará",
+        "ufSigla": "CE",
+        "municipioNome": "Fortaleza",
+        "nomeUnidade": "CENTRAL DE LICITACOES DA PREF. DE FORTALEZA",
+        "codigoIbge": "2304400",
+        "codigoUnidade": "927744"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "CONSTITUI OBJETO DA PRESENTE LICITAÇÃO, A SELEÇÃO DE EMPRESA PARA O REGISTRO DE PREÇOS VISANDO AQUISIÇÃO FUTURA E EVENTUAL DE FLUXÔMETROS, VÁLVULAS REGULADORAS DE PRESSÃO COM E SEM FLUXÔMETRO INTEGRADO, DESTINADOS AOS GASES MEDICINAIS AR COMPRIMIDO, OXIGÊNIO, ÓXIDO NITROSO, ÓXIDO NÍTRICO E DIÓXIDO DE CARBONO, PARA UTILIZAÇÃO EM RÉGUAS DE GASES E CILINDROS, PARA ATENDER À DEMANDA DA SECRETARIA MUNICIPAL DA SAÚDE DE FORTALEZA – SMS, PARA O PERÍODO DE 12 (DOZE) MESES.",
+    "informacaoComplementar": "O Edital e seus anexos estão disponíveis, na íntegra, no Portal Nacional de Contratações Públicas – PNCP (https://www.gov.br/pncp/pt-br), bem como nos sítios compras.fortaleza.ce.gov.br e www.compras.gov.br.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-16T20:19:59"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-16T20:19:59",
+    "dataAberturaProposta": "2026-11-17T08:00:00",
+    "dataEncerramentoProposta": "2026-12-01T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-16T20:19:59",
+    "dataAtualizacao": "2026-11-16T20:19:59",
+    "dataAtualizacaoGlobal": "2026-11-16T20:21:06",
+    "usuarioNome": "Compras.gov.br"
+}

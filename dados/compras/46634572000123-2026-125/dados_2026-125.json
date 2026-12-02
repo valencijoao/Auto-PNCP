@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 355710.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46634572000123-1-000125/2026",
+    "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]SfCCGpCzSu4SXNUFvqoc6EnG1t5m07oqDzdh/iOXzh/lDRc9eL0tN4GTlcTDH8KbafCb4kGBP4xagLRWC253E1PLcdCors/a4hHO7aJoMgo=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 125,
+    "numeroCompra": "13",
+    "processo": "1548/2026",
+    "orgaoEntidade": {
+        "cnpj": "46634572000123",
+        "poderId": "N",
+        "esferaId": "M",
+        "razaoSocial": "MUNICIPIO DE CESARIO LANGE"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Cesário Lange",
+        "codigoUnidade": "1",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE CESARIO LANGE - SP",
+        "codigoIbge": "3511607"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Registro de preços para o fornecimento de oxigênio medicinal e a locação de cilindros destinado ao atendimento das unidades básicas vinculadas a Secretaria Municipal de Saúde deste município, conforme condições, especificações e exigências estabelecidas neste Edital e características constantes no ANEXO I - TERMO DE REFERÊNCIA",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-23T17:49:28"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-23T17:49:28",
+    "dataAberturaProposta": "2026-09-30T08:00:00",
+    "dataEncerramentoProposta": "2026-10-16T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-23T17:49:28",
+    "dataAtualizacao": "2026-09-23T17:49:28",
+    "dataAtualizacaoGlobal": "2026-09-23T17:50:44",
+    "usuarioNome": "BLL Compras"
+}

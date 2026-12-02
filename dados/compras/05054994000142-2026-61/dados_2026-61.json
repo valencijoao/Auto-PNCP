@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 805495.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "05054994000142-1-000061/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92580905000102026",
+    "linkProcessoEletronico": "https://www.compraspara.pa.gov.br/governo/mural-de-licita%C3%A7%C3%B5es-0",
+    "anoCompra": 2026,
+    "sequencialCompra": 61,
+    "numeroCompra": "10",
+    "processo": "PAE n° 2026/2820253",
+    "orgaoEntidade": {
+        "cnpj": "05054994000142",
+        "razaoSocial": "POLICIA MILITAR DO ESTADO DO PARA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pará",
+        "codigoUnidade": "925809",
+        "nomeUnidade": "EPA - POLÍCIA MILITAR DO PARÁ",
+        "ufSigla": "PA",
+        "municipioNome": "Belém",
+        "codigoIbge": "1501402"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para fornecimento continuado, sob demanda, de reagentes e de todos os consumíveis necessários à execução, com cessão, instalação e manutenção de analisador automatizado em comodato para atender ao LABORATÓRIO DE ANÁLISES E DIAGNOSES - LAD da Policia Militar do Pará - PMPA .",
+    "informacaoComplementar": "Em caso de divergência entre as informações constantes neste sistema e as do Edital de Licitação, serão consideradas válidas as inseridas neste último.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-02T15:48:33"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-02T15:48:33",
+    "dataAberturaProposta": "2026-09-03T09:00:00",
+    "dataEncerramentoProposta": "2026-09-18T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-02T15:48:33",
+    "dataAtualizacao": "2026-09-02T15:48:33",
+    "dataAtualizacaoGlobal": "2026-09-02T15:49:37",
+    "usuarioNome": "Compras.gov.br"
+}

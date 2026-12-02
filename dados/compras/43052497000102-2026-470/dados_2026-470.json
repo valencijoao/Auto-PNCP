@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 125775.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "43052497000102-1-000470/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=26220805000682026",
+    "linkProcessoEletronico": "https://www.comprasnet.gov.br/seguro/loginPortal.asp",
+    "anoCompra": 2026,
+    "sequencialCompra": 470,
+    "numeroCompra": "68",
+    "processo": "139.00079441/2026-80",
+    "orgaoEntidade": {
+        "cnpj": "43052497000102",
+        "razaoSocial": "DEPARTAMENTO DE ESTRADAS DE RODAGEM",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "262208",
+        "nomeUnidade": "ESP - DR.06 - TAUBATE",
+        "ufSigla": "SP",
+        "municipioNome": "Taubaté",
+        "codigoIbge": "3554102"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de material de sinalização/segurança viária",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-14T08:58:53"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-14T08:58:53",
+    "dataAberturaProposta": "2026-09-17T09:00:00",
+    "dataEncerramentoProposta": "2026-10-05T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-14T08:58:53",
+    "dataAtualizacao": "2026-09-14T15:12:56",
+    "dataAtualizacaoGlobal": "2026-09-14T15:12:56",
+    "usuarioNome": "Compras.gov.br"
+}

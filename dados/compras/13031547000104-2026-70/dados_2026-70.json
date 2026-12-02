@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 15000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "13031547000104-1-000070/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15405005001732026",
+    "linkProcessoEletronico": "https://sei.ufs.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?Q7W06n4KUJH6tFd4OsgDdd_kpbgy8wo7pOVR6XkuprkWWb4wMMd6Gv8Wd6aEANL8SOTL2GKRMUPgvWYQ3h7fEQ5AM6iQU7vojRGUT778V2Ebx3huSBuxSX96EV7BMrvT",
+    "anoCompra": 2026,
+    "sequencialCompra": 70,
+    "numeroCompra": "173",
+    "processo": "23113.020900/2026-49",
+    "orgaoEntidade": {
+        "cnpj": "13031547000104",
+        "razaoSocial": "FUNDACAO UNIVERSIDADE FEDERAL DE SERGIPE",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Sergipe",
+        "codigoIbge": "2806701",
+        "codigoUnidade": "154050",
+        "nomeUnidade": "MEC-UNIVERSIDADE FEDERAL/SE",
+        "ufSigla": "SE",
+        "municipioNome": "São Cristóvão"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preços para a eventual aquisição de Nitrogênio Líquido para atender a demanda do curso de Medicina Veterinária e Zootecnia da Universidade Federal de Sergipe, conforme condições e exigências estabelecidas no Edital e seus anexos. ",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-16T04:00:36"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-16T04:00:36",
+    "dataAberturaProposta": "2026-09-16T08:00:00",
+    "dataEncerramentoProposta": "2026-09-29T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-16T04:00:36",
+    "dataAtualizacao": "2026-09-16T04:00:36",
+    "dataAtualizacaoGlobal": "2026-09-16T04:03:50",
+    "usuarioNome": "Compras.gov.br"
+}

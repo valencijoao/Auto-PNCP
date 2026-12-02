@@ -1,0 +1,30 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76285329000108/compras/2026/247/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76285329000108/compras/2026/247/arquivos/1",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "cnpj": "76285329000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 247,
+        "dataPublicacaoPncp": "2026-11-09T13:52:36",
+        "sequencialDocumento": 1,
+        "titulo": "PREGAO_93_2026_PM__MANDAGUACU_PR_CIDADE_VAN_TETO_ALTO_EDUCACAO",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76285329000108/compras/2026/247/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76285329000108/compras/2026/247/arquivos/2",
+        "tipoDocumentoId": 16,
+        "statusAtivo": true,
+        "cnpj": "76285329000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 247,
+        "dataPublicacaoPncp": "2026-11-16T14:24:53",
+        "sequencialDocumento": 2,
+        "titulo": "mandaguacu_sam94_modelo07",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]

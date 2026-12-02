@@ -1,0 +1,63 @@
+{
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "anoCompra": 2026,
+    "dataAberturaProposta": "2026-11-18T08:00:00",
+    "dataAtualizacao": "2026-11-17T08:41:22",
+    "dataAtualizacaoGlobal": "2026-11-17T08:42:25",
+    "dataEncerramentoProposta": "2026-12-04T09:00:00",
+    "dataInclusao": "2026-11-17T08:41:22",
+    "dataPublicacaoPncp": "2026-11-17T08:41:22",
+    "emendaParlamentar": null,
+    "existeResultado": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-17T08:41:24"
+        }
+    ],
+    "informacaoComplementar": "PREVALÊNCIA DO TERMO DE REFERÊNCIA: A descrição detalhada do objeto consta no Termo de Referência (Anexo 02) que deve ser analisada cuidadosamente pelas participantes da licitação, sendo que, em caso de divergência, com a especificação divulgada pelo sitehttps://www.gov.br/compras/pt-br, prevalecerá a descrição do Termo de Referência para efetivação da contratação.",
+    "justificativaPresencial": null,
+    "linkProcessoEletronico": null,
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92628705002242026",
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "numeroCompra": "224",
+    "numeroControlePNCP": "25769548000121-1-000258/2026",
+    "objetoCompra": "Contratação de empresa para aquisição de 02 (duas) escavadeiras hidráulicas sobre esteiras e 01 (um) caminhão com plataforma, tipo caminhão prancha, em atendimento à Diretoria de Meio Ambiente e Sustentabilidade, conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos.",
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "orgaoEntidade": {
+        "cnpj": "25769548000121",
+        "esferaId": "M",
+        "poderId": "E",
+        "razaoSocial": "DEPARTAMENTO MUNICIPAL DE AGUA E ESGOTO"
+    },
+    "orgaoSubRogado": null,
+    "processo": "560",
+    "sequencialCompra": 258,
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "srp": false,
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "unidadeOrgao": {
+        "codigoIbge": "3170206",
+        "codigoUnidade": "926287",
+        "municipioNome": "Uberlândia",
+        "nomeUnidade": "DEPARTAMENTO MUN.DE ÁGUA ESGOTO DE UBERLÂNDIA",
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG"
+    },
+    "unidadeSubRogada": null,
+    "usuarioNome": "Compras.gov.br",
+    "valorTotalEstimado": 1833161.99,
+    "valorTotalHomologado": null
+}

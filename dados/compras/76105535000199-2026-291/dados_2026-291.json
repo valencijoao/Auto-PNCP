@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 811992.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "76105535000199-1-000291/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92553205000272026",
+    "linkProcessoEletronico": "https://araucaria.atende.net/autoatendimento/servicos/consulta-de-processo-digital/",
+    "anoCompra": 2026,
+    "sequencialCompra": 291,
+    "numeroCompra": "27",
+    "processo": "84.452/2026",
+    "orgaoEntidade": {
+        "cnpj": "76105535000199",
+        "razaoSocial": "MUNICIPIO DE ARAUCARIA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "925532",
+        "nomeUnidade": "MPR-PREFEITURA MUNICIPAL DE ARAUCÁRIA",
+        "ufSigla": "PR",
+        "municipioNome": "Araucária",
+        "codigoIbge": "4101804"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para locação de concentradores de Oxigênio para Oxigenoterapia domiciliar, nos termos estabelecidos no Edital e seus Anexos.",
+    "informacaoComplementar": "Em caso de existência de discordância entre as especificações e unidades de medidas do objeto, descritas no sistema compras.gov.br, prevalecerão as constantes neste aviso.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-07-31T14:34:45"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-07-31T14:34:45",
+    "dataAberturaProposta": "2026-09-10T08:00:00",
+    "dataEncerramentoProposta": "2026-09-25T08:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-07-31T14:34:45",
+    "dataAtualizacao": "2026-09-09T12:07:49",
+    "dataAtualizacaoGlobal": "2026-09-09T12:07:49",
+    "usuarioNome": "Compras.gov.br"
+}

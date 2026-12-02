@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 180724.8,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "06553861000183-1-000055/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98116705000382026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 55,
+    "numeroCompra": "38",
+    "processo": "15.778/2026",
+    "orgaoEntidade": {
+        "cnpj": "06553861000183",
+        "razaoSocial": "MUNICIPIO DE PIRIPIRI",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Piauí",
+        "codigoUnidade": "981167",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE PIRIPIRI - PI",
+        "ufSigla": "PI",
+        "municipioNome": "Piripiri",
+        "codigoIbge": "2208403"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para a Prestação integrada de serviços de locação de concentradores de oxigênio elétricos para uso domiciliar, com fornecimento de cilindros de backup e respectivas recargas de oxigênio medicinal, destinados ao atendimento dos pacientes do Programa de Oxigenoterapia Domiciliar do Município de Piripiri-PI",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-26T13:09:51"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-26T13:09:51"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-26T13:09:50",
+    "dataAberturaProposta": "2026-08-27T08:00:00",
+    "dataEncerramentoProposta": "2026-09-14T11:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-26T13:09:50",
+    "dataAtualizacao": "2026-08-26T13:09:50",
+    "dataAtualizacaoGlobal": "2026-08-26T13:10:51",
+    "usuarioNome": "Compras.gov.br"
+}

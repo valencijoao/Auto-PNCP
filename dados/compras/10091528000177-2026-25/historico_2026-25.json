@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-18T08:55:14",
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "compraOrgaoCnpj": "10091528000177",
+        "compraAno": 2026,
+        "compraSequencial": 25,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-18T08:55:15",
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "compraOrgaoCnpj": "10091528000177",
+        "compraAno": 2026,
+        "compraSequencial": 25,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Edital__PC_34__PE_10__Caminho_Ba_Refrigerado__PMB_2026__Rep",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

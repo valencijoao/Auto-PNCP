@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/49/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/49/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "25043571000134",
+        "anoCompra": 2026,
+        "sequencialCompra": 49,
+        "dataPublicacaoPncp": "2026-10-22T08:11:38",
+        "sequencialDocumento": 1,
+        "titulo": "4_EDITAL_-_PE_011-2026_-_Unidade_M_vel_-_Sec_Sa_de_Assinado.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/49/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/49/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "25043571000134",
+        "anoCompra": 2026,
+        "sequencialCompra": 49,
+        "dataPublicacaoPncp": "2026-10-22T08:12:18",
+        "sequencialDocumento": 2,
+        "titulo": "AVISO_PE_011.2026___Diario_Municipal_de_Goi_s.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/49/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/49/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "25043571000134",
+        "anoCompra": 2026,
+        "sequencialCompra": 49,
+        "dataPublicacaoPncp": "2026-10-22T08:12:44",
+        "sequencialDocumento": 3,
+        "titulo": "13735-2026_-_DFD_LICITA__O_UNIDADE_MOVEL.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/49/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/49/arquivos/4",
+        "statusAtivo": true,
+        "cnpj": "25043571000134",
+        "anoCompra": 2026,
+        "sequencialCompra": 49,
+        "dataPublicacaoPncp": "2026-10-22T08:13:12",
+        "sequencialDocumento": 4,
+        "titulo": "13735-2026_-_ETP_LICITA__O_UNIDADE_MOVEL.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/49/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/49/arquivos/5",
+        "statusAtivo": true,
+        "cnpj": "25043571000134",
+        "anoCompra": 2026,
+        "sequencialCompra": 49,
+        "dataPublicacaoPncp": "2026-10-22T08:13:42",
+        "sequencialDocumento": 5,
+        "titulo": "13735-2026_-_TERMO_DE_REFER_NCIA_LICITA__O.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

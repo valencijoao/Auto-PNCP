@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1721677.15,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00509018000113-1-002457/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=07002105001782026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 2457,
+    "numeroCompra": "178",
+    "processo": "0002975-52.2026.6.21.8000",
+    "orgaoEntidade": {
+        "cnpj": "00509018000113",
+        "razaoSocial": "TRIBUNAL SUPERIOR ELEITORAL",
+        "poderId": "J",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Sul",
+        "ufSigla": "RS",
+        "municipioNome": "Porto Alegre",
+        "codigoUnidade": "070021",
+        "nomeUnidade": "TRIBUNAL REGIONAL ELEITORAL DO RIO G.DO SUL",
+        "codigoIbge": "4314902"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de 01 (um) veículo tipo micro-ônibus/ônibus customizado como unidade móvel",
+    "informacaoComplementar": "O edital também está disponível no sítio www.tre-rs.jus.br",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-29T04:00:24"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-29T04:00:23",
+    "dataAberturaProposta": "2026-10-29T12:00:00",
+    "dataEncerramentoProposta": "2026-11-13T14:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-29T04:00:23",
+    "dataAtualizacao": "2026-10-29T04:00:23",
+    "dataAtualizacaoGlobal": "2026-10-29T04:01:03",
+    "usuarioNome": "Compras.gov.br"
+}

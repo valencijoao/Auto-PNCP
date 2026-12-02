@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11952334000181/compras/2026/3/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11952334000181/compras/2026/3/arquivos/1",
+        "cnpj": "11952334000181",
+        "anoCompra": 2026,
+        "sequencialCompra": 3,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-25T23:15:06",
+        "titulo": "AVISO_DE_LICITAO_OXIGENIO",
+        "sequencialDocumento": 1,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/278/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/278/arquivos/1",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "cnpj": "92924901000198",
+        "anoCompra": 2026,
+        "sequencialCompra": 278,
+        "dataPublicacaoPncp": "2026-11-12T13:56:51",
+        "sequencialDocumento": 1,
+        "titulo": "Edital_PE_239-2026.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/278/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/278/arquivos/2",
+        "tipoDocumentoId": 16,
+        "statusAtivo": true,
+        "cnpj": "92924901000198",
+        "anoCompra": 2026,
+        "sequencialCompra": 278,
+        "dataPublicacaoPncp": "2026-11-12T13:57:20",
+        "sequencialDocumento": 2,
+        "titulo": "Minuta_de_contrato_PE_239-2026.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/278/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/278/arquivos/3",
+        "tipoDocumentoId": 16,
+        "statusAtivo": true,
+        "cnpj": "92924901000198",
+        "anoCompra": 2026,
+        "sequencialCompra": 278,
+        "dataPublicacaoPncp": "2026-11-12T13:57:21",
+        "sequencialDocumento": 3,
+        "titulo": "DUDAB_vers_o_final.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/278/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/278/arquivos/4",
+        "tipoDocumentoId": 16,
+        "statusAtivo": true,
+        "cnpj": "92924901000198",
+        "anoCompra": 2026,
+        "sequencialCompra": 278,
+        "dataPublicacaoPncp": "2026-11-12T13:57:22",
+        "sequencialDocumento": 4,
+        "titulo": "Especificacoes_Furgao.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/278/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/278/arquivos/5",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "cnpj": "92924901000198",
+        "anoCompra": 2026,
+        "sequencialCompra": 278,
+        "dataPublicacaoPncp": "2026-11-12T13:57:22",
+        "sequencialDocumento": 5,
+        "titulo": "Compilado_DOPA_e_GC_PE_239-2026.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

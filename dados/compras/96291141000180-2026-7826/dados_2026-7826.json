@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 340335.94,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "96291141000180-1-007826/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=38018105001652026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=145755754&id_documento=145757740",
+    "anoCompra": 2026,
+    "sequencialCompra": 7826,
+    "numeroCompra": "165",
+    "processo": "006.00471151/2026-27",
+    "orgaoEntidade": {
+        "cnpj": "96291141000180",
+        "esferaId": "E",
+        "razaoSocial": "SAO PAULO SECRETARIA DA ADMINISTRACAO PENITENCIARIA",
+        "poderId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoUnidade": "380181",
+        "nomeUnidade": "ESP-DEPARTAMENTO DE ADMINISTRACAO  ADM.PENIT2",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de equipamentos de CFTV para implantação de sistema de videomonitoramento na Base de Escolta e na Base do GIR.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-12T09:19:47"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-12T09:19:46",
+    "dataAberturaProposta": "2026-11-13T08:00:00",
+    "dataEncerramentoProposta": "2026-11-26T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-12T09:19:46",
+    "dataAtualizacao": "2026-11-12T09:58:18",
+    "dataAtualizacaoGlobal": "2026-11-12T09:58:18",
+    "usuarioNome": "Compras.gov.br"
+}

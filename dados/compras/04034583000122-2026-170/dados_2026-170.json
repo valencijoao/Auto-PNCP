@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 1405318.88,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "04034583000122-1-000170/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98013905000332026",
+    "linkProcessoEletronico": "https://sei.riobranco.ac.gov.br/sei//controlador.php?acao=procedimento_trabalhar&id_procedimento=1069127",
+    "anoCompra": 2026,
+    "sequencialCompra": 170,
+    "numeroCompra": "33",
+    "processo": "0115.001290/2026-97",
+    "orgaoEntidade": {
+        "cnpj": "04034583000122",
+        "poderId": "N",
+        "esferaId": "M",
+        "razaoSocial": "MUNICIPIO DE RIO BRANCO"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Acre",
+        "ufSigla": "AC",
+        "municipioNome": "Rio Branco",
+        "codigoUnidade": "980139",
+        "nomeUnidade": "CAC-PREFEITURA MUNICIPAL DE RIO BRANCO",
+        "codigoIbge": "1200401"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Registro de Preços para eventual e futura Aquisições de Veículos tipo Caminhonete e tipo Van. ",
+    "informacaoComplementar": "Aquisições de Veículos tipo Caminhonete e tipo Van, ambos zero quilômetros, para realizar o monitoramento ambiental nas áreas prioritárias e sujeitas à incêndios e atendimento de denúncias, bem como implementação das ações educativas continuadas de sensibilização, formação e de divulgação no âmbito do Plano Operativo de Prevenção e Combate a Incêndios Florestais (PPCIF), em atendimento às necessidades da Secretaria Municipal de Meio Ambiente – SEMEIA.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-22T10:57:22"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-22T10:57:22"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-22T10:57:22",
+    "dataAberturaProposta": "2026-09-23T08:00:00",
+    "dataEncerramentoProposta": "2026-10-05T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-22T10:57:22",
+    "dataAtualizacao": "2026-09-22T10:57:22",
+    "dataAtualizacaoGlobal": "2026-09-22T10:58:26",
+    "usuarioNome": "Compras.gov.br"
+}

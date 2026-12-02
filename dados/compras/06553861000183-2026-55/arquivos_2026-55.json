@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/06553861000183/compras/2026/55/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06553861000183/compras/2026/55/arquivos/1",
+        "cnpj": "06553861000183",
+        "anoCompra": 2026,
+        "sequencialCompra": 55,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-26T13:09:51",
+        "sequencialDocumento": 1,
+        "titulo": "16 EDITAL. PE - LOCACAO DE OXIGENIO - Copia.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/15023898000190/compras/2026/84/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15023898000190/compras/2026/84/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-28T07:40:33",
+        "cnpj": "15023898000190",
+        "anoCompra": 2026,
+        "sequencialCompra": 84,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL__postes",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/15023898000190/compras/2026/84/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15023898000190/compras/2026/84/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T16:57:28",
+        "cnpj": "15023898000190",
+        "anoCompra": 2026,
+        "sequencialCompra": 84,
+        "sequencialDocumento": 2,
+        "titulo": "30_EDITAL_retificao__postes",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/15023898000190/compras/2026/84/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15023898000190/compras/2026/84/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T16:57:29",
+        "cnpj": "15023898000190",
+        "anoCompra": 2026,
+        "sequencialCompra": 84,
+        "sequencialDocumento": 3,
+        "titulo": "31.1_PUBLICAO_retificao_assinada",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

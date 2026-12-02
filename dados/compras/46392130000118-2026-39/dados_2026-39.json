@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "46392130000118-1-000039/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92501105000472026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 39,
+    "numeroCompra": "47",
+    "processo": "6017.2025/0044190-0",
+    "orgaoEntidade": {
+        "cnpj": "46392130000118",
+        "razaoSocial": "SECRETARIA MUNICIPAL DA FAZENDA",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "municipioNome": "São Paulo",
+        "ufSigla": "SP",
+        "codigoUnidade": "925011",
+        "nomeUnidade": "PMSP - SECRETARIA MUNICIPAL DA FAZENDA",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "objetoCompra": "Aquisição de 2 (duas) unidades de fornecimento ininterrupto de energia elétrica (UPS – Uninterruptible Power Supply) para o datacenter da Secretaria Municipal da Fazenda, adequação das proteções elétricas de entrada, montagem de disjuntores para os bancos de baterias pré-existentes, acompanhadas dos serviços de instalação dos novos equipamentos, seu completo comissionamento na sala técnica de\nUPS’s, a entrada assistida em produção ao final da implementação (start-up), e os respectivos serviços de garantia e suporte por um período de 60 (sessenta) meses, conforme especificações do Termo de Referência. ",
+    "informacaoComplementar": "Qualquer divergência entre as especificações contidas no Anexo II do Edital e as constantes no catálogo afeto ao sistema COMPRASGOV, PREVALECERÃO PARA TODOS OS EFEITOS AS DO ANEXO II.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-31T09:38:27"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-31T09:38:26",
+    "dataAberturaProposta": "2026-09-01T08:00:00",
+    "dataEncerramentoProposta": "2026-09-16T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-31T09:38:26",
+    "dataAtualizacao": "2026-08-31T09:38:26",
+    "dataAtualizacaoGlobal": "2026-08-31T09:38:28",
+    "usuarioNome": "Compras.gov.br"
+}

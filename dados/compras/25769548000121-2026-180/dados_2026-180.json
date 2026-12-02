@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 34757.58,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "25769548000121-1-000180/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92628705001402026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 180,
+    "numeroCompra": "140",
+    "processo": "434",
+    "orgaoEntidade": {
+        "cnpj": "25769548000121",
+        "razaoSocial": "DEPARTAMENTO MUNICIPAL DE AGUA E ESGOTO",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "codigoUnidade": "926287",
+        "nomeUnidade": "DEPARTAMENTO MUN.DE ÁGUA ESGOTO DE UBERLÂNDIA",
+        "ufSigla": "MG",
+        "municipioNome": "Uberlândia",
+        "codigoIbge": "3170206"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação para fornecimento de reagentes laboratoriais, em atendimento à Diretoria do Sistema de Abastecimento de àgua, conforme condições, quantidades e exigências estabelecidas no Termo de Referência e seus anexos.",
+    "informacaoComplementar": "PREVALÊNCIA DO TERMO DE REFERÊNCIA: A descrição detalhada do objeto consta no Termo de Referência (Anexo 02) que deve ser analisada cuidadosamente pelas participantes da licitação, sendo que, em caso de divergência, com a especificação divulgada pelo site https://www.gov.br/compras/pt-br, prevalecer· a descrição do Termo de Referência para efetivação da contratação.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-04T14:54:46"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-04T14:54:44",
+    "dataAberturaProposta": "2026-09-21T08:00:00",
+    "dataEncerramentoProposta": "2026-10-01T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-04T14:54:44",
+    "dataAtualizacao": "2026-09-18T16:20:52",
+    "dataAtualizacaoGlobal": "2026-09-18T16:20:52",
+    "usuarioNome": "Compras.gov.br"
+}

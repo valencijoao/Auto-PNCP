@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 3674652.06,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "48031918000124-1-002634/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=10232405002122026",
+    "linkProcessoEletronico": "https://sistemas.unesp.br/sigad/pages/externo/comunicado-pe.xhtml?unidade=ibilce",
+    "anoCompra": 2026,
+    "sequencialCompra": 2634,
+    "numeroCompra": "212",
+    "processo": "1293/2026",
+    "orgaoEntidade": {
+        "cnpj": "48031918000124",
+        "razaoSocial": "UNIVERSIDADE ESTADUAL PAULISTA JULIO DE MESQUITA FILHO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoIbge": "3549805",
+        "ufSigla": "SP",
+        "municipioNome": "São José do Rio Preto",
+        "codigoUnidade": "102324",
+        "nomeUnidade": "ESP-UNESP-INST.BIOC.LETRAS E C.EXATAS-C.SJRP"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de serviços de pintura predial externa nas edificações do Instituto de Biociências, Letras e Ciências Exatas – IBILCE, da UNESP, câmpus de São José do Rio Preto, compreendendo limpeza técnica, correção de trincas, tratamento e pintura de superfícies externas e de esquadrias metálicas, tratamento e impermeabilização de tijolos aparentes e, no Prédio Central, desencrustação, limpeza\ntécnica e aplicação de proteção/impermeabilização em superfícies revestidas em ladrilho hidráulico ",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-29T14:38:05"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-29T14:38:04",
+    "dataAberturaProposta": "2026-09-30T08:00:00",
+    "dataEncerramentoProposta": "2026-10-15T08:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-29T14:38:04",
+    "dataAtualizacao": "2026-09-29T14:38:04",
+    "dataAtualizacaoGlobal": "2026-09-29T14:53:37",
+    "usuarioNome": "Compras.gov.br"
+}

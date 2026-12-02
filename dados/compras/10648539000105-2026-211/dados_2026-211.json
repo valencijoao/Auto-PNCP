@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 651407.8,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "10648539000105-1-000211/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15813705006002026",
+    "linkProcessoEletronico": "https://suap.ifsuldeminas.edu.br/processo_eletronico/processo/113326/",
+    "anoCompra": 2026,
+    "sequencialCompra": 211,
+    "numeroCompra": "600",
+    "processo": "23346.001991.2026-80",
+    "orgaoEntidade": {
+        "cnpj": "10648539000105",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DO SUL DE MINAS GERAIS",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Pouso Alegre",
+        "codigoIbge": "3152501",
+        "codigoUnidade": "158137",
+        "nomeUnidade": "INST.FED.DE EDUC.,CIENC.E TEC.DO SUL DE MG"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "MUZ - EVENTUAL AQUISIÇÃO DE GASES PARA DIVERSOS SETORES DA INSTITUIÇÃO",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-17T04:00:25"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-17T04:00:24",
+    "dataAberturaProposta": "2026-09-28T08:00:00",
+    "dataEncerramentoProposta": "2026-10-08T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-17T04:00:24",
+    "dataAtualizacao": "2026-09-28T04:04:13",
+    "dataAtualizacaoGlobal": "2026-09-28T04:04:13",
+    "usuarioNome": "Compras.gov.br"
+}

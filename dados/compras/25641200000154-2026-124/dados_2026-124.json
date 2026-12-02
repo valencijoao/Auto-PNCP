@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 412940.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "25641200000154-1-000124/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92712105000052026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 124,
+    "numeroCompra": "5",
+    "processo": "116/2026",
+    "orgaoEntidade": {
+        "cnpj": "25641200000154",
+        "razaoSocial": "CAMARA MUNICIPAL DE TRES CORACOES",
+        "poderId": "L",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Três Corações",
+        "codigoIbge": "3169307",
+        "codigoUnidade": "927121",
+        "nomeUnidade": "MMG-CAMARA MUNICIPAL DE TRÊS CORAÇÕES"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Aquisição de veículo automotor novo, tipo VAN de passageiros, zero quilômetro, destinado ao atendimento das demandas institucionais da Câmara Municipal de Três Corações/MG.",
+    "informacaoComplementar": "Veículo automotor tipo VAN de passageiros, novo, zero quilômetro, ano/modelo correspondente ao exercício vigente ou superior, com capacidade mínima de 15 (quinze) passageiros além do motorista, motorização a diesel, direção hidráulica ou elétrica, ar-condicionado, freios ABS, airbags, vidros e travas com controle centralizado, sistema de som/rádio com entrada para reprodução de mídia, porta lateral deslizante que facilite embarque e desembarque, garantia de fábrica de no mínimo 12 (doze) meses, atendendo integralmente às normas do CONTRAN e demais legislações vigentes aplicáveis ao transporte de passageiros.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-30T13:03:08"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-30T13:03:07",
+    "dataAberturaProposta": "2026-10-01T08:00:00",
+    "dataEncerramentoProposta": "2026-10-14T13:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-30T13:03:07",
+    "dataAtualizacao": "2026-09-30T13:03:07",
+    "dataAtualizacaoGlobal": "2026-09-30T13:07:08",
+    "usuarioNome": "Compras.gov.br"
+}

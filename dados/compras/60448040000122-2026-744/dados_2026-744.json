@@ -1,0 +1,63 @@
+{
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "anoCompra": 2026,
+    "dataAberturaProposta": "2026-11-18T08:00:00",
+    "dataAtualizacao": "2026-11-17T14:09:59",
+    "dataAtualizacaoGlobal": "2026-11-17T14:11:02",
+    "dataEncerramentoProposta": "2026-12-01T09:00:00",
+    "dataInclusao": "2026-11-17T14:09:59",
+    "dataPublicacaoPncp": "2026-11-17T14:09:59",
+    "emendaParlamentar": null,
+    "existeResultado": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-17T14:09:59"
+        }
+    ],
+    "informacaoComplementar": null,
+    "justificativaPresencial": null,
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=135280347",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09230105004962026",
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "numeroCompra": "496",
+    "numeroControlePNCP": "60448040000122-1-000744/2026",
+    "objetoCompra": "MAMADEIRA POLIC/TRANSP(COMPLETA)CAPACIDADE APROXIMADA DE 150, MAMADEIRA POLIC.(COMPLETA-MINI)CAPACIDADE APROXIMADA 80ML, MAMADEIRA POLIC/TRANSP.(COMPLETA) CP.240CM3",
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "orgaoEntidade": {
+        "cnpj": "60448040000122",
+        "esferaId": "E",
+        "poderId": "E",
+        "razaoSocial": "HOSPITAL DAS CLINICAS DA FACULDADE DE MEDICINA DA U S P"
+    },
+    "orgaoSubRogado": null,
+    "processo": "145.00022694/2026-57",
+    "sequencialCompra": 744,
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "srp": true,
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "unidadeOrgao": {
+        "codigoIbge": "3550308",
+        "codigoUnidade": "092301",
+        "municipioNome": "São Paulo",
+        "nomeUnidade": "ESP-HOSPITAL DAS CLINICAS DE SAO PAULO",
+        "ufNome": "São Paulo",
+        "ufSigla": "SP"
+    },
+    "unidadeSubRogada": null,
+    "usuarioNome": "Compras.gov.br",
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null
+}

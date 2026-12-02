@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 2200000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00508903000188-1-001689/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09001505000312026",
+    "linkProcessoEletronico": "https://sei.trf3.jus.br/sei/controlador_externo.php?acao=usuario_externo_logar&id_orgao_acesso_externo=1",
+    "anoCompra": 2026,
+    "sequencialCompra": 1689,
+    "numeroCompra": "31",
+    "processo": "0000736-38.2026.4.03.8002",
+    "orgaoEntidade": {
+        "cnpj": "00508903000188",
+        "razaoSocial": "JUSTICA FEDERAL DE PRIMEIRA INSTANCIA",
+        "poderId": "J",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Mato Grosso do Sul",
+        "codigoUnidade": "090015",
+        "nomeUnidade": "JUSTICA FEDERAL DE 1A. INSTANCIA/MS",
+        "ufSigla": "MS",
+        "municipioNome": "Campo Grande",
+        "codigoIbge": "5002704"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de preços para aquisição de veículos blindados, conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-02T10:41:04"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-02T10:41:04",
+    "dataAberturaProposta": "2026-09-03T08:00:00",
+    "dataEncerramentoProposta": "2026-09-16T11:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-02T10:41:04",
+    "dataAtualizacao": "2026-09-02T10:41:04",
+    "dataAtualizacaoGlobal": "2026-09-02T10:42:08",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 113812.35,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "44477909000100-1-000875/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98668105000292026",
+    "linkProcessoEletronico": "https://www.gov.br/compras/pt-br",
+    "anoCompra": 2026,
+    "sequencialCompra": 875,
+    "numeroCompra": "29",
+    "processo": "102/2026",
+    "orgaoEntidade": {
+        "cnpj": "44477909000100",
+        "razaoSocial": "MUNICIPIO DE MARILIA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Marília",
+        "codigoIbge": "3529005",
+        "codigoUnidade": "986681",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE MARILIA - SP"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "PE 102-2026 - O objeto da presente licitação é a contratação de empresa para fornecimento de oxigênio gasoso medicinal, incluindo o fornecimento de cilindros em regime de comodato e reposição mediante troca de cilindros vazios por cilindros cheios, destinados à Secretaria Municipal da Saúde, conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-28T09:34:26"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-28T09:34:26"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-28T09:34:25",
+    "dataAberturaProposta": "2026-09-28T10:00:00",
+    "dataEncerramentoProposta": "2026-10-13T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-28T09:34:25",
+    "dataAtualizacao": "2026-09-28T09:34:25",
+    "dataAtualizacaoGlobal": "2026-09-28T09:35:26",
+    "usuarioNome": "Compras.gov.br"
+}

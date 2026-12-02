@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/65708786000141/compras/2026/88/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/65708786000141/compras/2026/88/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T14:33:24",
+        "cnpj": "65708786000141",
+        "anoCompra": 2026,
+        "sequencialCompra": 88,
+        "sequencialDocumento": 1,
+        "titulo": "01_-_Pregao_Eletronico_036.pdf.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/65708786000141/compras/2026/88/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/65708786000141/compras/2026/88/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T14:33:31",
+        "cnpj": "65708786000141",
+        "anoCompra": 2026,
+        "sequencialCompra": 88,
+        "sequencialDocumento": 2,
+        "titulo": "02_-_Estudo_Tecnico_Preliminar.pdf.pdf",
+        "tipoDocumentoId": 7,
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/65708786000141/compras/2026/88/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/65708786000141/compras/2026/88/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T14:33:57",
+        "cnpj": "65708786000141",
+        "anoCompra": 2026,
+        "sequencialCompra": 88,
+        "sequencialDocumento": 3,
+        "titulo": "03_-_Modelo_de_Propostas_e_Declaracoes.docx.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/65708786000141/compras/2026/88/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/65708786000141/compras/2026/88/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T14:34:11",
+        "cnpj": "65708786000141",
+        "anoCompra": 2026,
+        "sequencialCompra": 88,
+        "sequencialDocumento": 4,
+        "titulo": "04_-_Aviso_de_Licitacao.pdf.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]

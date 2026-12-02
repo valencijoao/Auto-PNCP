@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 3610.36,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00444232000139-1-001532/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16800606003302026",
+    "linkProcessoEletronico": "https://imbel.sei.gov.br/sei",
+    "anoCompra": 2026,
+    "sequencialCompra": 1532,
+    "numeroCompra": "330",
+    "processo": "168006-330/2026",
+    "orgaoEntidade": {
+        "cnpj": "00444232000139",
+        "razaoSocial": "INDUSTRIA DE MATERIAL BELICO DO BRASIL IMBEL",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Juiz de Fora",
+        "nomeUnidade": "INDUSTRIA DE MATERIAL BELICO DO BRASIL/FJF",
+        "codigoUnidade": "168006",
+        "codigoIbge": "3136702"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "codigo": 19
+    },
+    "objetoCompra": "Aquisição de Soft Starter trifásico - Chave de partida suave conforme RC 145/2026 DVAPRO/SEME e documentação SEI 2366/2026-46",
+    "informacaoComplementar": "SEI 2366/2026-46",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-10T10:57:27"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-10T10:57:26",
+    "dataAberturaProposta": "2026-11-10T11:00:00",
+    "dataEncerramentoProposta": "2026-11-17T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-10T10:57:26",
+    "dataAtualizacao": "2026-11-10T10:57:26",
+    "dataAtualizacaoGlobal": "2026-11-10T10:58:30",
+    "usuarioNome": "Compras.gov.br"
+}

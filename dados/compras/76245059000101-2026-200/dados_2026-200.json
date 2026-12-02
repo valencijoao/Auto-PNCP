@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 926666.67,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "76245059000101-1-000200/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98778905000932026",
+    "linkProcessoEletronico": "https://www.primeirodemaio.pr.gov.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 200,
+    "numeroCompra": "93",
+    "processo": "65/2026",
+    "orgaoEntidade": {
+        "cnpj": "76245059000101",
+        "razaoSocial": "MUNICIPIO DE PRIMEIRO DE MAIO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Primeiro de Maio",
+        "codigoUnidade": "987789",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE PRIMEIRO DE MAIO - PR",
+        "codigoIbge": "4120507"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de Equipamento Rodoviário, sendo: 01 (um) Caminhão Caçamba Basculante 6x4, CONVÊNIO Nº 839/2026 – SECID/PARANACIDADE.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-20T14:23:21"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-20T14:23:21",
+    "dataAberturaProposta": "2026-10-21T09:00:00",
+    "dataEncerramentoProposta": "2026-11-09T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-20T14:23:21",
+    "dataAtualizacao": "2026-10-20T15:05:13",
+    "dataAtualizacaoGlobal": "2026-10-20T15:05:13",
+    "usuarioNome": "Compras.gov.br"
+}

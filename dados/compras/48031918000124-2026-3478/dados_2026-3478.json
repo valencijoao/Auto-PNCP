@@ -1,0 +1,63 @@
+{
+    "amparoLegal": {
+        "codigo": 19,
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "nome": "Lei 14.133/2021, Art. 75, II"
+    },
+    "anoCompra": 2026,
+    "dataAberturaProposta": "2026-11-23T08:00:00",
+    "dataAtualizacao": "2026-11-19T15:08:03",
+    "dataAtualizacaoGlobal": "2026-11-19T15:09:07",
+    "dataEncerramentoProposta": "2026-11-27T08:00:00",
+    "dataInclusao": "2026-11-19T15:08:03",
+    "dataPublicacaoPncp": "2026-11-19T15:08:03",
+    "emendaParlamentar": null,
+    "existeResultado": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-19T15:08:04"
+        }
+    ],
+    "informacaoComplementar": null,
+    "justificativaPresencial": null,
+    "linkProcessoEletronico": "https://sistemas.unesp.br/sigad/pages/externo/comunicado-pe.xhtml?unidade=fmv",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=10233606000692026",
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "numeroCompra": "69",
+    "numeroControlePNCP": "48031918000124-1-003478/2026",
+    "objetoCompra": "Contratação de empresa especializada na prestação de serviços de sinalização viária horizontal, vertical e pintura de guias/meio-fio, com fornecimento integral de materiais, mão de obra, ferramentas, equipamentos e transporte necessários para a execução dos serviços nas dependências internas da Faculdade de Medicina Veterinária do Campus de Araçatuba.",
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "orgaoEntidade": {
+        "cnpj": "48031918000124",
+        "esferaId": "E",
+        "poderId": "E",
+        "razaoSocial": "UNIVERSIDADE ESTADUAL PAULISTA JULIO DE MESQUITA FILHO"
+    },
+    "orgaoSubRogado": null,
+    "processo": "536/2026",
+    "sequencialCompra": 3478,
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "srp": false,
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "unidadeOrgao": {
+        "codigoIbge": "3502804",
+        "codigoUnidade": "102336",
+        "municipioNome": "Araçatuba",
+        "nomeUnidade": "ESP-UNESP-FACUL MEDICINA VETERIN.-C.ARACATUBA",
+        "ufNome": "São Paulo",
+        "ufSigla": "SP"
+    },
+    "unidadeSubRogada": null,
+    "usuarioNome": "Compras.gov.br",
+    "valorTotalEstimado": 65259.31,
+    "valorTotalHomologado": null
+}

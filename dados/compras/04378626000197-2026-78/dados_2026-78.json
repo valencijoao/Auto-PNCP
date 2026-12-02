@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 374612.9,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "04378626000197-1-000078/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15403905001342026",
+    "linkProcessoEletronico": "https://sei.ufam.edu.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=3478931&infra_sistema=100000100&infra_unidade_atual=110000110&infra_hash=8e92ec747849e74d742b0292d5f130316ed4808966d91793c80df3b2bb469b8a",
+    "anoCompra": 2026,
+    "sequencialCompra": 78,
+    "numeroCompra": "134",
+    "processo": "23105.017166/2026-30",
+    "orgaoEntidade": {
+        "cnpj": "04378626000197",
+        "razaoSocial": "FUNDACAO UNIVERSIDADE DO AMAZONAS",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Amazonas",
+        "ufSigla": "AM",
+        "municipioNome": "Manaus",
+        "codigoUnidade": "154039",
+        "nomeUnidade": "FUNDACAO UNIVERSIDADE DO AMAZONAS/AM",
+        "codigoIbge": "1302603"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de gases criogênicos para a Divisão de Central Analítica do Centro de Apoio Multidisciplinar - CAM.",
+    "informacaoComplementar": "Aquisição de gases criogênicos e especiais para a Divisão de Central Analítica do Centro de Apoio Multidisciplinar - CAM/UFAM",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-13T07:00:18"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-13T07:00:18",
+    "dataAberturaProposta": "2026-10-13T09:00:00",
+    "dataEncerramentoProposta": "2026-10-23T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-13T07:00:18",
+    "dataAtualizacao": "2026-10-13T07:00:18",
+    "dataAtualizacaoGlobal": "2026-10-13T07:01:06",
+    "usuarioNome": "Compras.gov.br"
+}

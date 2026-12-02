@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46668596000101/compras/2026/174/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46668596000101/compras/2026/174/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-24T11:53:22",
+        "cnpj": "46668596000101",
+        "anoCompra": 2026,
+        "sequencialCompra": 174,
+        "sequencialDocumento": 1,
+        "titulo": "Pregao_Eletronico_n_482026__Kit_lanche",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

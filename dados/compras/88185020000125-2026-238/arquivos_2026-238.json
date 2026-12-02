@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88185020000125/compras/2026/238/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88185020000125/compras/2026/238/arquivos/1",
+        "tipoDocumentoId": 2,
+        "cnpj": "88185020000125",
+        "anoCompra": 2026,
+        "sequencialCompra": 238,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-02T12:21:16",
+        "sequencialDocumento": 1,
+        "titulo": "EDI",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88185020000125/compras/2026/238/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88185020000125/compras/2026/238/arquivos/2",
+        "tipoDocumentoId": 7,
+        "cnpj": "88185020000125",
+        "anoCompra": 2026,
+        "sequencialCompra": 238,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-02T12:21:17",
+        "sequencialDocumento": 2,
+        "titulo": "ETP",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88185020000125/compras/2026/238/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88185020000125/compras/2026/238/arquivos/3",
+        "tipoDocumentoId": 16,
+        "cnpj": "88185020000125",
+        "anoCompra": 2026,
+        "sequencialCompra": 238,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-02T12:21:34",
+        "sequencialDocumento": 3,
+        "titulo": "PUE",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]

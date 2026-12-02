@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44847663000111/compras/2026/843/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44847663000111/compras/2026/843/arquivos/1",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-22T10:42:24",
+        "cnpj": "44847663000111",
+        "anoCompra": 2026,
+        "sequencialCompra": 843,
+        "sequencialDocumento": 1,
+        "titulo": "PE_152_26_ARP",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44847663000111/compras/2026/843/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44847663000111/compras/2026/843/arquivos/2",
+        "tipoDocumentoId": 16,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-22T10:42:25",
+        "cnpj": "44847663000111",
+        "anoCompra": 2026,
+        "sequencialCompra": 843,
+        "sequencialDocumento": 2,
+        "titulo": "ServdePintura2",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44847663000111/compras/2026/843/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44847663000111/compras/2026/843/arquivos/3",
+        "tipoDocumentoId": 4,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-22T10:42:26",
+        "cnpj": "44847663000111",
+        "anoCompra": 2026,
+        "sequencialCompra": 843,
+        "sequencialDocumento": 3,
+        "titulo": "TR",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44847663000111/compras/2026/843/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44847663000111/compras/2026/843/arquivos/4",
+        "tipoDocumentoId": 7,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-22T10:42:27",
+        "cnpj": "44847663000111",
+        "anoCompra": 2026,
+        "sequencialCompra": 843,
+        "sequencialDocumento": 4,
+        "titulo": "ETP",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    }
+]

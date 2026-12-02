@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/77007474000190/compras/2026/100/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/77007474000190/compras/2026/100/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-29T13:23:58",
+        "cnpj": "77007474000190",
+        "anoCompra": 2026,
+        "sequencialCompra": 100,
+        "sequencialDocumento": 1,
+        "titulo": "Minuta_Edital_Retificada_Prego_29.2026",
+        "tipoDocumentoId": 2
+    }
+]

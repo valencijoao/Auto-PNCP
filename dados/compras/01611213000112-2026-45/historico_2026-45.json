@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-14T10:53:30",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "Fiorilli Software",
+        "compraOrgaoCnpj": "01611213000112",
+        "compraAno": 2026,
+        "compraSequencial": 45,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-14T10:53:31",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "14._Edital_PE_24.SL.2026_OXIGENIO_2026.pdf.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "Fiorilli Software",
+        "compraOrgaoCnpj": "01611213000112",
+        "compraAno": 2026,
+        "compraSequencial": 45,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

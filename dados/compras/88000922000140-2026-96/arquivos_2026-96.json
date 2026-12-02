@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88000922000140/compras/2026/96/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88000922000140/compras/2026/96/arquivos/1",
+        "cnpj": "88000922000140",
+        "anoCompra": 2026,
+        "sequencialCompra": 96,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-30T08:34:23",
+        "sequencialDocumento": 1,
+        "titulo": "Edital_Preg_o_Eletr_nico_SRP_n__67.2026.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88000922000140/compras/2026/96/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88000922000140/compras/2026/96/arquivos/2",
+        "cnpj": "88000922000140",
+        "anoCompra": 2026,
+        "sequencialCompra": 96,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-30T08:34:26",
+        "sequencialDocumento": 2,
+        "titulo": "Estudo_T_cnico_Preliminar.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88000922000140/compras/2026/96/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88000922000140/compras/2026/96/arquivos/3",
+        "cnpj": "88000922000140",
+        "anoCompra": 2026,
+        "sequencialCompra": 96,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-30T08:34:26",
+        "sequencialDocumento": 3,
+        "titulo": "Termo_de_Refer_ncias_PE_67.2026.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88000922000140/compras/2026/96/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88000922000140/compras/2026/96/arquivos/4",
+        "cnpj": "88000922000140",
+        "anoCompra": 2026,
+        "sequencialCompra": 96,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-30T08:34:27",
+        "sequencialDocumento": 4,
+        "titulo": "Edital_Preg_o_Eletr_nico_SRP_n__67.2026_retificado.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88000922000140/compras/2026/96/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88000922000140/compras/2026/96/arquivos/5",
+        "cnpj": "88000922000140",
+        "anoCompra": 2026,
+        "sequencialCompra": 96,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-30T08:34:27",
+        "sequencialDocumento": 5,
+        "titulo": "Termo_de_Refer_ncias_PE_67.2026_-_ret.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

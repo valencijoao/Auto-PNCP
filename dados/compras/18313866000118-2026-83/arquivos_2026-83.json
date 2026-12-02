@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br:16775/pncp-api/v1/orgaos/18313866000118/compras/2026/83/arquivos/1",
+        "url": "https://pncp.gov.br:16775/pncp-api/v1/orgaos/18313866000118/compras/2026/83/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "18313866000118",
+        "anoCompra": 2026,
+        "sequencialCompra": 83,
+        "dataPublicacaoPncp": "2026-10-27T09:47:39",
+        "sequencialDocumento": 1,
+        "titulo": "Pregao_Eletronico_0662026_Veiculos.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

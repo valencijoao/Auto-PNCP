@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11417287000176/compras/2026/18/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11417287000176/compras/2026/18/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-02T10:22:59",
+        "cnpj": "11417287000176",
+        "anoCompra": 2026,
+        "sequencialCompra": 18,
+        "sequencialDocumento": 1,
+        "titulo": "5 Edital PL 012 PE 005 - Gases Medicinais.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

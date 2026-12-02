@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "15126437000305-1-003593/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15500905000372026",
+    "linkProcessoEletronico": "https://sei.ebserh.gov.br/sei/modulos/ebserh/tlc/md_ebserh_tlc_processo_exibir.php?hash=MmRlNTc4MzFhZTAwM2Q4NjE1N2NmNTQ4ZGI5ZDFkZmM3OGJkM2I3ZGMzSnpQWHg4ZVUwelRIZzRaazE1T0dzOWZId3pOREUxTUh4OA==",
+    "anoCompra": 2026,
+    "sequencialCompra": 3593,
+    "numeroCompra": "37",
+    "processo": "23522.034786/2025-31",
+    "orgaoEntidade": {
+        "cnpj": "15126437000305",
+        "razaoSocial": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoIbge": "5300108",
+        "codigoUnidade": "155009",
+        "nomeUnidade": "HOSPITAL UNIVERSITÁRIO DE BRASÍLIA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "AQUISIÇÃO DE SOLUÇÃO DE REDE SEM FIO WLAN - WI-FI, COM FORNECIMENTO DE EQUIPAMENTOS, SISTEMA DE GERENCIAMENTO INTEGRADO, SISTEMA DE CONTROLE DE ACESSO - NAC, SERVIÇO DE INSTALAÇÃO, CONFIGURAÇÃO E TREINAMENTO, GARANTIA E SUPORTE TÉCNICO ON-SITE POR 60 MESES PARA ATENDER O HUB-UNB E SERVIÇO DE SITE SURVEY PARA O HOSPITAL UNIVERSITÁRIO DE BRASÍLIA.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-08T04:00:09"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-08T04:00:08",
+    "dataAberturaProposta": "2026-09-14T08:00:00",
+    "dataEncerramentoProposta": "2026-10-13T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-08T04:00:08",
+    "dataAtualizacao": "2026-09-14T04:04:24",
+    "dataAtualizacaoGlobal": "2026-09-14T04:04:24",
+    "usuarioNome": "Compras.gov.br"
+}

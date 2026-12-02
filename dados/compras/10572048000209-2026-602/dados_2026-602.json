@@ -1,0 +1,68 @@
+{
+    "valorTotalEstimado": 21200.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "10572048000209-1-000602/2026",
+    "linkSistemaOrigem": "www.peintegrado.pe.gov.br/Portal/Pages/DispensaLicitacoes.aspx?ncdmodulo=19&sdsprocesso=0613.2026.CCD.DL.0596.HR&nCdProcesso=170996&nCdSituacao=2",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 602,
+    "numeroCompra": "613",
+    "processo": "0613.2026.CCD.DL.0596.HR",
+    "orgaoEntidade": {
+        "cnpj": "10572048000209",
+        "razaoSocial": "SECRETARIA DE SAUDE",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pernambuco",
+        "ufSigla": "PE",
+        "municipioNome": "Recife",
+        "codigoIbge": "2611606",
+        "nomeUnidade": "[P]-HOSPITAL DA RESTAURAÇÃO",
+        "codigoUnidade": "5765"
+    },
+    "orgaoSubRogado": {
+        "cnpj": "10572048000209",
+        "razaoSocial": "SECRETARIA DE SAUDE",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeSubRogada": {
+        "ufNome": "Pernambuco",
+        "ufSigla": "PE",
+        "municipioNome": "Recife",
+        "codigoIbge": "2611606",
+        "nomeUnidade": "[P]-HOSPITAL DA RESTAURAÇÃO",
+        "codigoUnidade": "5765"
+    },
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "codigo": 19
+    },
+    "objetoCompra": "VALVULA REGULADORA DE PRESSAO - PARA REDE CANALIZADA, DE OXIGENIO, CORPO DE METAL CROMADO, CONEXOES DE ENTRADA SEGUNDO ABNT E SAIDA SEGUNDO DISS-ABNT, MANOMETRO ANEROIDE COM ESCALA DE 0 A 10 KG/CM2, P",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-19T09:28:43",
+    "dataAberturaProposta": "2026-11-19T09:35:00",
+    "dataEncerramentoProposta": "2026-11-25T09:35:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-19T09:28:43",
+    "dataAtualizacao": "2026-11-19T09:38:44",
+    "dataAtualizacaoGlobal": "2026-11-19T09:38:44",
+    "usuarioNome": "Secretaria de Administração do Estado de Pernambuco"
+}

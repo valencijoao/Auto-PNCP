@@ -1,0 +1,22 @@
+[
+    {
+        "numeroControlePNCPCompra": "00082024000137-1-000029/2026",
+        "fonteOrcamentaria": {
+            "id": 5,
+            "nome": "Organismo Internacional",
+            "descricao": "Recurso proveniente de empréstimo ou doação oriundos de agência oficial de cooperação estrangeira ou de organismo financeiro do qual o Brasil seja parte, conforme os incisos I e II do § 3º do artigo 1º da Lei nº 14.133/2021.",
+            "statusAtivo": true
+        },
+        "dataInclusao": "2026-09-01T13:58:47"
+    },
+    {
+        "numeroControlePNCPCompra": "00082024000137-1-000029/2026",
+        "fonteOrcamentaria": {
+            "id": 6,
+            "nome": "Distrital",
+            "descricao": "Recurso orçamentário distrital disponível e devidamente vinculado à despesa que será realizada.",
+            "statusAtivo": true
+        },
+        "dataInclusao": "2026-09-01T13:58:47"
+    }
+]

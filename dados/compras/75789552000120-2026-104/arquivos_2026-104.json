@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/75789552000120/compras/2026/104/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/75789552000120/compras/2026/104/arquivos/1",
+        "cnpj": "75789552000120",
+        "anoCompra": 2026,
+        "sequencialCompra": 104,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-03T15:32:08",
+        "sequencialDocumento": 1,
+        "titulo": "Edital BNC PREGAO 045-2026 - OXIGENIO MEDICINAL.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/75789552000120/compras/2026/104/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/75789552000120/compras/2026/104/arquivos/2",
+        "cnpj": "75789552000120",
+        "anoCompra": 2026,
+        "sequencialCompra": 104,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-03T15:32:16",
+        "sequencialDocumento": 2,
+        "titulo": "A V I S O  D E  E D I T A L - OXIGENIO MEDICINAL.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/75789552000120/compras/2026/104/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/75789552000120/compras/2026/104/arquivos/3",
+        "cnpj": "75789552000120",
+        "anoCompra": 2026,
+        "sequencialCompra": 104,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-03T15:32:17",
+        "sequencialDocumento": 3,
+        "titulo": "ETP - OXIGENIO MEDICINAL.pdf",
+        "tipoDocumentoId": 7,
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/75789552000120/compras/2026/104/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/75789552000120/compras/2026/104/arquivos/4",
+        "cnpj": "75789552000120",
+        "anoCompra": 2026,
+        "sequencialCompra": 104,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-03T15:32:17",
+        "sequencialDocumento": 4,
+        "titulo": "TERMO DE REFERENCIA - OXIGENIO MEDICINAL.pdf",
+        "tipoDocumentoId": 4,
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    }
+]

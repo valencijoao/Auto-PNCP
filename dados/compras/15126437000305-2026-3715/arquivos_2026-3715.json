@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/3715/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/3715/arquivos/1",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-15T04:00:18",
+        "cnpj": "15126437000305",
+        "anoCompra": 2026,
+        "sequencialCompra": 3715,
+        "sequencialDocumento": 1,
+        "titulo": "Termo de Referencia e seus anexos.pdf",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/3715/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/3715/arquivos/2",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-15T04:01:06",
+        "cnpj": "15126437000305",
+        "anoCompra": 2026,
+        "sequencialCompra": 3715,
+        "sequencialDocumento": 2,
+        "titulo": "SEI_65020443_CONJUR___Edital_Pregao_Bens___RCC_3.0 (1).pdf",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/3715/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/3715/arquivos/3",
+        "tipoDocumentoNome": "Minuta do Contrato",
+        "tipoDocumentoDescricao": "Minuta do Contrato",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-15T04:01:12",
+        "cnpj": "15126437000305",
+        "anoCompra": 2026,
+        "sequencialCompra": 3715,
+        "sequencialDocumento": 3,
+        "titulo": "SEI_64197585_CONJUR___Contrato_Bens__cont____RCC_3.0.pdf",
+        "tipoDocumentoId": 3
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/3715/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/3715/arquivos/4",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-15T04:01:18",
+        "cnpj": "15126437000305",
+        "anoCompra": 2026,
+        "sequencialCompra": 3715,
+        "sequencialDocumento": 4,
+        "titulo": "SEI_64239625_CONJUR___Termo_de_Comodato___RCC_3.0.pdf",
+        "tipoDocumentoId": 16
+    }
+]

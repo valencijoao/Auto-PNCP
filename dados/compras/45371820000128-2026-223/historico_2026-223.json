@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-08-25T17:33:34",
+        "usuarioNome": "BLL Compras",
+        "compraOrgaoCnpj": "45371820000128",
+        "compraAno": 2026,
+        "itemNumero": null,
+        "itemResultadoSequencial": null,
+        "compraSequencial": 223,
+        "itemResultadoNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-08-25T17:33:34",
+        "usuarioNome": "BLL Compras",
+        "compraOrgaoCnpj": "45371820000128",
+        "compraAno": 2026,
+        "itemNumero": null,
+        "itemResultadoSequencial": null,
+        "compraSequencial": 223,
+        "itemResultadoNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Prego_Eletrnico_043.26__Locao_CPAP_BIPAP_e_ventilado_pulmonar_SADE",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

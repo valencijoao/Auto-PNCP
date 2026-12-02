@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 726125.62,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46634580000170-1-000077/2026",
+    "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]NSyjuIQGufBIPG7_Jn1DeBCW0JsLxC9DLAqMsS_rRlKmsdBFLXUzkmfcRh/K6cxJCFFjxcSi_OoXk68C12oMSLmTZufVdolfRiZvYK7UBy0=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 77,
+    "numeroCompra": "23",
+    "processo": "274/2026",
+    "orgaoEntidade": {
+        "cnpj": "46634580000170",
+        "poderId": "N",
+        "esferaId": "M",
+        "razaoSocial": "MUNICIPIO DE PORANGABA"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Porangaba",
+        "codigoUnidade": "1",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE PORANGABA - SP",
+        "codigoIbge": "3540507"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "AQUISIÇÃO DE VEÍCULOS TIPO MINIVAN 07 LUGARES, VAN PARA TRANSPORTE DE PASSAGEIROS CAPACIDADE 20+1 LUGARES E HATCH 100% ELÉTRICO, DE ACORDO COM AS QUANTIDADES E DESCRIÇÕES CONSTANTES NO TERMO DE REFERÊNCIA.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-17T14:45:04"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-17T14:45:04",
+    "dataAberturaProposta": "2026-09-18T00:01:00",
+    "dataEncerramentoProposta": "2026-10-02T09:45:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-17T14:45:04",
+    "dataAtualizacao": "2026-09-17T14:45:04",
+    "dataAtualizacaoGlobal": "2026-09-17T14:45:04",
+    "usuarioNome": "BLL Compras"
+}

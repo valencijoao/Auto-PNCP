@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-18T07:54:22",
+        "categoriaLogManutencaoNome": "Contratação",
+        "itemNumero": null,
+        "compraOrgaoCnpj": "55293427000117",
+        "compraAno": 2026,
+        "compraSequencial": 214,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "usuarioNome": "Governançabrasil Tecnologia e Gestão em Serviços",
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-18T07:54:22",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "itemNumero": null,
+        "compraOrgaoCnpj": "55293427000117",
+        "compraAno": 2026,
+        "compraSequencial": 214,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "usuarioNome": "Governançabrasil Tecnologia e Gestão em Serviços",
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Edital",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão"
+    }
+]

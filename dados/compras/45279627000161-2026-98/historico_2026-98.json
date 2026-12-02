@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-20T13:39:06",
+        "usuarioNome": "BLL Compras",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação",
+        "compraAno": 2026,
+        "compraOrgaoCnpj": "45279627000161",
+        "compraSequencial": 98,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-20T13:39:07",
+        "usuarioNome": "BLL Compras",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "EDITAL_PE_47__2026__RP_OXIGNIO_MEDICINAL__ASSINADA",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "compraAno": 2026,
+        "compraOrgaoCnpj": "45279627000161",
+        "compraSequencial": 98,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

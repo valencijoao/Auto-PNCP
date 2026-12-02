@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "15126437000305-1-003816/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15590305000622026",
+    "linkProcessoEletronico": "https://sei.ebserh.gov.br/sei/modulos/ebserh/tlc/md_ebserh_tlc_processo_exibir.php?hash=OTQ0MGI1MmJlZTU3YjMzODc4YmRhNzYzZjlmNTUwODNjNzcyNzZmOWMzSnpQWHg4ZVUxbVVIbHphazk0YzJNOWZId3pORFF5TW54OA==",
+    "anoCompra": 2026,
+    "sequencialCompra": 3816,
+    "numeroCompra": "62",
+    "processo": "23765.007531/2026-24",
+    "orgaoEntidade": {
+        "cnpj": "15126437000305",
+        "razaoSocial": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Juiz de Fora",
+        "codigoUnidade": "155903",
+        "nomeUnidade": "HOSPITAL UNIVERSITÁRIO DE JUIZ DE FORA",
+        "codigoIbge": "3136702"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresas para fornecimento de Gases Medicinais, com disponibilização de equipamentos e cilindros em regime de comodato para o sistema centralizado de suprimento de gases medicinais e especiais do Hospital Universitário de Juiz de Fora, filial HU Brasil",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-22T04:00:21"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-22T04:00:21",
+    "dataAberturaProposta": "2026-11-06T08:00:00",
+    "dataEncerramentoProposta": "2026-11-18T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-22T04:00:21",
+    "dataAtualizacao": "2026-11-06T04:04:13",
+    "dataAtualizacaoGlobal": "2026-11-06T04:04:13",
+    "usuarioNome": "Compras.gov.br"
+}

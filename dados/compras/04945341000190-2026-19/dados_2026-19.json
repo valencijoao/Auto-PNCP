@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "04945341000190-1-000019/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92580205000072026",
+    "linkProcessoEletronico": "https://www.sistemas.pa.gov.br/governodigital/public/main/index.xhtml",
+    "anoCompra": 2026,
+    "sequencialCompra": 19,
+    "numeroCompra": "7",
+    "processo": "2026/2603099",
+    "orgaoEntidade": {
+        "cnpj": "04945341000190",
+        "razaoSocial": "COMPANHIA DE SANEAMENTO DO PARA",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pará",
+        "codigoUnidade": "925802",
+        "nomeUnidade": "COMPANHIA DE SANEAMENTO DO PARÁ",
+        "ufSigla": "PA",
+        "municipioNome": "Belém",
+        "codigoIbge": "1501402"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de preços para futura e eventual aquisição de 68 (sessenta e oito) conjuntos motor-bomba submersos\npara os poços artesianos tubulares profundos nos sistemas de produção de água da COSANPA para\nabastecimento dos Municípios de Belém, Ananindeua e Marituba, conforme condições e exigências estabelecidas\nno Termo de Referência nº 06/2026-DO e anexos.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-17T18:12:02"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-17T18:12:01",
+    "dataAberturaProposta": "2026-09-18T09:00:00",
+    "dataEncerramentoProposta": "2026-09-30T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-17T18:12:01",
+    "dataAtualizacao": "2026-09-17T18:12:01",
+    "dataAtualizacaoGlobal": "2026-09-17T18:17:46",
+    "usuarioNome": "Compras.gov.br"
+}

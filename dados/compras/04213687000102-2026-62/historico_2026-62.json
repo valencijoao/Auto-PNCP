@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-14T11:32:27",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "BLL Compras",
+        "compraOrgaoCnpj": "04213687000102",
+        "compraAno": 2026,
+        "compraSequencial": 62,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-14T11:32:27",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "EDITAL_P.E_172026_AQUISIO_DE_MICRONIBUS",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "BLL Compras",
+        "compraOrgaoCnpj": "04213687000102",
+        "compraAno": 2026,
+        "compraSequencial": 62,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46634135000100/compras/2026/47/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46634135000100/compras/2026/47/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-04T11:29:16",
+        "cnpj": "46634135000100",
+        "anoCompra": 2026,
+        "sequencialCompra": 47,
+        "sequencialDocumento": 1,
+        "titulo": "Edital__Registro_de_Precos_Material_de_Higiene_e_limpeza.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

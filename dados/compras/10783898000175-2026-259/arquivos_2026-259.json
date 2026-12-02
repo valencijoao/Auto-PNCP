@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/10783898000175/compras/2026/259/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10783898000175/compras/2026/259/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "10783898000175",
+        "anoCompra": 2026,
+        "sequencialCompra": 259,
+        "dataPublicacaoPncp": "2026-10-19T04:00:26",
+        "sequencialDocumento": 1,
+        "titulo": "11- Edital pregao 99-2026.pdf",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/10783898000175/compras/2026/259/arquivos/2",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10783898000175/compras/2026/259/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "10783898000175",
+        "anoCompra": 2026,
+        "sequencialCompra": 259,
+        "dataPublicacaoPncp": "2026-10-19T04:01:21",
+        "sequencialDocumento": 2,
+        "titulo": "ANEXO - Regras aplicaveis ao instrumento substitutivo ao contrato.pdf",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/10783898000175/compras/2026/259/arquivos/3",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10783898000175/compras/2026/259/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "10783898000175",
+        "anoCompra": 2026,
+        "sequencialCompra": 259,
+        "dataPublicacaoPncp": "2026-10-19T04:01:21",
+        "sequencialDocumento": 3,
+        "titulo": "ANEXO - Termo de Ciencia e concordancia.pdf",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/10783898000175/compras/2026/259/arquivos/4",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10783898000175/compras/2026/259/arquivos/4",
+        "statusAtivo": true,
+        "cnpj": "10783898000175",
+        "anoCompra": 2026,
+        "sequencialCompra": 259,
+        "dataPublicacaoPncp": "2026-10-19T04:01:25",
+        "sequencialDocumento": 4,
+        "titulo": "TR158281_000070_2026 (1).pdf",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/10783898000175/compras/2026/259/arquivos/5",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10783898000175/compras/2026/259/arquivos/5",
+        "statusAtivo": true,
+        "cnpj": "10783898000175",
+        "anoCompra": 2026,
+        "sequencialCompra": 259,
+        "dataPublicacaoPncp": "2026-10-19T04:01:44",
+        "sequencialDocumento": 5,
+        "titulo": "5 - ETP158281_000075_2026.pdf",
+        "tipoDocumentoId": 7
+    }
+]

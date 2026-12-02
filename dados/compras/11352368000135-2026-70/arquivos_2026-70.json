@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11352368000135/compras/2026/70/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11352368000135/compras/2026/70/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-09T13:29:09",
+        "cnpj": "11352368000135",
+        "anoCompra": 2026,
+        "sequencialCompra": 70,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11352368000135/compras/2026/70/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11352368000135/compras/2026/70/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-09T13:29:11",
+        "cnpj": "11352368000135",
+        "anoCompra": 2026,
+        "sequencialCompra": 70,
+        "sequencialDocumento": 2,
+        "titulo": "CERTIDÃO DE PUBLICAÇÃO",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11352368000135/compras/2026/70/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11352368000135/compras/2026/70/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-09T13:29:11",
+        "cnpj": "11352368000135",
+        "anoCompra": 2026,
+        "sequencialCompra": 70,
+        "sequencialDocumento": 3,
+        "titulo": "PUB AVISO - AGM",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11352368000135/compras/2026/70/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11352368000135/compras/2026/70/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-09T13:29:11",
+        "cnpj": "11352368000135",
+        "anoCompra": 2026,
+        "sequencialCompra": 70,
+        "sequencialDocumento": 4,
+        "titulo": "COMP PUB EDITAL - DOE - 65",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11352368000135/compras/2026/70/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11352368000135/compras/2026/70/arquivos/5",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-09T13:29:12",
+        "cnpj": "11352368000135",
+        "anoCompra": 2026,
+        "sequencialCompra": 70,
+        "sequencialDocumento": 5,
+        "titulo": "COMP PUB EDITAL - DOU - 148",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]

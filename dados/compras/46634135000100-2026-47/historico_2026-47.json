@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-04T11:29:15",
+        "categoriaLogManutencaoNome": "Contratação",
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "46634135000100",
+        "compraAno": 2026,
+        "compraSequencial": 47,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-04T11:29:16",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Edital__Registro_de_Precos_Material_de_Higiene_e_limpeza.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "46634135000100",
+        "compraAno": 2026,
+        "compraSequencial": 47,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

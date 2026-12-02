@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "15126437000305-1-003555/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15590405001402026",
+    "linkProcessoEletronico": "https://sei.ebserh.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=80367233",
+    "anoCompra": 2026,
+    "sequencialCompra": 3555,
+    "numeroCompra": "140",
+    "processo": "23760.015466/2026-51",
+    "orgaoEntidade": {
+        "cnpj": "15126437000305",
+        "razaoSocial": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Goiás",
+        "codigoUnidade": "155904",
+        "nomeUnidade": "HOSPITAL DAS CLINICAS DE GOIÁS",
+        "ufSigla": "GO",
+        "municipioNome": "Goiânia",
+        "codigoIbge": "5208707"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preços para a aquisição de Produtos para Saúde - materiais químicos e reagentes do grupo 11 e laboratoriais do grupo 35, a fim de atender às necessidades do Hospital da Clínicas da UFG/Ebserh (HC-UFG), Unidade Gestora (UG) 155904, pertencente à Rede da Empresa Brasileira de Serviços Hospitalares (Rede Ebserh), por um período de 12 (doze) meses, conforme especificações e demais condições estabelecidas neste instrumento.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-03T04:00:21"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-03T04:00:20",
+    "dataAberturaProposta": "2026-09-03T08:00:00",
+    "dataEncerramentoProposta": "2026-09-22T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-03T04:00:20",
+    "dataAtualizacao": "2026-09-03T04:00:20",
+    "dataAtualizacaoGlobal": "2026-09-03T04:02:15",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/51174001000193/compras/2026/340/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/51174001000193/compras/2026/340/arquivos/1",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "cnpj": "51174001000193",
+        "anoCompra": 2026,
+        "sequencialCompra": 340,
+        "dataPublicacaoPncp": "2026-10-20T15:46:00",
+        "sequencialDocumento": 1,
+        "titulo": "Edital PE n 253-2026.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/51174001000193/compras/2026/340/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/51174001000193/compras/2026/340/arquivos/2",
+        "tipoDocumentoId": 16,
+        "statusAtivo": true,
+        "cnpj": "51174001000193",
+        "anoCompra": 2026,
+        "sequencialCompra": 340,
+        "dataPublicacaoPncp": "2026-10-20T15:47:01",
+        "sequencialDocumento": 2,
+        "titulo": "PESQUISA DE PRECOS-p96619.26.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/51174001000193/compras/2026/340/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/51174001000193/compras/2026/340/arquivos/3",
+        "tipoDocumentoId": 7,
+        "statusAtivo": true,
+        "cnpj": "51174001000193",
+        "anoCompra": 2026,
+        "sequencialCompra": 340,
+        "dataPublicacaoPncp": "2026-10-20T15:47:01",
+        "sequencialDocumento": 3,
+        "titulo": "Estudo Tecnico Preliminar-p96619.26.pdf",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/51174001000193/compras/2026/340/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/51174001000193/compras/2026/340/arquivos/4",
+        "tipoDocumentoId": 4,
+        "statusAtivo": true,
+        "cnpj": "51174001000193",
+        "anoCompra": 2026,
+        "sequencialCompra": 340,
+        "dataPublicacaoPncp": "2026-10-20T15:47:02",
+        "sequencialDocumento": 4,
+        "titulo": "Termo de Referencia-p96619.26.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    }
+]

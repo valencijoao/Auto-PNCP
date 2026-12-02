@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "04153748000185-1-000060/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92584905000492026",
+    "linkProcessoEletronico": "https://www.mpam.mp.br/licitacoes/licitacoes-em-andamento",
+    "anoCompra": 2026,
+    "sequencialCompra": 60,
+    "numeroCompra": "49",
+    "processo": "2025.001986",
+    "orgaoEntidade": {
+        "cnpj": "04153748000185",
+        "razaoSocial": "PROCURADORIA GERAL DE JUSTICA DO ESTADO DO AMAZONAS",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Amazonas",
+        "ufSigla": "AM",
+        "municipioNome": "Manaus",
+        "codigoIbge": "1302603",
+        "codigoUnidade": "925849",
+        "nomeUnidade": "EAM-PROCURADORIA G. DE JUSTICA E. DO AMAZONAS"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de preços, para eventual fornecimento de dispositivos de fornecimento ininterrupto de energia (nobreaks) e, quando aplicável, de banco suplementar de baterias, incluindo garantia e assistência técnica on-site pelo prazo mínimo de 36 (trinta e seis) meses, com fito na renovação do parque computacional, substituindo aqueles equipamentos fora de garantia ou obsoletos, assim como atender as demandas dos órgãos integrantes do MPAM, Procuradoria-Geral de Justiça.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-09T17:44:10"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-09T17:44:09",
+    "dataAberturaProposta": "2026-11-11T08:00:00",
+    "dataEncerramentoProposta": "2026-11-25T09:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-09T17:44:09",
+    "dataAtualizacao": "2026-11-09T17:44:09",
+    "dataAtualizacaoGlobal": "2026-11-09T17:45:11",
+    "usuarioNome": "Compras.gov.br"
+}

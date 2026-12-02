@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/342/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/342/arquivos/1",
+        "tipoDocumentoNome": "Mapa de Riscos",
+        "tipoDocumentoDescricao": "Mapa de Riscos",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-05T12:54:12",
+        "cnpj": "00399857000126",
+        "anoCompra": 2026,
+        "sequencialCompra": 342,
+        "sequencialDocumento": 1,
+        "titulo": "MATRIZ DE RISCOS.pdf",
+        "tipoDocumentoId": 9
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/342/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/342/arquivos/2",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-05T12:55:13",
+        "cnpj": "00399857000126",
+        "anoCompra": 2026,
+        "sequencialCompra": 342,
+        "sequencialDocumento": 2,
+        "titulo": "ANEXO II - PLANILHA DE PRECOS E QUANTIDADES.pdf",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/342/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/342/arquivos/3",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-05T12:55:14",
+        "cnpj": "00399857000126",
+        "anoCompra": 2026,
+        "sequencialCompra": 342,
+        "sequencialDocumento": 3,
+        "titulo": "Edital 90-2026 assinado.pdf",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/342/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/342/arquivos/4",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-05T12:55:14",
+        "cnpj": "00399857000126",
+        "anoCompra": 2026,
+        "sequencialCompra": 342,
+        "sequencialDocumento": 4,
+        "titulo": "TERMO DE REFERENCIA.pdf",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/342/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/342/arquivos/5",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-05T12:55:15",
+        "cnpj": "00399857000126",
+        "anoCompra": 2026,
+        "sequencialCompra": 342,
+        "sequencialDocumento": 5,
+        "titulo": "ANEXO I - JUSTIFICATIVAS.pdf",
+        "tipoDocumentoId": 16
+    }
+]

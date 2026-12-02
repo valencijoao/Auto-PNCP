@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "15126437000305-1-004654/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15501205000752026",
+    "linkProcessoEletronico": "https://sei.ebserh.gov.br/sei/modulos/ebserh/tlc/md_ebserh_tlc_processo_exibir.php?hash=MzAwNjViYWVjMDUwODBjMTc3YTNhZDk4YjgxMjE5OThlYmFiYmE4M2MzSnpQWHg4ZURndlVIcHpkazU2VFc4OWZId3pNekU0TW54OA==",
+    "anoCompra": 2026,
+    "sequencialCompra": 4654,
+    "numeroCompra": "75",
+    "processo": "23525.015227/2026-83",
+    "orgaoEntidade": {
+        "cnpj": "15126437000305",
+        "razaoSocial": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Espírito Santo",
+        "ufSigla": "ES",
+        "municipioNome": "Vitória",
+        "codigoUnidade": "155012",
+        "nomeUnidade": "HOSPITAL U. CASSIANO ANTONIO DE MORAIS",
+        "codigoIbge": "3205309"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de MATERIAL LABORATORIAL - REAGENTES BIOQUÍMICOS",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-11T04:00:52"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-11T04:00:51",
+    "dataAberturaProposta": "2026-11-11T08:00:00",
+    "dataEncerramentoProposta": "2026-11-24T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-11T04:00:51",
+    "dataAtualizacao": "2026-11-11T04:00:51",
+    "dataAtualizacaoGlobal": "2026-11-11T04:14:23",
+    "usuarioNome": "Compras.gov.br"
+}

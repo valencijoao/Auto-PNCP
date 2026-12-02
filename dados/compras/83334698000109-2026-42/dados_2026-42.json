@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "83334698000109-1-000042/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98036905000052026",
+    "linkProcessoEletronico": "https://www.gov.br/compras/pt-br",
+    "anoCompra": 2026,
+    "sequencialCompra": 42,
+    "numeroCompra": "5",
+    "processo": "083/2026",
+    "orgaoEntidade": {
+        "cnpj": "83334698000109",
+        "razaoSocial": "MUNICIPIO DE SANTA BARBARA DO PARA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pará",
+        "codigoUnidade": "980369",
+        "nomeUnidade": "PREFEITURA MUNICIPAL SANTA BARBARA DO PARA",
+        "ufSigla": "PA",
+        "municipioNome": "Santa Bárbara do Pará",
+        "codigoIbge": "1506351"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "CONTRATÇÃO DE SERVIÇOS PRA FORNECIMENTO DE GÁS MEDICINAL, OBJETIVANDO ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DE SANTA BÁRBARA DO PARÁ/PA",
+    "informacaoComplementar": "CONTRATÇÃO DE SERVIÇOS PRA FORNECIMENTO DE GÁS MEDICINAL, OBJETIVANDO ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DE SANTA BÁRBARA DO PARÁ/PA",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-16T23:30:20"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-16T23:30:19",
+    "dataAberturaProposta": "2026-09-17T08:00:00",
+    "dataEncerramentoProposta": "2026-10-01T14:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-16T23:30:19",
+    "dataAtualizacao": "2026-09-16T23:30:19",
+    "dataAtualizacaoGlobal": "2026-09-16T23:31:22",
+    "usuarioNome": "Compras.gov.br"
+}

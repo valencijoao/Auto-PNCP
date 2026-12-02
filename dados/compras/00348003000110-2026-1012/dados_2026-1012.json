@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "00348003000110-1-001012/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=13024005000282026",
+    "linkProcessoEletronico": "https://sei.sede.embrapa.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=14970945",
+    "anoCompra": 2026,
+    "sequencialCompra": 1012,
+    "numeroCompra": "28",
+    "processo": "21173.000765/2026-85",
+    "orgaoEntidade": {
+        "cnpj": "00348003000110",
+        "razaoSocial": "EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Alagoas",
+        "codigoUnidade": "130240",
+        "nomeUnidade": "EMBRAPA ALIMENTOS E TERRITORIOS/MACEIO/AL",
+        "ufSigla": "AL",
+        "municipioNome": "Maceió",
+        "codigoIbge": "2704302"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;",
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "codigo": 113
+    },
+    "objetoCompra": "Registro de Preços com vistas a futura e eventual contratação de empresa para fornecimento de gases especiais, para uso nos laboratórios da Embrapa Alimentos e Territórios, por um período de 12 meses.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-18T07:40:33"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-18T07:40:32",
+    "dataAberturaProposta": "2026-09-18T08:30:00",
+    "dataEncerramentoProposta": "2026-10-05T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-18T07:40:32",
+    "dataAtualizacao": "2026-09-18T07:40:32",
+    "dataAtualizacaoGlobal": "2026-09-18T07:40:58",
+    "usuarioNome": "Compras.gov.br"
+}

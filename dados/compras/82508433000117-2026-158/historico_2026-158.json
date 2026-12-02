@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-11-09T18:32:11",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação",
+        "usuarioNome": "Licitações-E BB",
+        "compraOrgaoCnpj": "82508433000117",
+        "compraAno": 2026,
+        "compraSequencial": 158,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-11-09T18:32:12",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Informe_licitacoes_PL_205_2026.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "usuarioNome": "Licitações-E BB",
+        "compraOrgaoCnpj": "82508433000117",
+        "compraAno": 2026,
+        "compraSequencial": 158,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

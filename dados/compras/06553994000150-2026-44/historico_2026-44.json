@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-05T17:26:10",
+        "compraOrgaoCnpj": "06553994000150",
+        "compraAno": 2026,
+        "compraSequencial": 44,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "usuarioNome": "STARTGOV SOLUCOES EM TECNOLOGIA LTDA",
+        "documentoTitulo": null,
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-05T17:26:10",
+        "compraOrgaoCnpj": "06553994000150",
+        "compraAno": 2026,
+        "compraSequencial": 44,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "usuarioNome": "STARTGOV SOLUCOES EM TECNOLOGIA LTDA",
+        "documentoTitulo": "17__Edital_do_PE_n_021.pdf",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

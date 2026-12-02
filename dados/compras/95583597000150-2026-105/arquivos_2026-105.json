@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/95583597000150/compras/2026/105/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/95583597000150/compras/2026/105/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-17T08:44:29",
+        "cnpj": "95583597000150",
+        "anoCompra": 2026,
+        "sequencialCompra": 105,
+        "sequencialDocumento": 2,
+        "titulo": "Edital_Processo_107_2026_PregaoEletrnico_042_2026_Cmera_de_segurana__Retificado",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

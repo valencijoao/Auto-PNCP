@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 9200212.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "10918674000123-1-000025/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15815605000382026",
+    "linkProcessoEletronico": "https://sei.ifac.edu.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=1422199&infra_sistema=100000100&infra_unidade_atual=110000080&infra_hash=e946d4c9c5482223154e9cbd3919d736dbdcd492ba7a1dc5d12356ff17278922",
+    "anoCompra": 2026,
+    "sequencialCompra": 25,
+    "numeroCompra": "38",
+    "processo": "23244.004126/2026-33",
+    "orgaoEntidade": {
+        "cnpj": "10918674000123",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO,CIENCIA E TECNOLOGIA DO ACRE",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Acre",
+        "ufSigla": "AC",
+        "municipioNome": "Rio Branco",
+        "codigoUnidade": "158156",
+        "nomeUnidade": "INST.FED.DE EDUC.,CIENC.E TEC.DO ACRE",
+        "codigoIbge": "1200401"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Aquisição de veículos tipo: Caminhonete Diesel, 4x4, cabine dupla, Van capacidade 20 passageiros e Veículo (SUV)\nGrande, motor Diesel, tração 4x4.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-22T04:00:15"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-22T04:00:14",
+    "dataAberturaProposta": "2026-09-22T08:00:00",
+    "dataEncerramentoProposta": "2026-10-07T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-22T04:00:14",
+    "dataAtualizacao": "2026-09-22T04:00:14",
+    "dataAtualizacaoGlobal": "2026-09-22T04:01:04",
+    "usuarioNome": "Compras.gov.br"
+}

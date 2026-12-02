@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76105550000137/compras/2026/96/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105550000137/compras/2026/96/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-10T10:29:54",
+        "cnpj": "76105550000137",
+        "anoCompra": 2026,
+        "sequencialCompra": 96,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL PE 31-2026 - RECARGA DE GASES [conformidade].pdf",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76105550000137/compras/2026/96/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105550000137/compras/2026/96/arquivos/2",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-10T10:30:59",
+        "cnpj": "76105550000137",
+        "anoCompra": 2026,
+        "sequencialCompra": 96,
+        "sequencialDocumento": 2,
+        "titulo": "5 - TERMO DE REFERENCIA OXIGENIO MEDICINAL [assinado].pdf",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76105550000137/compras/2026/96/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105550000137/compras/2026/96/arquivos/3",
+        "tipoDocumentoNome": "Mapa de Riscos",
+        "tipoDocumentoDescricao": "Mapa de Riscos",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-10T10:31:04",
+        "cnpj": "76105550000137",
+        "anoCompra": 2026,
+        "sequencialCompra": 96,
+        "sequencialDocumento": 3,
+        "titulo": "3 - MAPA DE RISCO corrigido [assinado].pdf",
+        "tipoDocumentoId": 9
+    }
+]

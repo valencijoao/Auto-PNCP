@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "08241754010108-1-000021/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=93029005000472026",
+    "linkProcessoEletronico": "https://sei.rn.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=48800795&infra_sistema=100000100&infra_unidade_atual=110002662&infra_hash=3c1a1262f72ea880537ba26a4a41a658e64f83b872dcc003351da6e3f6948815",
+    "anoCompra": 2026,
+    "sequencialCompra": 21,
+    "numeroCompra": "47",
+    "processo": "00610540.000034/2026-65",
+    "orgaoEntidade": {
+        "cnpj": "08241754010108",
+        "razaoSocial": "RIO GRANDE DO NORTE SECRETARIA DA SAUDE PUBLICA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Norte",
+        "codigoUnidade": "930290",
+        "nomeUnidade": "ERN-CENTRO DE HEMATOLOGIA E HEMOTERAPIA",
+        "ufSigla": "RN",
+        "municipioNome": "Natal",
+        "codigoIbge": "2408102"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição antisoros e reagentes",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-15T16:07:20"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-15T16:07:20",
+    "dataAberturaProposta": "2026-09-16T10:00:00",
+    "dataEncerramentoProposta": "2026-09-30T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-15T16:07:20",
+    "dataAtualizacao": "2026-09-15T16:07:20",
+    "dataAtualizacaoGlobal": "2026-09-15T16:09:14",
+    "usuarioNome": "Compras.gov.br"
+}

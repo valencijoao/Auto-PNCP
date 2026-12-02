@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 562614.48,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "04892707001000-1-000021/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=39301805000272026",
+    "linkProcessoEletronico": "https://sei.dnit.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=25643359",
+    "anoCompra": 2026,
+    "sequencialCompra": 21,
+    "numeroCompra": "27",
+    "processo": "50617.000354/2026-21",
+    "orgaoEntidade": {
+        "cnpj": "04892707001000",
+        "razaoSocial": "DNIT-DEPARTAMENTO NACIONAL DE INFRAEST DE TRANSPORTES",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Espírito Santo",
+        "codigoUnidade": "393018",
+        "nomeUnidade": "SUPERINTENDÊNCIA REGIONAL DO DNIT - ES",
+        "ufSigla": "ES",
+        "municipioNome": "Vitória",
+        "codigoIbge": "3205309"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para serviço de manutenção predial, corretiva e preventiva, com fornecimento de insumos, equipamentos, ferramentas, materiais e mão de obra para atender à Superintendência do DNIT no  Estado do Espírito Santo, a serem executados com regime de dedicação exclusiva de mão de obra, conforme condições e exigências estabelecidas no Termo de Referência.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-22T04:00:21"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-22T04:00:21",
+    "dataAberturaProposta": "2026-09-22T08:00:00",
+    "dataEncerramentoProposta": "2026-10-07T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-22T04:00:21",
+    "dataAtualizacao": "2026-09-22T04:00:21",
+    "dataAtualizacaoGlobal": "2026-09-22T04:08:08",
+    "usuarioNome": "Compras.gov.br"
+}

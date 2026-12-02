@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/17420047000107/compras/2026/82/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17420047000107/compras/2026/82/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "cnpj": "17420047000107",
+        "anoCompra": 2026,
+        "sequencialCompra": 82,
+        "dataPublicacaoPncp": "2026-10-13T13:27:42",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_472026_pregao_eletronico_Lei_14_133",
+        "tipoDocumentoId": 2
+    }
+]

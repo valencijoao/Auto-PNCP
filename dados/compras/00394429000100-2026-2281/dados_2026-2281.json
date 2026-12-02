@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 227979.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394429000100-1-002281/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=12062305002702026",
+    "linkProcessoEletronico": "https://www.gov.br/compras/pt-br",
+    "anoCompra": 2026,
+    "sequencialCompra": 2281,
+    "numeroCompra": "270",
+    "processo": "67564.003054/2026-60",
+    "orgaoEntidade": {
+        "cnpj": "00394429000100",
+        "razaoSocial": "COMANDO DA AERONAUTICA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "codigoUnidade": "120623",
+        "nomeUnidade": "GRUPAMENTO DE APOIO DOS AFONSOS",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "codigoIbge": "3304557"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para prestação de serviços de tradução de artigos científicos relacionados com a pesquisa científica educacional, para atender as demandas da Universidade da Força Aérea (UNIFA).",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-10T04:00:38"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-10T04:00:38",
+    "dataAberturaProposta": "2026-09-14T09:00:00",
+    "dataEncerramentoProposta": "2026-09-28T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-10T04:00:38",
+    "dataAtualizacao": "2026-09-14T04:01:03",
+    "dataAtualizacaoGlobal": "2026-09-14T04:01:03",
+    "usuarioNome": "Compras.gov.br"
+}

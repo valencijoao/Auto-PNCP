@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/19876424000142/compras/2026/108/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/19876424000142/compras/2026/108/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-27T14:49:14",
+        "cnpj": "19876424000142",
+        "anoCompra": 2026,
+        "sequencialCompra": 108,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_E_ANEXOS.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoNome": "Edital"
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/03434792000109/compras/2026/93/arquivos/1",
+        "tipoDocumentoId": 2,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03434792000109/compras/2026/93/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "03434792000109",
+        "anoCompra": 2026,
+        "sequencialCompra": 93,
+        "dataPublicacaoPncp": "2026-10-29T17:14:04",
+        "sequencialDocumento": 1,
+        "titulo": "Capa-Licitacao",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/03434792000109/compras/2026/93/arquivos/2",
+        "tipoDocumentoId": 2,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03434792000109/compras/2026/93/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "03434792000109",
+        "anoCompra": 2026,
+        "sequencialCompra": 93,
+        "dataPublicacaoPncp": "2026-10-29T17:15:04",
+        "sequencialDocumento": 2,
+        "titulo": "EDITAL_PROC_780.2026_-_PE_47.2026_-_MANUT._R...",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/03434792000109/compras/2026/93/arquivos/3",
+        "tipoDocumentoId": 16,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03434792000109/compras/2026/93/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "03434792000109",
+        "anoCompra": 2026,
+        "sequencialCompra": 93,
+        "dataPublicacaoPncp": "2026-10-29T17:15:32",
+        "sequencialDocumento": 3,
+        "titulo": "AVISO_DE_LICITACAO_PE_47_2026_ass1n4d0.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]

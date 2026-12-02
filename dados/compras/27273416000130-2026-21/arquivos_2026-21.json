@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/27273416000130/compras/2026/21/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27273416000130/compras/2026/21/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-24T16:15:01",
+        "cnpj": "27273416000130",
+        "anoCompra": 2026,
+        "sequencialCompra": 21,
+        "sequencialDocumento": 1,
+        "titulo": "Capa-Licitacao.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/27273416000130/compras/2026/21/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27273416000130/compras/2026/21/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-24T16:15:18",
+        "cnpj": "27273416000130",
+        "anoCompra": 2026,
+        "sequencialCompra": 21,
+        "sequencialDocumento": 2,
+        "titulo": "Remessa-de-Contratacao-TCE.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/27273416000130/compras/2026/21/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27273416000130/compras/2026/21/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-24T16:15:35",
+        "cnpj": "27273416000130",
+        "anoCompra": 2026,
+        "sequencialCompra": 21,
+        "sequencialDocumento": 3,
+        "titulo": "Edital-006/2026-Servicos-Editoriais.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/27273416000130/compras/2026/21/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27273416000130/compras/2026/21/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-24T16:15:50",
+        "cnpj": "27273416000130",
+        "anoCompra": 2026,
+        "sequencialCompra": 21,
+        "sequencialDocumento": 4,
+        "titulo": "Relatorio-de-Conformidade-de-Limites-de-Adesao-com-aplicacao-de-Cotas-2.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

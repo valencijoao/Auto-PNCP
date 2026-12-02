@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 4446.86,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "11022597001325-1-000459/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92694005000182026",
+    "linkProcessoEletronico": "https://sei.pe.gov.br/sei/modulos/pesquisa/md_pesq_processo_pesquisar.php?acao_externa=protocolo_pesquisar&acao_origem_externa=protocolo_pesquisar&id_orgao_acesso_externo=0",
+    "anoCompra": 2026,
+    "sequencialCompra": 459,
+    "numeroCompra": "18",
+    "processo": "0441.2026.CPL.HUOC.PE.0113.HUO",
+    "orgaoEntidade": {
+        "cnpj": "11022597001325",
+        "razaoSocial": "FUNDACAO UNIVERSIDADE DE PERNAMBUCO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pernambuco",
+        "ufSigla": "PE",
+        "municipioNome": "Recife",
+        "nomeUnidade": "HOSPITAL UNIVERSITÁRIO OSWALDO CRUZ",
+        "codigoIbge": "2611606",
+        "codigoUnidade": "926940"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preços para atender a necessidade de contratação de empresa especializada no fornecimento de Gás Medicinal Argônio com Cessão do Cilindro em Regime de Comodato (SEI 0040609921.000003/2026-56)",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-27T15:23:42"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-27T15:23:42",
+    "dataAberturaProposta": "2026-10-29T09:00:00",
+    "dataEncerramentoProposta": "2026-11-12T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-27T15:23:42",
+    "dataAtualizacao": "2026-10-27T15:23:42",
+    "dataAtualizacaoGlobal": "2026-10-27T15:24:43",
+    "usuarioNome": "Compras.gov.br"
+}

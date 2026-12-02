@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 564312.55,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "01609942000134-1-000024/2026",
+    "linkSistemaOrigem": null,
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 24,
+    "numeroCompra": "22",
+    "processo": "65",
+    "orgaoEntidade": {
+        "cnpj": "01609942000134",
+        "razaoSocial": "MUNICIPIO DE URUANA DE MINAS",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "codigoUnidade": "020501",
+        "nomeUnidade": "Secretaria Municipal de Educação",
+        "ufSigla": "MG",
+        "municipioNome": "Uruana de Minas",
+        "codigoIbge": "3170479"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "AQUISIÇÃO DE ÔNIBUS RURAL ESCOLAR PARA ATENDIMENTO DO TRANSPORTE DE ALUNOS MATRICULADOS NA REDE PÚBLICA DE ENSINO DO MUNICÍPIO DE URUANA DE MINAS/MG, VISANDO PROPORCIONAR DESLOCAMENTO SEGURO, CONFORTÁVEL E ADEQUADO AOS ESTUDANTES, EM ATENDIMENTO AO CONVÊNIO DE SAÍDA Nº 1261002867/2025/SEE - PROGRAMA FORTALECIMENTO DAS ESCOLAS MUNICIPAIS.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-14T07:59:32"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-14T07:59:31",
+    "dataAberturaProposta": "2026-08-14T07:30:00",
+    "dataEncerramentoProposta": "2026-08-27T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-14T07:59:31",
+    "dataAtualizacao": "2026-08-14T07:59:31",
+    "dataAtualizacaoGlobal": "2026-08-14T07:59:32",
+    "usuarioNome": "Memory Projetos e Desenvolvimento de Sistemas LTDA"
+}

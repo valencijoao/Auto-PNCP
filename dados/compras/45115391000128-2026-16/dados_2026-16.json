@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 161000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "45115391000128-1-000016/2026",
+    "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]90pbVVV7dWulrdJtbzMbpFCO9fRd9qV0apwMtj1VSbZKGtcjc1IsYK6kUD7AK/BSTAd5BydMcq/Fm/RYLQ7x1lmqV4RO2RYBJPE2kIOTxN8=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 16,
+    "numeroCompra": "005",
+    "processo": "038/2026",
+    "orgaoEntidade": {
+        "cnpj": "45115391000128",
+        "razaoSocial": "MUNICIPIO DE GUARANI D'OESTE",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "municipioNome": "Guarani d'Oeste",
+        "ufSigla": "SP",
+        "codigoUnidade": "1",
+        "nomeUnidade": "MUNICIPIO DE GUARANI D'OESTE",
+        "codigoIbge": "3518008"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de 01 (um) veículo automotor novo, zero quilômetro, tipo minivan, com capacidade mínima para 07 (sete) lugares destinado ao atendimento das demandas operacionais da Unidade Básica de Saúde (UBS) do Município de Guarani d’Oeste/SP.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-16T16:42:45"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-16T16:42:45"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-16T16:42:45",
+    "dataAberturaProposta": "2026-09-17T08:00:00",
+    "dataEncerramentoProposta": "2026-09-30T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-16T16:42:45",
+    "dataAtualizacao": "2026-09-16T16:42:45",
+    "dataAtualizacaoGlobal": "2026-09-16T16:42:45",
+    "usuarioNome": "BLL Compras"
+}

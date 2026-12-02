@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76995422000106/compras/2026/108/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76995422000106/compras/2026/108/arquivos/4",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-11T13:24:29",
+        "cnpj": "76995422000106",
+        "anoCompra": 2026,
+        "sequencialCompra": 108,
+        "sequencialDocumento": 4,
+        "titulo": "EDITAL PREGAO_90_049_ND_005_2026.pdf",
+        "tipoDocumentoId": 2
+    }
+]

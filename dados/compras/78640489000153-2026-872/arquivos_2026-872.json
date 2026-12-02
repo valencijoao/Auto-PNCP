@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/78640489000153/compras/2026/872/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/78640489000153/compras/2026/872/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "78640489000153",
+        "anoCompra": 2026,
+        "sequencialCompra": 872,
+        "dataPublicacaoPncp": "2026-10-14T09:00:38",
+        "sequencialDocumento": 1,
+        "titulo": "EDPE18925COMPLETO.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/78640489000153/compras/2026/872/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/78640489000153/compras/2026/872/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "78640489000153",
+        "anoCompra": 2026,
+        "sequencialCompra": 872,
+        "dataPublicacaoPncp": "2026-10-14T09:00:39",
+        "sequencialDocumento": 2,
+        "titulo": "DDO1892025.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/78640489000153/compras/2026/872/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/78640489000153/compras/2026/872/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "78640489000153",
+        "anoCompra": 2026,
+        "sequencialCompra": 872,
+        "dataPublicacaoPncp": "2026-10-14T09:00:40",
+        "sequencialDocumento": 3,
+        "titulo": "PE189-25AnexoI.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/78640489000153/compras/2026/872/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/78640489000153/compras/2026/872/arquivos/4",
+        "statusAtivo": true,
+        "cnpj": "78640489000153",
+        "anoCompra": 2026,
+        "sequencialCompra": 872,
+        "dataPublicacaoPncp": "2026-10-14T09:00:41",
+        "sequencialDocumento": 4,
+        "titulo": "PJU1892025.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

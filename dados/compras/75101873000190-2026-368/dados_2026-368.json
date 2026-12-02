@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 464345.01,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "75101873000190-1-000368/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15317605001462026",
+    "linkProcessoEletronico": "https://sei.utfpr.edu.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=6412539",
+    "anoCompra": 2026,
+    "sequencialCompra": 368,
+    "numeroCompra": "146",
+    "processo": "23064.034839/2026-40",
+    "orgaoEntidade": {
+        "cnpj": "75101873000190",
+        "razaoSocial": "UNIVERSIDADE TECNOLOGICA FEDERAL DO PARANA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "153176",
+        "nomeUnidade": "UTFPR - CAMPUS CORNÉLIO PROCÓPIO",
+        "ufSigla": "PR",
+        "municipioNome": "Cornélio Procópio",
+        "codigoIbge": "4106407"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição futura e eventual de reagentes, materiais químicos e materiais de laboratório para o Núcleo Regional Norte de Compras da UTFPR (Campi Apucarana, Cornélio Procópio e Londrina),",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-03T04:00:04"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-03T04:00:03",
+    "dataAberturaProposta": "2026-09-03T08:00:00",
+    "dataEncerramentoProposta": "2026-09-17T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-03T04:00:03",
+    "dataAtualizacao": "2026-09-03T04:00:03",
+    "dataAtualizacaoGlobal": "2026-09-03T04:04:33",
+    "usuarioNome": "Compras.gov.br"
+}

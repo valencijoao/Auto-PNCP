@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 771800.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "04012548000102-1-000031/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98010705000242026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 31,
+    "numeroCompra": "24",
+    "processo": "1999",
+    "orgaoEntidade": {
+        "cnpj": "04012548000102",
+        "razaoSocial": "MUNICIPIO DE CRUZEIRO DO SUL",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Acre",
+        "codigoUnidade": "980107",
+        "nomeUnidade": "PREFEIRURA MUNICIPAL DE CRUZEIRO DO SUL - AC",
+        "ufSigla": "AC",
+        "municipioNome": "Cruzeiro do Sul",
+        "codigoIbge": "1200203"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de veículo tipo caminhão coletor e compactaor de lixo para o municipio de Cruzeiro do Sul/Ac",
+    "informacaoComplementar": "CAMINHÃO, TIPO COMPACATADOR DE LIXO, POTÊNCIA MOTOR\nMÍNIMA 255 CV, MOTOR A DIESEL, TIPO CARROCERIA COLETOR\nCOMPACTADOR DE RESÍDUOS SÓLIDOS, CAPACIDADE DE-CARGA MÍNIMA 15 m³, PBT 17.100 KG, TRANSMISSÃO MANUAL OU AUTOMATICA, TRAÇÃO 4X2, MOTOR COM 6 CILINDROS, SIS-TEMA DE DESCARGA DO LIXO POR MEIO DE PAINEL EJETOR ACIONADO POR CILINDRO HIDRÁULICO TELESCÓPICO E DE DUPLA AÇÃO, CICLO DE COMPACTAÇÃO SEMIAUTOMÁTICO, PERMITINDO PARAR OU INVERTER O CICLO EM QUALQUER FA-SE, PLATAFORMA TRASEIRA PARA 4 PESSOAS, COM CORRI-MÃO SUPERIOR E LATERAL, CAIXA DE CARGA EM CHAPA DE AÇO DE ALTA RESISTÊNCIA MECÂNICA E À ABRASÃO, COM-PARTIMENTO DE CARGA EM CHAPA DE AÇO DE ALTA RESIS-TÊNCIA MECÂNICA E À ABRASÃO, COM CAPACIDADE VOLUMÉ-TRICA DE NO MÍNIMO 2 M³, RESERVATÓRIO DE ÓLEO HIDRÁU-LICO COM CAPACIDADE DE PELO MENOS 100 LITROS, EQUIPA-DO COM BOCAL DE ENCHIMENTO, NÍVEL DE ÓLEO E FILTRO DE SUCÇÃO.\n",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-12T15:31:07"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-12T15:31:07",
+    "dataAberturaProposta": "2026-08-13T13:00:00",
+    "dataEncerramentoProposta": "2026-08-26T10:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-12T15:31:07",
+    "dataAtualizacao": "2026-08-12T15:31:07",
+    "dataAtualizacaoGlobal": "2026-08-12T15:31:08",
+    "usuarioNome": "Compras.gov.br"
+}

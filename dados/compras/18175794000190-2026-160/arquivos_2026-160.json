@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br:58998/pncp-api/v1/orgaos/18175794000190/compras/2026/160/arquivos/1",
+        "url": "https://pncp.gov.br:58998/pncp-api/v1/orgaos/18175794000190/compras/2026/160/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "18175794000190",
+        "anoCompra": 2026,
+        "sequencialCompra": 160,
+        "dataPublicacaoPncp": "2026-10-28T13:03:13",
+        "sequencialDocumento": 1,
+        "titulo": "Edital PE 0242026  Registro de precos de Oxigeni",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

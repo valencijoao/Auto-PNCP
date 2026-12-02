@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 27798.8,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "05604369000127-1-000042/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92506705000492026",
+    "linkProcessoEletronico": "https:www.gov.br",
+    "anoCompra": 2026,
+    "sequencialCompra": 42,
+    "numeroCompra": "49",
+    "processo": "6032.2026/0001937-3",
+    "orgaoEntidade": {
+        "cnpj": "05604369000127",
+        "razaoSocial": "SUBPREFEITURA CAMPO LIMPO",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "925067",
+        "nomeUnidade": "PMSP - SUBPREFEITURA CAMPO LIMPO",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "PRESTAÇÃO DE SERVIÇOS DE FORNECIMENTO DE COFFEE BREAK, BRUNCH E KIT LANCHE, CONFORME ESPECIFICAÇÕES CONSTANTES DO ANEXO I DESTE EDITAL",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-17T11:28:04"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-17T11:28:04",
+    "dataAberturaProposta": "2026-09-18T08:00:00",
+    "dataEncerramentoProposta": "2026-10-05T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-17T11:28:04",
+    "dataAtualizacao": "2026-09-17T11:28:04",
+    "dataAtualizacaoGlobal": "2026-09-17T11:29:05",
+    "usuarioNome": "Compras.gov.br"
+}

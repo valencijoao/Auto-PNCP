@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-08T09:20:58",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação",
+        "usuarioNome": "4R Tecnologia da Informação Ltda",
+        "compraOrgaoCnpj": "44723757000189",
+        "compraAno": 2026,
+        "compraSequencial": 92,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-08T09:20:58",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "2dc08bc944dc4a33968cd05b33fb4cd9PE27.2026_Edital.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "usuarioNome": "4R Tecnologia da Informação Ltda",
+        "compraOrgaoCnpj": "44723757000189",
+        "compraAno": 2026,
+        "compraSequencial": 92,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

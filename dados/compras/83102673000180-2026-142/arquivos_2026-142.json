@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83102673000180/compras/2026/142/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83102673000180/compras/2026/142/arquivos/1",
+        "cnpj": "83102673000180",
+        "anoCompra": 2026,
+        "sequencialCompra": 142,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-22T07:42:36",
+        "sequencialDocumento": 1,
+        "titulo": "DOCUMENTO_DE_FORMALIZA__O_DE_DEMANDA.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83102673000180/compras/2026/142/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83102673000180/compras/2026/142/arquivos/2",
+        "cnpj": "83102673000180",
+        "anoCompra": 2026,
+        "sequencialCompra": 142,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-22T07:42:37",
+        "sequencialDocumento": 2,
+        "titulo": "TERMO_DE_REFER_NCIA.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83102673000180/compras/2026/142/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83102673000180/compras/2026/142/arquivos/3",
+        "cnpj": "83102673000180",
+        "anoCompra": 2026,
+        "sequencialCompra": 142,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-22T07:42:37",
+        "sequencialDocumento": 3,
+        "titulo": "ESTUDO_T_CNICO_PRELIMINAR.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83102673000180/compras/2026/142/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83102673000180/compras/2026/142/arquivos/4",
+        "cnpj": "83102673000180",
+        "anoCompra": 2026,
+        "sequencialCompra": 142,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-22T07:42:38",
+        "sequencialDocumento": 4,
+        "titulo": "TEXTO_DE_CONTRATO.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83102673000180/compras/2026/142/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83102673000180/compras/2026/142/arquivos/5",
+        "cnpj": "83102673000180",
+        "anoCompra": 2026,
+        "sequencialCompra": 142,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-22T07:42:38",
+        "sequencialDocumento": 5,
+        "titulo": "EDITAL_PREG_O_ELETR_NICO_04_2026.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

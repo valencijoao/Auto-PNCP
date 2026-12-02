@@ -1,0 +1,30 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08096612000131/compras/2026/73/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08096612000131/compras/2026/73/arquivos/1",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoNome": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-22T11:10:32",
+        "cnpj": "08096612000131",
+        "anoCompra": 2026,
+        "sequencialCompra": 73,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_E_ANEXOS.pdf",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08096612000131/compras/2026/73/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08096612000131/compras/2026/73/arquivos/2",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoNome": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-22T11:26:20",
+        "cnpj": "08096612000131",
+        "anoCompra": 2026,
+        "sequencialCompra": 73,
+        "sequencialDocumento": 2,
+        "titulo": "TR_RETIFICADO.pdf",
+        "tipoDocumentoId": 2
+    }
+]

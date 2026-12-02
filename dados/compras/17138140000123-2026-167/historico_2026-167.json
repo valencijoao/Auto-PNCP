@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-08-12T09:31:47",
+        "usuarioNome": "Portal de Compras do Estado de Minas Gerais",
+        "compraOrgaoCnpj": "17138140000123",
+        "compraAno": 2026,
+        "itemNumero": null,
+        "itemResultadoSequencial": null,
+        "compraSequencial": 167,
+        "itemResultadoNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-08-12T09:31:47",
+        "usuarioNome": "Portal de Compras do Estado de Minas Gerais",
+        "compraOrgaoCnpj": "17138140000123",
+        "compraAno": 2026,
+        "itemNumero": null,
+        "itemResultadoSequencial": null,
+        "compraSequencial": 167,
+        "itemResultadoNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Edital",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

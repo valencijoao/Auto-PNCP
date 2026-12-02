@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1010415.9,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "14105183000114-1-000141/2026",
+    "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]ZvpbsFq1ihyi4Qvha6P8/CJ/d/5nZslyDhxvHUhCdDKdvT/myT_eI4PDLjGZAu7e0/ESb1t9ac_0uMJe_1YXd/h6hSEvKmTNoA7Aqd3U2D0=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 141,
+    "numeroCompra": "049",
+    "processo": "233/2026",
+    "orgaoEntidade": {
+        "cnpj": "14105183000114",
+        "razaoSocial": "MUNICIPIO DE BOM JESUS DA LAPA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Bahia",
+        "ufSigla": "BA",
+        "municipioNome": "Bom Jesus da Lapa",
+        "codigoIbge": "2903904",
+        "codigoUnidade": "1556",
+        "nomeUnidade": "Prefeitura Municipal de Bom Jesus da Lapa"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada no fornecimento e instalação de sistema de Circuito Fechado de TV (CFTV), barreiras físicas de segurança perimetral (concertina) e itens complementares para proteção do patrimônio e da comunidade escolar, Itens principais: Câmeras de segurança (externas e internas), gravadores digitais de vídeo (DVR/NVR), discos rígidos (HD), cabos, nobreaks e rede laminada/concertina",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-30T10:45:53"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-30T10:45:53",
+    "dataAberturaProposta": "2026-10-02T12:00:00",
+    "dataEncerramentoProposta": "2026-10-14T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-30T10:45:53",
+    "dataAtualizacao": "2026-09-30T10:45:53",
+    "dataAtualizacaoGlobal": "2026-09-30T10:45:53",
+    "usuarioNome": "Bolsa Nacional De Compras - BNC"
+}

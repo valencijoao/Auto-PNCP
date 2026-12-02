@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44239770000167/compras/2026/157/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44239770000167/compras/2026/157/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "44239770000167",
+        "anoCompra": 2026,
+        "sequencialCompra": 157,
+        "dataPublicacaoPncp": "2026-10-09T10:07:13",
+        "sequencialDocumento": 1,
+        "titulo": "2026000206",
+        "tipoDocumentoNome": "Aviso de Contratação Direta",
+        "tipoDocumentoDescricao": "Aviso de Contratação Direta",
+        "tipoDocumentoId": 1
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44239770000167/compras/2026/157/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44239770000167/compras/2026/157/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "44239770000167",
+        "anoCompra": 2026,
+        "sequencialCompra": 157,
+        "dataPublicacaoPncp": "2026-10-09T10:07:35",
+        "sequencialDocumento": 2,
+        "titulo": "AVISO PE 080-2026.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44239770000167/compras/2026/157/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44239770000167/compras/2026/157/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "44239770000167",
+        "anoCompra": 2026,
+        "sequencialCompra": 157,
+        "dataPublicacaoPncp": "2026-10-09T10:07:37",
+        "sequencialDocumento": 3,
+        "titulo": "ANEXOS ZIP PE 080-2026.zip",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

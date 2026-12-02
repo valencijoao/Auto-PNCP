@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-21T11:47:56",
+        "categoriaLogManutencaoNome": "Contratação",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "Cijun - Cia. de Informatica de Jundiai",
+        "compraOrgaoCnpj": "45780103000150",
+        "compraAno": 2026,
+        "compraSequencial": 1177,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-21T11:47:57",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "pregão 206",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "Cijun - Cia. de Informatica de Jundiai",
+        "compraOrgaoCnpj": "45780103000150",
+        "compraAno": 2026,
+        "compraSequencial": 1177,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

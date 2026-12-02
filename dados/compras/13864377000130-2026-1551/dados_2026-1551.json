@@ -1,0 +1,75 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "13864377000130-1-001551/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92500305004742026",
+    "linkProcessoEletronico": "https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=152440243&infra_sistema=100000100&infra_unidade_atual=110001515&infra_hash=78754fb862d355f001e516f537c392d887ec06ccc315dbb1ab07a03ab8cf9af0",
+    "anoCompra": 2026,
+    "sequencialCompra": 1551,
+    "numeroCompra": "474",
+    "processo": "6018.2026/0023899-0",
+    "orgaoEntidade": {
+        "cnpj": "13864377000130",
+        "razaoSocial": "FUNDO MUNICIPAL DE SAUDE - FMS",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoUnidade": "925003",
+        "nomeUnidade": "PMSP - SECRETARIA MUNICIPAL DE SAÚDE",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "AQUISIÇÃO DE BIPAP O HOSPITAL MUNICIPAL GUARAPIRANGA VINCULADO A SECRETARIA MUNICIPAL DE SAÚDE DE SÃO PAULO.",
+    "informacaoComplementar": "Considerando AUSÊNCIA DE CÓDIGO ESPECÍFICO para CADA ITEM no COMPRASGOV, solicitamos que para a formação da proposta de preço e seu registro no sistema, o Licitante baseie-se EXCLUSIVAMENTE nas informações do Edital, especialmente no ANEXO I",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-30T17:07:14"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-30T17:07:14"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-30T17:07:14"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-30T17:07:13",
+    "dataAberturaProposta": "2026-10-01T08:00:00",
+    "dataEncerramentoProposta": "2026-10-14T09:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-30T17:07:13",
+    "dataAtualizacao": "2026-09-30T17:07:13",
+    "dataAtualizacaoGlobal": "2026-09-30T17:08:31",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-25T10:04:51",
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação",
+        "itemNumero": null,
+        "usuarioNome": "Fiorilli Software",
+        "compraOrgaoCnpj": "03347135000116",
+        "compraAno": 2026,
+        "compraSequencial": 69,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-25T10:04:52",
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Edital_Preg._Elet._no_033-2026_-_AQUISICAO_DE_ONIB.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "itemNumero": null,
+        "usuarioNome": "Fiorilli Software",
+        "compraOrgaoCnpj": "03347135000116",
+        "compraAno": 2026,
+        "compraSequencial": 69,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

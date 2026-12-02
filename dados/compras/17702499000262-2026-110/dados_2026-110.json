@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 114696.29,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "17702499000262-1-000110/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98430505000802026",
+    "linkProcessoEletronico": "https://www.gov.br/compras/pt-br",
+    "anoCompra": 2026,
+    "sequencialCompra": 110,
+    "numeroCompra": "80",
+    "processo": "107/2026",
+    "orgaoEntidade": {
+        "cnpj": "17702499000262",
+        "razaoSocial": "MUNICIPIO DE CATAGUASES",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Cataguases",
+        "codigoIbge": "3115300",
+        "codigoUnidade": "984305",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE CATAGUASES - MG"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para aquisição de um veículo automotor 0km, de pequeno porte, cabine simples em  atendimento à Secretaria de Serviços Urbanos da Prefeitura Municipal de Cataguases-MG.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-28T10:54:50"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-28T10:54:49",
+    "dataAberturaProposta": "2026-09-28T13:00:00",
+    "dataEncerramentoProposta": "2026-10-09T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-28T10:54:49",
+    "dataAtualizacao": "2026-09-28T10:54:49",
+    "dataAtualizacaoGlobal": "2026-09-28T10:55:51",
+    "usuarioNome": "Compras.gov.br"
+}

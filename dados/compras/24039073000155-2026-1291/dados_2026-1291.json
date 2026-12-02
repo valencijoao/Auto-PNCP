@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 163679.52,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "24039073000155-1-001291/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=93205905000742026",
+    "linkProcessoEletronico": "https://www.eprotocolo.pr.gov.br/spiweb/posicionamento.do?action=redirecionarUCSConcluirPendencia&voltarTelaPrincipal=true&codPendencia=110052928",
+    "anoCompra": 2026,
+    "sequencialCompra": 1291,
+    "numeroCompra": "74",
+    "processo": "26.139.716-1",
+    "orgaoEntidade": {
+        "cnpj": "24039073000155",
+        "razaoSocial": "FUNDACAO ESTATAL DE ATENCAO EM SAUDE DO ESTADO DO PARANA - FUNEAS-PARANA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Curitiba",
+        "codigoUnidade": "932059",
+        "nomeUnidade": "EPR-FUNDAÇAO ESTATAL DE ATENÇAO EM SAUDEE",
+        "codigoIbge": "4106902"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para os serviços de manutenção preventiva, corretiva, na central de ar comprimido, central de vácuo e rede de gases medicinais",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-19T10:03:43"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-19T10:03:42",
+    "dataAberturaProposta": "2026-10-20T10:00:00",
+    "dataEncerramentoProposta": "2026-11-06T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-19T10:03:42",
+    "dataAtualizacao": "2026-10-19T10:03:42",
+    "dataAtualizacaoGlobal": "2026-10-19T10:04:43",
+    "usuarioNome": "Compras.gov.br"
+}

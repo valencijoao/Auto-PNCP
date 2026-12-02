@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 31700.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394429000100-1-002165/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=12063105001402026",
+    "linkProcessoEletronico": "https://www2.fab.mil.br/licitacoesecontratos//",
+    "anoCompra": 2026,
+    "sequencialCompra": 2165,
+    "numeroCompra": "140",
+    "processo": "67447.001768/2026-70",
+    "orgaoEntidade": {
+        "cnpj": "00394429000100",
+        "razaoSocial": "COMANDO DA AERONAUTICA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Norte",
+        "codigoUnidade": "120631",
+        "nomeUnidade": "BASE AEREA DE NATAL - BANT",
+        "ufSigla": "RN",
+        "municipioNome": "Natal",
+        "codigoIbge": "2408102"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preço para eventual aquisição de gases medicinais e ar comprimido com cilindros em regime de comodato.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-01T04:00:17"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-01T04:00:17",
+    "dataAberturaProposta": "2026-09-01T09:00:00",
+    "dataEncerramentoProposta": "2026-09-14T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-01T04:00:17",
+    "dataAtualizacao": "2026-09-01T04:00:17",
+    "dataAtualizacaoGlobal": "2026-09-01T04:01:14",
+    "usuarioNome": "Compras.gov.br"
+}

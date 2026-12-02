@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 3808408.12,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "10572022000180-1-000558/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92615005000852026",
+    "linkProcessoEletronico": "https://sei.pe.gov.br/sei/modulos/pesquisa/md_pesq_processo_pesquisar.php?acao_externa=protocolo_pesquisar&acao_origem_externa=protocolo_pesquisar&id_orgao_acesso_externo=0",
+    "anoCompra": 2026,
+    "sequencialCompra": 558,
+    "numeroCompra": "85",
+    "processo": "0490.2026.AC-19.PE.90303.SAD.F",
+    "orgaoEntidade": {
+        "cnpj": "10572022000180",
+        "razaoSocial": "SECRETARIA DE ADMINISTRACAO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pernambuco",
+        "codigoUnidade": "926150",
+        "nomeUnidade": "EPE-SECRETARIA DE ADMINISTRAÇÃO DO GOVERNO",
+        "ufSigla": "PE",
+        "municipioNome": "Recife",
+        "codigoIbge": "2611606"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Formação de Registro de Preços para o fornecimento eventual de Dispositivos Médicos do tipo Kit de Reagentes para realização de exames de Gasometria, com cessão gratuita de equipamentos em regime de comodato para atender às necessidades dos hospitais e estabelecimentos vinculados à Secretaria Estadual de Saúde de Pernambuco.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-28T10:47:07"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-28T10:47:07",
+    "dataAberturaProposta": "2026-09-15T08:00:00",
+    "dataEncerramentoProposta": "2026-09-25T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-28T10:47:07",
+    "dataAtualizacao": "2026-09-14T11:39:23",
+    "dataAtualizacaoGlobal": "2026-09-14T11:39:23",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "33781055000135-1-001670/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=25444605008732026",
+    "linkProcessoEletronico": "https://sei.fiocruz.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=6520710",
+    "anoCompra": 2026,
+    "sequencialCompra": 1670,
+    "numeroCompra": "873",
+    "processo": "25387.000809/2026-12",
+    "orgaoEntidade": {
+        "cnpj": "33781055000135",
+        "razaoSocial": "FUNDACAO OSWALDO CRUZ",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "codigoIbge": "3304557",
+        "codigoUnidade": "254446",
+        "nomeUnidade": "INSTITUTO DE TECNOLOGIA EM FARMACOS"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Aquisição de REAGENTES",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-25T04:00:24"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-25T04:00:24",
+    "dataAberturaProposta": "2026-09-25T08:00:00",
+    "dataEncerramentoProposta": "2026-10-19T09:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-25T04:00:24",
+    "dataAtualizacao": "2026-09-25T04:00:24",
+    "dataAtualizacaoGlobal": "2026-09-25T04:01:24",
+    "usuarioNome": "Compras.gov.br"
+}

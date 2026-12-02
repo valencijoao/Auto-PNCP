@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 196957787.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394452000103-1-023165/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16017105001272026",
+    "linkProcessoEletronico": "https://www.gov.br/compras/pt-br",
+    "anoCompra": 2026,
+    "sequencialCompra": 23165,
+    "numeroCompra": "127",
+    "processo": "64046.008282/2026-97",
+    "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "razaoSocial": "COMANDO DO EXERCITO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pará",
+        "ufSigla": "PA",
+        "municipioNome": "Santarém",
+        "codigoUnidade": "160171",
+        "codigoIbge": "1506807",
+        "nomeUnidade": "8 BATALHAO DE ENGENHARIA DE CONSTRUCAO"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de serviço de sinalização horizontal e vertical BR 156/AP",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-29T04:00:10"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-29T04:00:09",
+    "dataAberturaProposta": "2026-10-29T08:00:00",
+    "dataEncerramentoProposta": "2026-11-13T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-29T04:00:09",
+    "dataAtualizacao": "2026-10-29T04:00:09",
+    "dataAtualizacaoGlobal": "2026-10-29T04:01:36",
+    "usuarioNome": "Compras.gov.br"
+}

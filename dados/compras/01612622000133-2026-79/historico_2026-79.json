@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-16T18:42:51",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "Licitações-E BB",
+        "categoriaLogManutencaoNome": "Contratação",
+        "compraOrgaoCnpj": "01612622000133",
+        "compraAno": 2026,
+        "compraSequencial": 79,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-16T18:42:51",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "EDITAL DE RELANCAMENTO DO PE N 036.2026 - OXIGENIO.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "Licitações-E BB",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "compraOrgaoCnpj": "01612622000133",
+        "compraAno": 2026,
+        "compraSequencial": 79,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

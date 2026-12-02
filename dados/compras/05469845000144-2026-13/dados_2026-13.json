@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 119075241.52,
+    "valorTotalHomologado": 0.0,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "05469845000144-1-000013/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92867705000072026",
+    "linkProcessoEletronico": "http://sei.goiania.go.gov.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 13,
+    "numeroCompra": "7",
+    "processo": "25.13.000004969-1",
+    "orgaoEntidade": {
+        "cnpj": "05469845000144",
+        "razaoSocial": "SECRETARIA DE ESTADO DE GOVERNO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Goiás",
+        "codigoUnidade": "928677",
+        "nomeUnidade": "SECRETAIA DE RELAÇOES INSTITUCIONAIS/GO",
+        "ufSigla": "GO",
+        "municipioNome": "Goiânia",
+        "codigoIbge": "5208707"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "SINALIZAÇÃO VIÁRIA - Registro de Preços visando à futura e eventual contratação de empresa(s) especializada(s) em sinalização viária horizontal, sinalização vertical, dispositivos auxiliares e de segurança, e sistema informatizado de gestão da sinalização, para atendimento da Secretaria Municipal de Engenharia de Trânsito – SET.",
+    "informacaoComplementar": "Informa-se que o VALOR GLOBAL DA CONTRATAÇÃO É R$ 119.075.241,52, uma vez que o item 1 - Instalação e Montagem de Sistemas de Sinalização Rodoviária Instalação e Montagem de Sistemas de Sinalização Rodoviária Registro de Preços visando à futura e eventual contratação de empresa(s) especializada(s) em sinalização viária horizontal, sinalização vertical, dispositivos auxiliares e de segurança, e sistema informatizado de gestão da sinalização, no valor de R$ 119.074.695,45, encontra-se CANCELADO.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-18T17:05:03"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-18T17:05:02",
+    "dataAberturaProposta": "2026-09-25T08:00:00",
+    "dataEncerramentoProposta": "2026-10-09T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": true,
+    "dataInclusao": "2026-08-18T17:05:02",
+    "dataAtualizacao": "2026-09-16T16:35:41",
+    "dataAtualizacaoGlobal": "2026-09-16T16:35:41",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76282664000152/compras/2026/94/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76282664000152/compras/2026/94/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-10T15:04:22",
+        "cnpj": "76282664000152",
+        "anoCompra": 2026,
+        "sequencialCompra": 94,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_DE_PREGO_ELETRNICO__AQUISIO_DE_CAMINHAO_CAAMBA_BASCULANTE",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

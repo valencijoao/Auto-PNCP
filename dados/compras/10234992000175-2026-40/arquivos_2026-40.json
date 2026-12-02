@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/10234992000175/compras/2026/40/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10234992000175/compras/2026/40/arquivos/1",
+        "sequencialDocumento": 1,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-09T15:45:22",
+        "cnpj": "10234992000175",
+        "anoCompra": 2026,
+        "sequencialCompra": 40,
+        "titulo": "EDITAL__GASES_MEDICINAIS_reformulado",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11675013000187/compras/2026/4/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11675013000187/compras/2026/4/arquivos/1",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-11T02:29:21",
+        "cnpj": "11675013000187",
+        "anoCompra": 2026,
+        "sequencialCompra": 4,
+        "sequencialDocumento": 1,
+        "titulo": "Edital Pregão Eletronico - Gases Medicinais_PE_08_2026",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

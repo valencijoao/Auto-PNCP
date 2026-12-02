@@ -1,0 +1,12 @@
+[
+    {
+        "numeroControlePNCPCompra": "51174001000193-1-000340/2026",
+        "fonteOrcamentaria": {
+            "id": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "statusAtivo": true
+        },
+        "dataInclusao": "2026-10-20T15:46:00"
+    }
+]

@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 648000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "12248878000120-1-000022/2026",
+    "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]Qf1TrHSRP8WhvI8dwD9gC7VjZZbWp5kDkS/iBlenKlw67mtBZ//1PruD6VjfLfDYxNKleVI6uFcp7rT04kAxD_OpLO1HzyVUyJuyMTzuJxM=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 22,
+    "numeroCompra": "012/2026 (2º chamada)",
+    "processo": "5000062300022026",
+    "orgaoEntidade": {
+        "cnpj": "12248878000120",
+        "razaoSocial": "MUNICIPIO DE NOVO LINO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Alagoas",
+        "ufSigla": "AL",
+        "municipioNome": "Novo Lino",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE NOVO LINO - AL",
+        "codigoIbge": "2705606",
+        "codigoUnidade": "982811"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "CONTRATAÇÃO DE PESSOA JURÍDICA ESPECIALIZADA NO FORNECIMENTO DE 01 (UM)\r\nCAMINHÃO TRUCADO BASCULANTE COM CAÇAMBA METÁLICA, ZERO QUILÔMETRO, DESTINADO AO ATENDIMENTO DAS NECESSIDADES DA SECRETARIA MUNICIPAL DE AGRICULTURA E MEIO AMBIENTE DO MUNICÍPIO DE NOVO LINO/AL, VINCULADO À PROPOSTA TRANSFEREGOV Nº 015400/2026, APROVADA PELO MINISTÉRIO DA AGRICULTURA E PECUÁRIA - MAPA.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-10T21:10:28"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-10T21:10:28"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-10T21:10:27",
+    "dataAberturaProposta": "2026-10-11T00:00:00",
+    "dataEncerramentoProposta": "2026-10-21T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-10T21:10:27",
+    "dataAtualizacao": "2026-10-10T21:10:27",
+    "dataAtualizacaoGlobal": "2026-10-10T21:14:17",
+    "usuarioNome": "Bolsa Nacional De Compras - BNC"
+}

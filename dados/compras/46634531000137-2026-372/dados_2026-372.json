@@ -1,0 +1,69 @@
+{
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "anoCompra": 2026,
+    "dataAberturaProposta": "2026-11-18T08:10:00",
+    "dataAtualizacao": "2026-11-17T10:06:45",
+    "dataAtualizacaoGlobal": "2026-11-17T10:06:45",
+    "dataEncerramentoProposta": "2026-12-01T08:20:00",
+    "dataInclusao": "2026-11-17T10:06:45",
+    "dataPublicacaoPncp": "2026-11-17T10:06:45",
+    "emendaParlamentar": null,
+    "existeResultado": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-17T10:06:45"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-17T10:06:45"
+        }
+    ],
+    "informacaoComplementar": "ATENDER A SECRETARIA DE OBRAS",
+    "justificativaPresencial": "",
+    "linkProcessoEletronico": null,
+    "linkSistemaOrigem": "",
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "numeroCompra": "48",
+    "numeroControlePNCP": "46634531000137-1-000372/2026",
+    "objetoCompra": "AQUISIÇÃO DE VEÍCULOS E MAQUINÁRIOS PARA MANUTENÇÃO DE ESTRADA VICINAIS/ VIAS/ RUAS DO MUNICÍPIO DE IBIÚNA ",
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "orgaoEntidade": {
+        "cnpj": "46634531000137",
+        "esferaId": "M",
+        "poderId": "N",
+        "razaoSocial": "MUNICIPIO DE IBIUNA"
+    },
+    "orgaoSubRogado": null,
+    "processo": "16264/2026",
+    "sequencialCompra": 372,
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "srp": false,
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "unidadeOrgao": {
+        "codigoIbge": "3519709",
+        "codigoUnidade": "14.2026",
+        "municipioNome": "Ibiúna",
+        "nomeUnidade": "SECRETARIA DE OBRAS E LICENCIAMENTO MUNICIPAL ",
+        "ufNome": "São Paulo",
+        "ufSigla": "SP"
+    },
+    "unidadeSubRogada": null,
+    "usuarioNome": "GCASPP CONSULTORIA CONTABIL E SISTEMAS LTDA",
+    "valorTotalEstimado": 2837155.18,
+    "valorTotalHomologado": null
+}

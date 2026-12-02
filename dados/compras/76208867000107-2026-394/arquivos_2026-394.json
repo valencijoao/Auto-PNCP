@@ -1,0 +1,30 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76208867000107/compras/2026/394/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76208867000107/compras/2026/394/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-12T08:38:19",
+        "cnpj": "76208867000107",
+        "anoCompra": 2026,
+        "sequencialCompra": 394,
+        "sequencialDocumento": 1,
+        "titulo": "ANEXO VI- ETP.pdf",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoId": 7,
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76208867000107/compras/2026/394/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76208867000107/compras/2026/394/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-12T08:38:20",
+        "cnpj": "76208867000107",
+        "anoCompra": 2026,
+        "sequencialCompra": 394,
+        "sequencialDocumento": 2,
+        "titulo": "EDITAL PARCIAL DEFINTIVO GOV.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

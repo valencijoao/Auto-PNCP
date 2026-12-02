@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1132921.92,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "24039073000155-1-000886/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=93205905000302026",
+    "linkProcessoEletronico": "https://www.eprotocolo.pr.gov.br/spiweb/posicionamento.do?action=redirecionarUCSConcluirPendencia&voltarTelaPrincipal=true&codPendencia=104920543",
+    "anoCompra": 2026,
+    "sequencialCompra": 886,
+    "numeroCompra": "30",
+    "processo": "25.424.346-9",
+    "orgaoEntidade": {
+        "cnpj": "24039073000155",
+        "razaoSocial": "FUNDACAO ESTATAL DE ATENCAO EM SAUDE DO ESTADO DO PARANA - FUNEAS-PARANA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "932059",
+        "nomeUnidade": "EPR-FUNDAÇAO ESTATAL DE ATENÇAO EM SAUDEE",
+        "ufSigla": "PR",
+        "municipioNome": "Curitiba",
+        "codigoIbge": "4106902"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "PRESTAÇÃO DE SERVIÇO DE RECARGA E FORNECIMENTO DE GASES MEDICINAIS, PARA ATENDER A DEMANDA DO HOSPITAL REGIONAL DO LITORAL - HRL, pelo período de 12 (doze) meses.",
+    "informacaoComplementar": "Numeração interna 121/2026",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-07-21T12:28:32"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-07-21T12:28:32",
+    "dataAberturaProposta": "2026-08-28T08:00:00",
+    "dataEncerramentoProposta": "2026-09-18T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-07-21T12:28:32",
+    "dataAtualizacao": "2026-08-26T16:52:47",
+    "dataAtualizacaoGlobal": "2026-08-26T16:52:47",
+    "usuarioNome": "Compras.gov.br"
+}

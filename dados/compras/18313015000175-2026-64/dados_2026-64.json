@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 1197675.22,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "18313015000175-1-000064/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98464305000242026",
+    "linkProcessoEletronico": "https://pncp.gov.br/app/editais?pagina=1&municipios=2610&q=&status=recebendo_proposta",
+    "anoCompra": 2026,
+    "sequencialCompra": 64,
+    "numeroCompra": "24",
+    "processo": "132",
+    "orgaoEntidade": {
+        "cnpj": "18313015000175",
+        "razaoSocial": "MUNICIPIO DE ITAGUARA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "codigoUnidade": "984643",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE ITAGUARA",
+        "ufSigla": "MG",
+        "municipioNome": "Itaguara",
+        "codigoIbge": "3132206"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de veículos automotores novos (zero quilômetro), compreendendo: 02 (duas) vans para Transporte Sanitário com Acessibilidade, destinadas ao atendimento das demandas da Secretaria Municipal de Saúde, em conformidade com a Resolução SES/MG nº 11.063, de 28 de abril de 2026; e 01 (uma) van para Transporte Escolar, destinada ao atendimento das demandas da Secretaria Municipal de Educação, em conformidade com o Convênio nº 1261000103/2026, celebrado com a Secretaria de Estado de Educação",
+    "informacaoComplementar": "Havendo divergência entre as especificações constantes do sistema Compras.gov.br e as do Edital/Termo de Referência, prevalecerá o constante no Edital/Termo de Referência.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-12T15:50:45"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-12T15:50:45"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-12T15:50:45",
+    "dataAberturaProposta": "2026-08-13T08:00:00",
+    "dataEncerramentoProposta": "2026-09-03T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-12T15:50:45",
+    "dataAtualizacao": "2026-08-12T15:50:45",
+    "dataAtualizacaoGlobal": "2026-08-12T15:50:47",
+    "usuarioNome": "Compras.gov.br"
+}

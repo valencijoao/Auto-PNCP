@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11293112000102/compras/2026/11/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11293112000102/compras/2026/11/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-16T11:03:16",
+        "cnpj": "11293112000102",
+        "anoCompra": 2026,
+        "sequencialCompra": 11,
+        "sequencialDocumento": 1,
+        "titulo": "PREG_O_ELETR_NICO_N__008.2026_-_OXIG_NIO_E_AR_MEDICINAL_-SA_DE.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

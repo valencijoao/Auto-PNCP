@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 11266445.36,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00348003000110-1-001271/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=13501605000352026",
+    "linkProcessoEletronico": "https://sei.sede.embrapa.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=15371315",
+    "anoCompra": 2026,
+    "sequencialCompra": 1271,
+    "numeroCompra": "35",
+    "processo": "21189.002672/2026-16",
+    "orgaoEntidade": {
+        "cnpj": "00348003000110",
+        "razaoSocial": "EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Sete Lagoas",
+        "codigoUnidade": "135016",
+        "nomeUnidade": "EMBRAPA MILHO E SORGO/SETE LAGOAS/MG",
+        "codigoIbge": "3167202"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Aquisição de Veículos leves e pesados para uso na Embrapa Milho e Sorgo",
+    "informacaoComplementar": "Em caso de divergência entre sistema e edital prevalecerá o edital ",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-14T10:35:22"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-14T10:35:22",
+    "dataAberturaProposta": "2026-10-15T08:00:00",
+    "dataEncerramentoProposta": "2026-10-27T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-14T10:35:22",
+    "dataAtualizacao": "2026-10-14T10:58:58",
+    "dataAtualizacaoGlobal": "2026-10-14T10:58:58",
+    "usuarioNome": "Compras.gov.br"
+}

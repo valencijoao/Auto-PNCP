@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 65815.2,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00402552000126-1-000356/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=11321105000172026",
+    "linkProcessoEletronico": "https://sei.cnen.gov.br/sei/",
+    "anoCompra": 2026,
+    "sequencialCompra": 356,
+    "numeroCompra": "17",
+    "processo": "01351.000362/2025-40",
+    "orgaoEntidade": {
+        "cnpj": "00402552000126",
+        "razaoSocial": "COMISSAO NACIONAL DE ENERGIA NUCLEAR",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pernambuco",
+        "codigoUnidade": "113211",
+        "nomeUnidade": "CENTRO REG. DE CIENCIAS NUCLEARES DO NORDESTE",
+        "ufSigla": "PE",
+        "municipioNome": "Recife",
+        "codigoIbge": "2611606"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de gases especiais para uso em laboratórios.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-13T04:00:07"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-13T04:00:06",
+    "dataAberturaProposta": "2026-08-28T08:00:00",
+    "dataEncerramentoProposta": "2026-09-11T09:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-13T04:00:06",
+    "dataAtualizacao": "2026-08-28T04:04:08",
+    "dataAtualizacaoGlobal": "2026-08-28T04:04:08",
+    "usuarioNome": "Compras.gov.br"
+}

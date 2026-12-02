@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/71989685000199/compras/2026/26/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/71989685000199/compras/2026/26/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-28T14:40:36",
+        "cnpj": "71989685000199",
+        "anoCompra": 2026,
+        "sequencialCompra": 26,
+        "sequencialDocumento": 1,
+        "titulo": "Eletronico_018-26_-_Oxigenio_e_concentradores_-_SR.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46523130000100/compras/2026/217/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46523130000100/compras/2026/217/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-14T09:46:09",
+        "cnpj": "46523130000100",
+        "anoCompra": 2026,
+        "sequencialCompra": 217,
+        "sequencialDocumento": 1,
+        "titulo": "E_052__RP_Veiculos_Diversos",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46523130000100/compras/2026/217/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46523130000100/compras/2026/217/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-14T09:46:11",
+        "cnpj": "46523130000100",
+        "anoCompra": 2026,
+        "sequencialCompra": 217,
+        "sequencialDocumento": 2,
+        "titulo": "PE_052___AVISO_DE_LICITACAO",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46523130000100/compras/2026/217/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46523130000100/compras/2026/217/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-14T09:46:22",
+        "cnpj": "46523130000100",
+        "anoCompra": 2026,
+        "sequencialCompra": 217,
+        "sequencialDocumento": 3,
+        "titulo": "E_052__Anexo_I__Estudo_Tecnico_Preliminar",
+        "tipoDocumentoId": 7,
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46523130000100/compras/2026/217/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46523130000100/compras/2026/217/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-14T09:46:42",
+        "cnpj": "46523130000100",
+        "anoCompra": 2026,
+        "sequencialCompra": 217,
+        "sequencialDocumento": 4,
+        "titulo": "E_052__Anexo_II__Termo_de_Referencia",
+        "tipoDocumentoId": 4,
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    }
+]

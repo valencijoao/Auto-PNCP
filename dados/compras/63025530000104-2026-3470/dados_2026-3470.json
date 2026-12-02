@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 499311.1,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "63025530000104-1-003470/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=10215205000172026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=139875098&infra_sistema=100000100&infra_unidade_atual=110050079&infra_hash=475de85163a05935f241392abc26f098e48faa07caa4a7f4afa1a583a63e5006",
+    "anoCompra": 2026,
+    "sequencialCompra": 3470,
+    "numeroCompra": "17",
+    "processo": "154.00014408/2026-71",
+    "orgaoEntidade": {
+        "cnpj": "63025530000104",
+        "razaoSocial": "UNIVERSIDADE DE SAO PAULO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "102152",
+        "nomeUnidade": "ESP-CENTRO DE ENERGIA NUCLEAR NA AGRIC-USP",
+        "ufSigla": "SP",
+        "municipioNome": "Piracicaba",
+        "codigoIbge": "3538709"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Ata de registro de Preços visando a aquisição de gases laboratoriais ",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-08T15:15:07"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-08T15:15:06",
+    "dataAberturaProposta": "2026-09-14T08:00:00",
+    "dataEncerramentoProposta": "2026-09-29T17:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-08T15:15:06",
+    "dataAtualizacao": "2026-09-08T15:15:06",
+    "dataAtualizacaoGlobal": "2026-09-08T15:16:37",
+    "usuarioNome": "Compras.gov.br"
+}

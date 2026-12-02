@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/36350346000167/compras/2026/64/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/36350346000167/compras/2026/64/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-26T07:41:37",
+        "cnpj": "36350346000167",
+        "anoCompra": 2026,
+        "sequencialCompra": 64,
+        "sequencialDocumento": 1,
+        "titulo": "PREG?O ELETRONICO N? 022-2026 - AMPLA C. - VAN - A",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

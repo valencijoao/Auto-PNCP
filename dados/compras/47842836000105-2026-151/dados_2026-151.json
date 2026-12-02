@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 129102.12,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "47842836000105-1-000151/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98641105000382026",
+    "linkProcessoEletronico": "https://www.fernandopolis.sp.gov.br/licitacao/pregao-eletronico/pregao-eletronico-702026-contratacao-de-empresa-especializada-para-o-fornecimento-de-kits-de-lanches-bebidas-e-insumos-incluindo-o-transporte-e-entrega",
+    "anoCompra": 2026,
+    "sequencialCompra": 151,
+    "numeroCompra": "38",
+    "processo": "175/2026",
+    "orgaoEntidade": {
+        "cnpj": "47842836000105",
+        "razaoSocial": "MUNICIPIO DE FERNANDOPOLIS",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "986411",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE FERNANDOPOLIS - SP",
+        "ufSigla": "SP",
+        "municipioNome": "Fernandópolis",
+        "codigoIbge": "3515509"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE KITS DE LANCHES, BEBIDAS E INSUMOS, INCLUINDO O TRANSPORTE E ENTREGA EM TODOS OS PONTOS ESPECIFICADOS NO TERMO DE REFERÊNCIA, BEM COMO PARA A PRESTAÇÃO DE SERVIÇOS DE REFEIÇÃO PRONTA EM RESTAURANTE NA MODALIDADE SELF-SERVICE, VISANDO AO ATENDIMENTO DAS NECESSIDADES LOGÍSTICAS E OPERACIONAIS DO JUÍZO ELEITORAL DA 150ª ZONA ELEITORAL NO TREINAMENTO DE MESÁRIOS E NO APOIO ÀS ELEIÇÕES GERAIS DE 2026 (1º E 2º TURNOS) NO MUNICÍPIO DE FERNANDÓPOLIS/SP",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-14T09:53:32"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-14T09:53:31",
+    "dataAberturaProposta": "2026-08-17T08:00:00",
+    "dataEncerramentoProposta": "2026-09-03T08:29:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-14T09:53:31",
+    "dataAtualizacao": "2026-08-14T09:53:31",
+    "dataAtualizacaoGlobal": "2026-08-14T09:53:33",
+    "usuarioNome": "Compras.gov.br"
+}

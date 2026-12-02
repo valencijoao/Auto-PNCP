@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-27T08:54:50",
+        "usuarioNome": "Planejar Consultores Associados Ltda",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação",
+        "compraOrgaoCnpj": "01203485000183",
+        "compraAno": 2026,
+        "compraSequencial": 121,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-27T08:54:50",
+        "usuarioNome": "Planejar Consultores Associados Ltda",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "compras_01203485000183_137_2026",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "compraOrgaoCnpj": "01203485000183",
+        "compraAno": 2026,
+        "compraSequencial": 121,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

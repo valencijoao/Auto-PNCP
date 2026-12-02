@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44430783000119/compras/2026/1043/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44430783000119/compras/2026/1043/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "44430783000119",
+        "anoCompra": 2026,
+        "sequencialCompra": 1043,
+        "dataPublicacaoPncp": "2026-11-13T11:57:09",
+        "sequencialDocumento": 1,
+        "titulo": "CARGA DE OXIGÊNIO, EQUIPAMENTOS, INSUMOS PARA AR COMPRIMIDO E LOCAÇÃO DE APARELHO CONCENTRADOR DE OXIGÊNIO",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

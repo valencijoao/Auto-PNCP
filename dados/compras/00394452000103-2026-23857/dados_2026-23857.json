@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 257757.6,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394452000103-1-023857/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16032305000822026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 23857,
+    "numeroCompra": "82",
+    "processo": "65344.022405/2026-09",
+    "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "poderId": "E",
+        "esferaId": "F",
+        "razaoSocial": "COMANDO DO EXERCITO"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "codigoIbge": "3304557",
+        "nomeUnidade": "HOSPITAL GERAL DO RIO DE JANEIRO",
+        "codigoUnidade": "160323"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada na locação de centrais de ar comprimido medicinal e vácuo clínico, incluindo instalação e manutenção, para atender às necessidades do Hospital Geral do Rio de Janeiro (HGeRJ)",
+    "informacaoComplementar": "Contratação de empresa especializada na prestação de serviços contínuos de locação de centrais\ngeradoras de ar comprimido medicinal com compressor e centrais geradoras de vácuo clínico,\nincluindo  mobilização, desmobilização, instalação dos equipamentos e acessórios, conexão com a rede de\ndutos existentes, manutenção corretiva e preventiva com reposição de peças, componentes e fornecimento de\ninsumos para os equipamentos locados, e eventual troca de equipamento(s), sendo as manutenções corretivas\ne atendimentos emergenciais durante 24 horas por dia e nos sete dias da semana, de forma ininterrupta, de\nacordo com as normas técnicas e recomendações da ABNT, do Ministério da Saúde e ANVISA, para atender\nàs necessidades do Hospital Geral do Rio de Janeiro (HGeRJ).",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-06T10:48:13"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-06T10:48:13",
+    "dataAberturaProposta": "2026-11-09T08:00:00",
+    "dataEncerramentoProposta": "2026-11-24T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-06T10:48:13",
+    "dataAtualizacao": "2026-11-06T10:48:13",
+    "dataAtualizacaoGlobal": "2026-11-06T10:49:19",
+    "usuarioNome": "Compras.gov.br"
+}

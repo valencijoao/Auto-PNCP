@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 3524156.71,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "16444150000124-1-000091/2026",
+    "linkSistemaOrigem": "https://bll.org.br",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 91,
+    "numeroCompra": "012",
+    "processo": "177",
+    "orgaoEntidade": {
+        "cnpj": "16444150000124",
+        "razaoSocial": "MUNICIPIO DE OUROLANDIA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Bahia",
+        "ufSigla": "BA",
+        "municipioNome": "Ourolândia",
+        "nomeUnidade": "Prefeitura Municipal de Ourolândia",
+        "codigoUnidade": "142",
+        "codigoIbge": "2923357"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Escolha de proposta mais vantajosa através de Sistema de Registro de Preços para aquisição de veículos para atender as necessidades das diversas secretarias do município de Ourolândia-Bahia. ",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-13T18:47:38"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-13T18:47:38",
+    "dataAberturaProposta": "2026-10-13T09:00:00",
+    "dataEncerramentoProposta": "2026-10-23T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-13T18:47:38",
+    "dataAtualizacao": "2026-10-13T18:47:38",
+    "dataAtualizacaoGlobal": "2026-10-13T18:47:38",
+    "usuarioNome": "Instituto Municipal de Administração Pública - IMAP"
+}

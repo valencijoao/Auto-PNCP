@@ -1,0 +1,12 @@
+[
+    {
+        "numeroControlePNCPCompra": "00394684000153-1-000153/2026",
+        "fonteOrcamentaria": {
+            "id": 6,
+            "nome": "Distrital",
+            "descricao": "Recurso orçamentário distrital disponível e devidamente vinculado à despesa que será realizada.",
+            "statusAtivo": true
+        },
+        "dataInclusao": "2026-11-06T15:27:09"
+    }
+]

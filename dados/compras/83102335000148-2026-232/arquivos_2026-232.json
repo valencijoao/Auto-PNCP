@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83102335000148/compras/2026/232/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83102335000148/compras/2026/232/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "83102335000148",
+        "anoCompra": 2026,
+        "sequencialCompra": 232,
+        "dataPublicacaoPncp": "2026-10-28T15:37:56",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL202634.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83102335000148/compras/2026/232/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83102335000148/compras/2026/232/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "83102335000148",
+        "anoCompra": 2026,
+        "sequencialCompra": 232,
+        "dataPublicacaoPncp": "2026-10-28T15:37:57",
+        "sequencialDocumento": 2,
+        "titulo": "TR_PLACAS.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83102335000148/compras/2026/232/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83102335000148/compras/2026/232/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "83102335000148",
+        "anoCompra": 2026,
+        "sequencialCompra": 232,
+        "dataPublicacaoPncp": "2026-10-28T15:37:57",
+        "sequencialDocumento": 3,
+        "titulo": "ETP.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

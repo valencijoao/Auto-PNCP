@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/10191799000102/compras/2026/55/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10191799000102/compras/2026/55/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-18T09:47:30",
+        "cnpj": "10191799000102",
+        "anoCompra": 2026,
+        "sequencialCompra": 55,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_VAN_EDUCAO",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

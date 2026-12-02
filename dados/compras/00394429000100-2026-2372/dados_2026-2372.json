@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 101031039.69,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394429000100-1-002372/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=12001605005272026",
+    "linkProcessoEletronico": "https://apl1.sti.fab.mil.br/epags/",
+    "anoCompra": 2026,
+    "sequencialCompra": 2372,
+    "numeroCompra": "527",
+    "processo": "67720.005469/2026-28",
+    "orgaoEntidade": {
+        "cnpj": "00394429000100",
+        "razaoSocial": "COMANDO DA AERONAUTICA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "120016",
+        "nomeUnidade": "GRUPAMENTO DE APOIO DE SÃO JOSÉ DOS CAMPOS",
+        "ufSigla": "SP",
+        "municipioNome": "São José dos Campos",
+        "codigoIbge": "3549904"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Serviços comuns de engenharia.",
+    "informacaoComplementar": "Serviços comuns de engenharia.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-17T04:00:48"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-17T04:00:47",
+    "dataAberturaProposta": "2026-09-17T08:00:00",
+    "dataEncerramentoProposta": "2026-10-01T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-17T04:00:47",
+    "dataAtualizacao": "2026-09-17T04:00:47",
+    "dataAtualizacaoGlobal": "2026-09-17T10:35:26",
+    "usuarioNome": "Compras.gov.br"
+}

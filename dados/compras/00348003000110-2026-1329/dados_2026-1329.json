@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "00348003000110-1-001329/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=13503905000252026",
+    "linkProcessoEletronico": "https://sei.sede.embrapa.br/sei/",
+    "anoCompra": 2026,
+    "sequencialCompra": 1329,
+    "numeroCompra": "25",
+    "processo": "21167.001336/2026-12",
+    "orgaoEntidade": {
+        "cnpj": "00348003000110",
+        "razaoSocial": "EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "nomeUnidade": "EMBRAPA CERRADOS/BRASILIA/DF",
+        "codigoIbge": "5300108",
+        "codigoUnidade": "135039"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preços para fornecimento de gás oxigênio científico 6.0 em cilindro tipo B e gás hidrogênio científico 6.0 em cilindro tipo B para a Embrapa Cerrados",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-19T13:35:19"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-19T13:35:19",
+    "dataAberturaProposta": "2026-10-20T08:00:00",
+    "dataEncerramentoProposta": "2026-11-03T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-19T13:35:19",
+    "dataAtualizacao": "2026-10-19T13:35:19",
+    "dataAtualizacaoGlobal": "2026-10-19T13:36:20",
+    "usuarioNome": "Compras.gov.br"
+}

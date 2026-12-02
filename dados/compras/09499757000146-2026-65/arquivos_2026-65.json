@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/09499757000146/compras/2026/65/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/09499757000146/compras/2026/65/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "09499757000146",
+        "anoCompra": 2026,
+        "sequencialCompra": 65,
+        "dataPublicacaoPncp": "2026-11-10T14:55:19",
+        "sequencialDocumento": 3,
+        "titulo": "EDITAL-10-2026-SWITCHES-NOVO.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

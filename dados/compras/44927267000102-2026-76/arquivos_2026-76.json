@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44927267000102/compras/2026/76/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44927267000102/compras/2026/76/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-25T08:24:41",
+        "cnpj": "44927267000102",
+        "anoCompra": 2026,
+        "sequencialCompra": 76,
+        "sequencialDocumento": 1,
+        "titulo": "5db93436236d400799ac54f55d3766ac Edital do PregAo EletrOnico n  43.2026.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

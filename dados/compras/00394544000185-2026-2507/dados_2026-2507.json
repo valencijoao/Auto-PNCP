@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 255316.4,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394544000185-1-002507/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=25703905003132026",
+    "linkProcessoEletronico": "https://sei.saude.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=50847682",
+    "anoCompra": 2026,
+    "sequencialCompra": 2507,
+    "numeroCompra": "313",
+    "processo": "25049.000770/2025-93",
+    "orgaoEntidade": {
+        "cnpj": "00394544000185",
+        "razaoSocial": "MINISTERIO DA SAUDE",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Mato Grosso",
+        "ufSigla": "MT",
+        "municipioNome": "Cuiabá",
+        "codigoIbge": "5103403",
+        "nomeUnidade": "DISTRITO SANIT.ESP.INDÍGENA - CUIABA",
+        "codigoUnidade": "257039"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de Materiais e Insumos para a execução do Monitoramento da Qualidade da Água -MQAI. ",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-17T17:13:42"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-17T17:13:41",
+    "dataAberturaProposta": "2026-11-17T18:00:00",
+    "dataEncerramentoProposta": "2026-12-03T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-17T17:13:41",
+    "dataAtualizacao": "2026-11-17T17:13:41",
+    "dataAtualizacaoGlobal": "2026-11-17T17:28:48",
+    "usuarioNome": "Compras.gov.br"
+}

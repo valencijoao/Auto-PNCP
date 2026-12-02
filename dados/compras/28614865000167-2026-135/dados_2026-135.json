@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 196380.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "28614865000167-1-000135/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98582905001092026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 135,
+    "numeroCompra": "109",
+    "processo": "158/2026",
+    "orgaoEntidade": {
+        "cnpj": "28614865000167",
+        "razaoSocial": "MUNICIPIO DE CORDEIRO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Cordeiro",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE CORDEIRO - RJ",
+        "codigoUnidade": "985829",
+        "codigoIbge": "3301504"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "O objeto do presente procedimento é a escolha da proposta mais vantajosa para aquisição de oxigênio medicinal, para atendimento aos pacientes do município, recarga planejada pelo setor responsável de oxigenoterapia domiciliar, conforme condições, quantidades e exigências estabelecidas neste Termo de Referência e seus anexos.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-09T12:51:59"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-09T12:51:58",
+    "dataAberturaProposta": "2026-10-09T13:00:00",
+    "dataEncerramentoProposta": "2026-10-29T13:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-09T12:51:58",
+    "dataAtualizacao": "2026-10-09T12:51:58",
+    "dataAtualizacaoGlobal": "2026-10-09T12:53:02",
+    "usuarioNome": "Compras.gov.br"
+}

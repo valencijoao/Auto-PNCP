@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-08-20T10:40:28",
+        "usuarioNome": "BLL Compras",
+        "compraOrgaoCnpj": "75969667000104",
+        "compraAno": 2026,
+        "itemNumero": null,
+        "itemResultadoSequencial": null,
+        "compraSequencial": 82,
+        "itemResultadoNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-08-20T10:40:28",
+        "usuarioNome": "BLL Compras",
+        "compraOrgaoCnpj": "75969667000104",
+        "compraAno": 2026,
+        "itemNumero": null,
+        "itemResultadoSequencial": null,
+        "compraSequencial": 82,
+        "itemResultadoNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "EDITAL_ARP_PE_3126_OXIGNIO",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 922188.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394429000100-1-002248/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=12003905001762026",
+    "linkProcessoEletronico": "https://apl1.sti.fab.mil.br/epags/",
+    "anoCompra": 2026,
+    "sequencialCompra": 2248,
+    "numeroCompra": "176",
+    "processo": "67246.000153/2025-10",
+    "orgaoEntidade": {
+        "cnpj": "00394429000100",
+        "razaoSocial": "COMANDO DA AERONAUTICA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "codigoUnidade": "120039",
+        "nomeUnidade": "MAER-GRUPAMENTO DE APOIO/RJ",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "codigoIbge": "3304557"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Cursos de línguas estrangeiras. A contratada deverá possuir experiência profissional na área de atuação do serviço hora\ncontratado, estar em regularidades Fiscal e Trabalhistas, além de não apresentar pendências nas consultas pelo SICAF e Consulta Consolidada do TCU e deverá emitir certificado e/ou diploma de conclusão do curso, que seja válido e reconhecido pelos órgãos e entidades de ensino pertinentes à natureza do curso.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-08T04:00:10"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-08T04:00:09",
+    "dataAberturaProposta": "2026-09-08T10:00:00",
+    "dataEncerramentoProposta": "2026-09-22T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-08T04:00:09",
+    "dataAtualizacao": "2026-09-08T04:00:09",
+    "dataAtualizacaoGlobal": "2026-09-08T04:01:16",
+    "usuarioNome": "Compras.gov.br"
+}

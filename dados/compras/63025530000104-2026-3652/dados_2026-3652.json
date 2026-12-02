@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "63025530000104-1-003652/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=10213605001652026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 3652,
+    "numeroCompra": "165",
+    "processo": "154.00014465/2026-50",
+    "orgaoEntidade": {
+        "cnpj": "63025530000104",
+        "razaoSocial": "UNIVERSIDADE DE SAO PAULO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "102136",
+        "nomeUnidade": "ESP-INSTITUTO MATEMATICA E ESTATISTICAS - USP",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "REGISTRO DE PREÇOS para Fornecimento de Alimentação Preparada (buffet e kit lanches).\nLOTE I - Serviço de Buffet: itens 1, 2 e 3, LOTE II - Kit Lanches: itens 4 e 5.",
+    "informacaoComplementar": "Contratação  165/2026 \n\nA adoção do orçamento sigiloso encontra respaldo no art. 24 da Lei Federal nº 14.133/2021 e no art. 6º do Decreto Estadual nº 67.888/2023, desde que devidamente justificada. A medida permite que o orçamento estimado permaneça reservado durante o certame, sem prejuízo da divulgação dos quantitativos e demais informações necessárias à elaboração das propostas, sendo assegurado o acesso aos órgãos de controle. O Instituto de Matemática, Estatística e Ciência da Computação adota essa prática com o objetivo de evitar que o valor estimado pela Administração influencie as propostas e os lances. O sigilo busca estimular maior competitividade, incentivar propostas baseadas na realidade econômica dos licitantes e reduzir o risco de preços superestimados ou de propostas incompatíveis com a capacidade de execução contratual. A medida é especialmente relevante diante das dificuldades inerentes às pesquisas de preços e da possibilidade de o valor de referência, quando divulgado, servir como parâmetro para a elevação artificial dos preços, sobretudo em mercados com pouca concorrência, objetos especializados, sazonalidade ou restrições geográficas. O sigilo temporário do orçamento não viola o princípio da publicidade, uma vez que este deve ser harmonizado com os princípios da eficiência, economicidade, competitividade e busca da proposta mais vantajosa. O entendimento também encontra respaldo em manifestações do TCE-SP e do TCU, incluindo o Acórdão nº 2.080/2012, que reconhece a possibilidade de resguardar o orçamento estimado no pregão até a fase de lances. Assim, a manutenção do orçamento em sigilo visa assegurar maior competitividade e melhores condições de contratação, permitindo à Administração selecionar, com base em critérios objetivos, proposta economicamente vantajosa e compatível com a capacidade de execução do objeto, preservando o interesse público e evitando prejuízos ao orçamento. \n",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-17T11:07:48"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-17T11:07:48",
+    "dataAberturaProposta": "2026-09-17T13:00:00",
+    "dataEncerramentoProposta": "2026-10-07T09:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-17T11:07:48",
+    "dataAtualizacao": "2026-09-17T11:07:48",
+    "dataAtualizacaoGlobal": "2026-09-17T11:08:50",
+    "usuarioNome": "Compras.gov.br"
+}

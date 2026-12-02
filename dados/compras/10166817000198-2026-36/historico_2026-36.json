@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-16T12:54:04",
+        "itemNumero": null,
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "categoriaLogManutencaoNome": "Contratação",
+        "documentoSequencial": null,
+        "documentoTitulo": null,
+        "documentoTipo": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraAno": 2026,
+        "compraOrgaoCnpj": "10166817000198",
+        "compraSequencial": 36,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-16T12:54:04",
+        "itemNumero": null,
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "documentoSequencial": 1,
+        "documentoTitulo": "Edital_PE_Carreta_Tanque_4000L",
+        "documentoTipo": "Edital",
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraAno": 2026,
+        "compraOrgaoCnpj": "10166817000198",
+        "compraSequencial": 36,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

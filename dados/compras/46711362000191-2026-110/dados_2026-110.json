@@ -1,0 +1,63 @@
+{
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "anoCompra": 2026,
+    "dataAberturaProposta": "2026-11-24T08:00:00",
+    "dataAtualizacao": "2026-11-19T14:07:54",
+    "dataAtualizacaoGlobal": "2026-11-19T14:08:56",
+    "dataEncerramentoProposta": "2026-12-10T09:00:00",
+    "dataInclusao": "2026-11-19T14:07:54",
+    "dataPublicacaoPncp": "2026-11-19T14:07:54",
+    "emendaParlamentar": null,
+    "existeResultado": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-19T14:07:55"
+        }
+    ],
+    "informacaoComplementar": "PREGÃO ELETRÔNICO N. 055/2026",
+    "justificativaPresencial": null,
+    "linkProcessoEletronico": "https://mogimirimsaae.eportal.net.br/licitacoes/#/painel/geral",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92607105000852026",
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "numeroCompra": "85",
+    "numeroControlePNCP": "46711362000191-1-000110/2026",
+    "objetoCompra": "Contratação de empresa para prestação de serviços de acesso à internet, mediante disponibilização de 05 (cinco) links de comunicação de dados, com fornecimento dos equipamentos necessários em regime de comodato, instalação, configuração, suporte técnico, manutenção preventiva e corretiva, destinados às unidades do SAAE Mogi Mirim/SP.",
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "orgaoEntidade": {
+        "cnpj": "46711362000191",
+        "esferaId": "M",
+        "poderId": "E",
+        "razaoSocial": "SERVICO AUTONOMO DE AGUA E ESGOTOS DE MOGI MIRIM"
+    },
+    "orgaoSubRogado": null,
+    "processo": "926071",
+    "sequencialCompra": 110,
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "srp": false,
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "unidadeOrgao": {
+        "codigoIbge": "3530805",
+        "codigoUnidade": "926071",
+        "municipioNome": "Mogi Mirim",
+        "nomeUnidade": "SERVIÇO AUT.DE Á?GUA E ESGOTO DE MOGI-MIRIM",
+        "ufNome": "São Paulo",
+        "ufSigla": "SP"
+    },
+    "unidadeSubRogada": null,
+    "usuarioNome": "Compras.gov.br",
+    "valorTotalEstimado": 35715.24,
+    "valorTotalHomologado": null
+}

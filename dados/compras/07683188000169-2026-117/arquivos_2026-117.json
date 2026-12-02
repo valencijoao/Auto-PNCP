@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/07683188000169/compras/2026/117/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07683188000169/compras/2026/117/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-28T11:16:41",
+        "cnpj": "07683188000169",
+        "anoCompra": 2026,
+        "sequencialCompra": 117,
+        "sequencialDocumento": 1,
+        "titulo": "Outros Documentos - AVISO - O POVO",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/07683188000169/compras/2026/117/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07683188000169/compras/2026/117/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-28T11:17:40",
+        "cnpj": "07683188000169",
+        "anoCompra": 2026,
+        "sequencialCompra": 117,
+        "sequencialDocumento": 2,
+        "titulo": "Outros Documentos - AVISO - DOE",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/07683188000169/compras/2026/117/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07683188000169/compras/2026/117/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-28T11:17:47",
+        "cnpj": "07683188000169",
+        "anoCompra": 2026,
+        "sequencialCompra": 117,
+        "sequencialDocumento": 3,
+        "titulo": "Outros Documentos - ANEXOS AO EDITAL",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/07683188000169/compras/2026/117/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07683188000169/compras/2026/117/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-28T11:17:53",
+        "cnpj": "07683188000169",
+        "anoCompra": 2026,
+        "sequencialCompra": 117,
+        "sequencialDocumento": 4,
+        "titulo": "Edital - EDITAL",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

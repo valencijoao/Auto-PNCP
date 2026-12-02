@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 2837820.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "18132449000179-1-000122/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98542705000232026",
+    "linkProcessoEletronico": "https://sei.vicosa.mg.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=209099&infra_sistema=100000100&infra_unidade_atual=110000948&infra_hash=406325ed6a9b853825f67a5f05cb2cde2312b680b3844de090470c3ecc175d74",
+    "anoCompra": 2026,
+    "sequencialCompra": 122,
+    "numeroCompra": "23",
+    "processo": "0937.0.000006200/2026-0",
+    "orgaoEntidade": {
+        "cnpj": "18132449000179",
+        "razaoSocial": "MUNICIPIO DE VICOSA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "codigoUnidade": "985427",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE VIÇOSA - MG",
+        "ufSigla": "MG",
+        "municipioNome": "Viçosa",
+        "codigoIbge": "3171303"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de caminhões e máquinas para atender a Secretaria Municipal de Serviços Integrados",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-26T10:16:16"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-26T10:16:15",
+    "dataAberturaProposta": "2026-08-27T08:00:00",
+    "dataEncerramentoProposta": "2026-09-11T08:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-26T10:16:15",
+    "dataAtualizacao": "2026-08-26T10:16:15",
+    "dataAtualizacaoGlobal": "2026-08-26T10:17:25",
+    "usuarioNome": "Compras.gov.br"
+}

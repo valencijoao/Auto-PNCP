@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/25433004000194/compras/2026/94/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25433004000194/compras/2026/94/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-18T08:51:31",
+        "cnpj": "25433004000194",
+        "anoCompra": 2026,
+        "sequencialCompra": 94,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/25433004000194/compras/2026/94/arquivos/2",
+        "tipoDocumentoNome": "Outros Documentos",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25433004000194/compras/2026/94/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-18T08:51:43",
+        "cnpj": "25433004000194",
+        "anoCompra": 2026,
+        "sequencialCompra": 94,
+        "sequencialDocumento": 2,
+        "titulo": "ANEXO_II__TERMO_DE_REFERNCIA",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/25433004000194/compras/2026/94/arquivos/3",
+        "tipoDocumentoNome": "Outros Documentos",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25433004000194/compras/2026/94/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-18T08:51:47",
+        "cnpj": "25433004000194",
+        "anoCompra": 2026,
+        "sequencialCompra": 94,
+        "sequencialDocumento": 3,
+        "titulo": "ANEXO_III__MINUTA_DO_CONTRATO",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]

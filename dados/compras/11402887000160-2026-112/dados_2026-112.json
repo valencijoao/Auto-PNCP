@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 144573.23,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "11402887000160-1-000112/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15851605000182026",
+    "linkProcessoEletronico": "https://sipac.ifsc.edu.br/public/jsp/processos/processo_detalhado.jsf?id=71568",
+    "anoCompra": 2026,
+    "sequencialCompra": 112,
+    "numeroCompra": "18",
+    "processo": "23292.016160/2026-85",
+    "orgaoEntidade": {
+        "cnpj": "11402887000160",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE SANTA CATARINA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Santa Catarina",
+        "codigoIbge": "4205407",
+        "ufSigla": "SC",
+        "municipioNome": "Florianópolis",
+        "codigoUnidade": "158516",
+        "nomeUnidade": "INSTITUTO FEDERAL DE EDUC.CIENC.E TEC.DE SC"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "CONSUMO - VIDRARIAS, ACESSÓRIOS E MATERIAIS LABORATORIAIS",
+    "informacaoComplementar": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE BENS DE CONSUMO - VIDRARIAS, MATERIAIS, INSTRUMENTOS E ACESSÓRIOS LABORATORIAIS",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-06T04:00:22"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-06T04:00:21",
+    "dataAberturaProposta": "2026-10-06T08:00:00",
+    "dataEncerramentoProposta": "2026-10-19T14:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-06T04:00:21",
+    "dataAtualizacao": "2026-10-06T04:00:21",
+    "dataAtualizacaoGlobal": "2026-10-06T04:29:24",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88577416000118/compras/2026/213/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88577416000118/compras/2026/213/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "88577416000118",
+        "anoCompra": 2026,
+        "sequencialCompra": 213,
+        "dataPublicacaoPncp": "2026-10-22T13:20:49",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88577416000118/compras/2026/213/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88577416000118/compras/2026/213/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "88577416000118",
+        "anoCompra": 2026,
+        "sequencialCompra": 213,
+        "dataPublicacaoPncp": "2026-10-22T13:20:50",
+        "sequencialDocumento": 2,
+        "titulo": "ESTUDO-TECNICO-PRELIMINAR",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "tipoDocumentoId": 7
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88577416000118/compras/2026/213/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88577416000118/compras/2026/213/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "88577416000118",
+        "anoCompra": 2026,
+        "sequencialCompra": 213,
+        "dataPublicacaoPncp": "2026-10-22T13:20:52",
+        "sequencialDocumento": 3,
+        "titulo": "PUBLICACAO-DIARIO-OFICIAL",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88577416000118/compras/2026/213/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88577416000118/compras/2026/213/arquivos/4",
+        "statusAtivo": true,
+        "cnpj": "88577416000118",
+        "anoCompra": 2026,
+        "sequencialCompra": 213,
+        "dataPublicacaoPncp": "2026-10-22T13:20:52",
+        "sequencialDocumento": 4,
+        "titulo": "PUBLICACAO-DOU",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88577416000118/compras/2026/213/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88577416000118/compras/2026/213/arquivos/5",
+        "statusAtivo": true,
+        "cnpj": "88577416000118",
+        "anoCompra": 2026,
+        "sequencialCompra": 213,
+        "dataPublicacaoPncp": "2026-10-22T13:20:52",
+        "sequencialDocumento": 5,
+        "titulo": "PUBLICACAO-JORNAL",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

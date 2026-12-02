@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1744433.34,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "07720960000175-1-000038/2026",
+    "linkSistemaOrigem": null,
+    "linkProcessoEletronico": "https://altoparaisodegoias.megasofttransparencia.com.br/contratos-convenios-e-licitacoes/procedimentos-licitatorios?codigoDaLicitacao=2385",
+    "anoCompra": 2026,
+    "sequencialCompra": 38,
+    "numeroCompra": "(2385) | 28-0",
+    "processo": "3366/2026",
+    "orgaoEntidade": {
+        "cnpj": "07720960000175",
+        "razaoSocial": "FUNDO MUNICIPAL DE SAUDE DE ALTO PARAISO",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Goiás",
+        "ufSigla": "GO",
+        "municipioNome": "Alto Paraíso de Goiás",
+        "nomeUnidade": "FUNDO MUNICIPAL DE SAUDE FMS",
+        "codigoUnidade": "6",
+        "codigoIbge": "5200605"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "REGISTRO DE PREÇO, PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE VEÍCULOS TIPO VAN E VEÍCULOS AMBULÂNCIA TIPO A E AMBULÂNCIA TIPO B, TODOS ZERO QUILÔMETRO, DESTINADOS AO ATENDIMENTO DAS DEMANDAS DA SECRETARIA MUNICIPAL DE SAÚDE DE ALTO PARAÍSO DE GOIÁS, CONFORME PROPOSTA Nº 07720960000126002 E PROPOSTA Nº 07720960000126004, DE ACORDO COM AS ESPECIFICAÇÕES TÉCNICAS, QUANTITATIVOS E CONDIÇÕES ESTABELECIDAS NAS PLANILHAS E NO TERMO DE REFERÊNCIA – ANEXO I DO EDITAL.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-17T17:22:57"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-17T17:22:57",
+    "dataAberturaProposta": "2026-11-06T10:00:00",
+    "dataEncerramentoProposta": "2026-11-24T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-17T17:22:57",
+    "dataAtualizacao": "2026-11-17T17:22:57",
+    "dataAtualizacaoGlobal": "2026-11-17T17:23:02",
+    "usuarioNome": "Megasoft Informática"
+}

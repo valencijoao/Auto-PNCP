@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/233/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/233/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-05T14:38:29",
+        "cnpj": "92924901000198",
+        "anoCompra": 2026,
+        "sequencialCompra": 233,
+        "sequencialDocumento": 1,
+        "titulo": "Edital_de_Pregao_Eletronico_PE_175_2026.pdf",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/233/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/233/arquivos/2",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-05T14:38:32",
+        "cnpj": "92924901000198",
+        "anoCompra": 2026,
+        "sequencialCompra": 233,
+        "sequencialDocumento": 2,
+        "titulo": "Minuta_de_Contrato_PE_175_2026__1_.pdf",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/233/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/233/arquivos/3",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-05T14:38:32",
+        "cnpj": "92924901000198",
+        "anoCompra": 2026,
+        "sequencialCompra": 233,
+        "sequencialDocumento": 3,
+        "titulo": "dopa.pdf",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/233/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/233/arquivos/4",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-05T14:38:32",
+        "cnpj": "92924901000198",
+        "anoCompra": 2026,
+        "sequencialCompra": 233,
+        "sequencialDocumento": 4,
+        "titulo": "DUDAB_s_compilados.pdf",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/233/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/233/arquivos/5",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-05T14:41:22",
+        "cnpj": "92924901000198",
+        "anoCompra": 2026,
+        "sequencialCompra": 233,
+        "sequencialDocumento": 5,
+        "titulo": "Doparetifica__o.pdf",
+        "tipoDocumentoId": 2
+    }
+]

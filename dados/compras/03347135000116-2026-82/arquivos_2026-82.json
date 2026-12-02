@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/03347135000116/compras/2026/82/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03347135000116/compras/2026/82/arquivos/1",
+        "dataPublicacaoPncp": "2026-11-06T10:30:19",
+        "statusAtivo": true,
+        "cnpj": "03347135000116",
+        "anoCompra": 2026,
+        "sequencialCompra": 82,
+        "sequencialDocumento": 1,
+        "titulo": "I_RETIFICACAO_Edital_Preg._Elet._no_038-2026_-_AQU.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

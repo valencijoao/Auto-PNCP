@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "16692121000181-1-000035/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92665805000042026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 35,
+    "numeroCompra": "4",
+    "processo": "010019842667",
+    "orgaoEntidade": {
+        "cnpj": "16692121000181",
+        "razaoSocial": "HOSPITAL METROPOLITANO ODILON BEHRENS - HOB",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Belo Horizonte",
+        "codigoIbge": "3106200",
+        "codigoUnidade": "926658",
+        "nomeUnidade": "HOSPITAL METROPOLITANO ODILON BEHRENS-BH - MG"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Prestação de serviço trata-se de Locação de Fonte de ar comprimido medicinal e manutenção corretiva e preventiva, com fornecimento de peças, de toda rede (ar comprimido medicinal) do Hospital Odilon Behrens por um período de 24 meses contados a partir da assinatura do contrato. Este sistema deverá ficar disponível para uso 24 horas por dia e 7 dias por semana.",
+    "informacaoComplementar": "Edital também disponível no site www.pbh.gov.br. Alertamos aos licitantes que a especificação técnica dos itens que constam do cadastro do sistema COMPRAS.GOV.BR são aproximados aos constantes no Edital, devendo prevalecer a descrição constante no Anexo II do Edital.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-07-27T14:27:09"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-07-27T14:27:09",
+    "dataAberturaProposta": "2026-09-30T08:00:00",
+    "dataEncerramentoProposta": "2026-10-15T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-07-27T14:27:09",
+    "dataAtualizacao": "2026-09-29T11:33:17",
+    "dataAtualizacaoGlobal": "2026-09-29T11:33:17",
+    "usuarioNome": "Compras.gov.br"
+}

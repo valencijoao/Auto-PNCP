@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 35958.72,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46377800000127-1-004424/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=18035205002252026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/modulos/pesquisa/md_pesq_processo_pesquisar.php?acao_externa=protocolo_pesquisar&acao_origem_externa=protocolo_pesquisar&id_orgao_acesso_externo=0",
+    "anoCompra": 2026,
+    "sequencialCompra": 4424,
+    "numeroCompra": "225",
+    "processo": "057.00272799/2026-16",
+    "orgaoEntidade": {
+        "cnpj": "46377800000127",
+        "razaoSocial": "SAO PAULO SECRETARIA DA SEGURANCA PUBLICA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Presidente Prudente",
+        "codigoIbge": "3541406",
+        "codigoUnidade": "180352",
+        "nomeUnidade": "ESP-COMANDO POLIC.INTER-(CPI-8-CEL PM S.FILHO"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "INVESTIMENTO - Aquisição de Tendas para solenidades militares do CPI-8 e OPM subordinadas; Presidente Prudente/SP",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-13T11:31:11"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-13T11:31:10",
+    "dataAberturaProposta": "2026-10-14T08:00:00",
+    "dataEncerramentoProposta": "2026-10-29T08:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-13T11:31:10",
+    "dataAtualizacao": "2026-10-13T11:31:10",
+    "dataAtualizacaoGlobal": "2026-10-13T11:32:12",
+    "usuarioNome": "Compras.gov.br"
+}

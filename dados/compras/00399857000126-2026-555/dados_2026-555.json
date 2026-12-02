@@ -1,0 +1,63 @@
+{
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "anoCompra": 2026,
+    "dataAberturaProposta": "2026-11-25T08:00:00",
+    "dataAtualizacao": "2026-11-24T10:09:15",
+    "dataAtualizacaoGlobal": "2026-11-24T10:10:19",
+    "dataEncerramentoProposta": "2026-12-07T08:59:00",
+    "dataInclusao": "2026-11-24T10:09:15",
+    "dataPublicacaoPncp": "2026-11-24T10:09:15",
+    "emendaParlamentar": null,
+    "existeResultado": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-24T10:09:16"
+        }
+    ],
+    "informacaoComplementar": null,
+    "justificativaPresencial": null,
+    "linkProcessoEletronico": null,
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=19500305000142026",
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "numeroCompra": "14",
+    "numeroControlePNCP": "00399857000126-1-000555/2026",
+    "objetoCompra": "Fornecimento por registro de preços, transporte, carga e descarga de veículos tipo van, caminhonete diesel cabine dupla 4x4, caminhonete flex cabine simples, caminhão ¾ baú e caminhão ¾ baú frigorífico, caminhão basculante 6m², caminhão basculante 12m² e caminhão pipa 9.000l, destinados à estruturação de prefeituras e entidades civis no estado de Sergipe, área de atuação da Codevasf 4ª SR.",
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "orgaoEntidade": {
+        "cnpj": "00399857000126",
+        "esferaId": "F",
+        "poderId": "E",
+        "razaoSocial": "COMPANHIA DE DESENV. DO VALE DO SAO FRANCISCO"
+    },
+    "orgaoSubRogado": null,
+    "processo": "59540.000772/2026-24-e",
+    "sequencialCompra": 555,
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "srp": true,
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "unidadeOrgao": {
+        "codigoIbge": "2800308",
+        "codigoUnidade": "195003",
+        "municipioNome": "Aracaju",
+        "nomeUnidade": "CIA DE DESENV. DO VALE DO SAO FRANCISCO-SE",
+        "ufNome": "Sergipe",
+        "ufSigla": "SE"
+    },
+    "unidadeSubRogada": null,
+    "usuarioNome": "Compras.gov.br",
+    "valorTotalEstimado": 12650475.57,
+    "valorTotalHomologado": null
+}

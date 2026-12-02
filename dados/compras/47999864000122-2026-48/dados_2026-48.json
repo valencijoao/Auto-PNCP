@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "47999864000122-1-000048/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=54010605001622026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=130553708&infra_sistema=100000100&infra_unidade_atual=110052484&infra_hash=10ee02e3ded3c32406b34795a61c11f03c09d2903bb38f4e3828feb83a8cd5b7",
+    "anoCompra": 2026,
+    "sequencialCompra": 48,
+    "numeroCompra": "162",
+    "processo": "009.00001649/2026-41",
+    "orgaoEntidade": {
+        "cnpj": "47999864000122",
+        "razaoSocial": "ESP-CONTROLADORIA GERAL DO ESTADO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoUnidade": "540106",
+        "nomeUnidade": "ESP-SUBSECRETARIA DE GESTÃO CORPORATIVA",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de sistema audiovisual especializado para monitoramento, gerência e colaboração de imagens, em um ou vários setores, o qual deverá funcionar em alta disponibilidade, permitindo a inclusão de novos e variados conteúdos, com impacto direto no aumento da performance do atendimento.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-07-01T18:33:06"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-07-01T18:33:06",
+    "dataAberturaProposta": "2026-11-12T08:00:00",
+    "dataEncerramentoProposta": "2026-11-27T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-07-01T18:33:06",
+    "dataAtualizacao": "2026-11-11T17:45:36",
+    "dataAtualizacaoGlobal": "2026-11-11T17:45:36",
+    "usuarioNome": "Compras.gov.br"
+}

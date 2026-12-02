@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 53483266.24,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "28305936000140-1-000371/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92515305003162026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 371,
+    "numeroCompra": "316",
+    "processo": "20.22.0001.0001737.2026-56",
+    "orgaoEntidade": {
+        "cnpj": "28305936000140",
+        "razaoSocial": "MINISTERIO PUBLICO DO ESTADO DO RIO DE JANEIRO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "codigoUnidade": "925153",
+        "nomeUnidade": "ERJ-MINISTÉRIO PUBLICO ESTADO RIO DE JANEIRO",
+        "codigoIbge": "3304557"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": " Aquisição de solução de Infraestrutura Hiperconvergente de Datacenter, contemplando o fornecimento de hardware, software de virtualização, switches, racks e solução de armazenamento, com garantia e suporte por 36 (trinta e seis) meses, incluindo ainda serviços de implantação, migração e treinamento, conforme condições, quantidades e exigências estabelecidas no Anexo I do Edital da Licitação.",
+    "informacaoComplementar": "OBS: A LICITANTE DEVERÁ OFERTAR LANCE REFERENTE AO VALOR TOTAL DE CADA LOTE DA LICITAÇÃO. IMPORTANTE: O CÓDIGO CATMAT UTILIZADO É APENAS REFERÊNCIA PARA EFEITO DE CADASTRO DO COMPRAS GOV, FAVOR VERIFICAR AS ESPECIFICAÇÕES CORRETAS NO TERMO DE REFERÊNCIA.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-05T15:34:18"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-05T15:34:17",
+    "dataAberturaProposta": "2026-10-06T08:00:00",
+    "dataEncerramentoProposta": "2026-10-19T13:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-05T15:34:17",
+    "dataAtualizacao": "2026-10-05T15:34:17",
+    "dataAtualizacaoGlobal": "2026-10-05T15:35:18",
+    "usuarioNome": "Compras.gov.br"
+}

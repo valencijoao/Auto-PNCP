@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00509968000148/compras/2026/3808/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00509968000148/compras/2026/3808/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "00509968000148",
+        "anoCompra": 2026,
+        "sequencialCompra": 3808,
+        "dataPublicacaoPncp": "2026-11-04T14:19:09",
+        "sequencialDocumento": 1,
+        "titulo": "Edital do Pregao 90019_2026 - Gases refrigerantes.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00509968000148/compras/2026/3808/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00509968000148/compras/2026/3808/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "00509968000148",
+        "anoCompra": 2026,
+        "sequencialCompra": 3808,
+        "dataPublicacaoPncp": "2026-11-04T14:20:10",
+        "sequencialDocumento": 2,
+        "titulo": "Anexo I _ Termo de Referencia.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00509968000148/compras/2026/3808/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00509968000148/compras/2026/3808/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "00509968000148",
+        "anoCompra": 2026,
+        "sequencialCompra": 3808,
+        "dataPublicacaoPncp": "2026-11-04T14:20:11",
+        "sequencialDocumento": 3,
+        "titulo": "Anexo II - Minuta da ARP.pdf",
+        "tipoDocumentoNome": "Minuta de Ata de Registro de Preços",
+        "tipoDocumentoDescricao": "Minuta de Ata de Registro de Preços",
+        "tipoDocumentoId": 19
+    }
+]

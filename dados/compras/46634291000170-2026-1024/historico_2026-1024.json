@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-14T11:23:41",
+        "categoriaLogManutencaoNome": "Contratação",
+        "usuarioNome": "JL Alves Gestão",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "46634291000170",
+        "compraAno": 2026,
+        "compraSequencial": 1024,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-14T11:23:41",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "usuarioNome": "JL Alves Gestão",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "cc9da0ed2e49410ba48aef6e27ca3b33PE 139 2026 MATERIAL DE HIGIENE SRP 54148 2026.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "46634291000170",
+        "compraAno": 2026,
+        "compraSequencial": 1024,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

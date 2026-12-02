@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 3022018.5,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "18591149000158-1-000088/2026",
+    "linkSistemaOrigem": "                                                                                                    ",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 88,
+    "numeroCompra": "36",
+    "processo": "92",
+    "orgaoEntidade": {
+        "cnpj": "18591149000158",
+        "razaoSocial": "MUNICIPIO DE COROMANDEL",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "codigoUnidade": "20602",
+        "nomeUnidade": "MEDIA E ALTA COMPLEXIDADE",
+        "ufSigla": "MG",
+        "municipioNome": "Coromandel",
+        "codigoIbge": "3119302"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "[Publicenter] - REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE RECARGAS DE GASES MEDICINAIS COM FORNECIMENTO DE CILINDROS EM COMODATO, PARA ATENDER AS DEMANDAS DA SECRETARIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DE COROMANDEL.                                                                                                                                                                                                                                                                                                ",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-01T10:52:33"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-01T10:52:31",
+    "dataAberturaProposta": "2026-09-18T07:59:00",
+    "dataEncerramentoProposta": "2026-09-18T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-01T10:52:31",
+    "dataAtualizacao": "2026-09-09T15:08:29",
+    "dataAtualizacaoGlobal": "2026-09-09T15:08:29",
+    "usuarioNome": "PUBLICENTER INFORMATICA COMERCIO E LOCACAO LTDA"
+}

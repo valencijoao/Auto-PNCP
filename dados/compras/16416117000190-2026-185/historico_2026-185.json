@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-22T09:11:26",
+        "categoriaLogManutencaoNome": "Contratação",
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraAno": 2026,
+        "compraOrgaoCnpj": "16416117000190",
+        "compraSequencial": 185,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-22T09:11:26",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "EDITAL__020_2026PE__OXIGNIO_MEDICINAL",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraAno": 2026,
+        "compraOrgaoCnpj": "16416117000190",
+        "compraSequencial": 185,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-08-28T13:27:28",
+        "usuarioNome": "BLL Compras",
+        "compraOrgaoCnpj": "76169879000161",
+        "compraAno": 2026,
+        "itemNumero": null,
+        "itemResultadoSequencial": null,
+        "compraSequencial": 163,
+        "itemResultadoNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-08-28T13:27:29",
+        "usuarioNome": "BLL Compras",
+        "compraOrgaoCnpj": "76169879000161",
+        "compraAno": 2026,
+        "itemNumero": null,
+        "itemResultadoSequencial": null,
+        "compraSequencial": 163,
+        "itemResultadoNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Edital_e_anexos",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

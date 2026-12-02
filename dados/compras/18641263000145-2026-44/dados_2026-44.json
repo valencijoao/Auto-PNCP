@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 126636.12,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "18641263000145-1-000044/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15871705001592026",
+    "linkProcessoEletronico": "https://sig.ufob.edu.br/public/jsp/processos/processo_detalhado.jsf?id=93048",
+    "anoCompra": 2026,
+    "sequencialCompra": 44,
+    "numeroCompra": "159",
+    "processo": "23520.006717/2026-39",
+    "orgaoEntidade": {
+        "cnpj": "18641263000145",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DO OESTE DA BAHIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Bahia",
+        "ufSigla": "BA",
+        "municipioNome": "Barreiras",
+        "nomeUnidade": "UNIVERSIDADE FEDERAL DO OESTE DA BAHIA",
+        "codigoIbge": "2903201",
+        "codigoUnidade": "158717"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para fornecimento continuado, sob demanda e de forma parcelada, de gases especiais com regime de comodato, quando couber, para os laboratórios do Centro Multidisciplinar de Luís Eduardo Magalhães, Centro Multidisciplinar de Barra e Superintendência Administrativa do Campus Reitor Edgard Santos da Universidade Federal do Oeste da Bahia",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-13T07:00:14"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-13T07:00:13",
+    "dataAberturaProposta": "2026-10-13T08:00:00",
+    "dataEncerramentoProposta": "2026-10-27T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-13T07:00:13",
+    "dataAtualizacao": "2026-10-13T07:00:13",
+    "dataAtualizacaoGlobal": "2026-10-13T07:01:10",
+    "usuarioNome": "Compras.gov.br"
+}

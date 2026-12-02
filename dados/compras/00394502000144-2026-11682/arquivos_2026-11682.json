@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00394502000144/compras/2026/11682/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394502000144/compras/2026/11682/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-15T04:00:16",
+        "cnpj": "00394502000144",
+        "anoCompra": 2026,
+        "sequencialCompra": 11682,
+        "sequencialDocumento": 1,
+        "titulo": "Editais e seus anexos modulo radar.zip",
+        "tipoDocumentoId": 2
+    }
+]

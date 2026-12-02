@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08096083000176/compras/2026/58/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08096083000176/compras/2026/58/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-02T07:49:55",
+        "cnpj": "08096083000176",
+        "anoCompra": 2026,
+        "sequencialCompra": 58,
+        "sequencialDocumento": 1,
+        "titulo": "20_-_EDITAL_PROC._057-2026.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08096083000176/compras/2026/58/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08096083000176/compras/2026/58/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-02T07:50:03",
+        "cnpj": "08096083000176",
+        "anoCompra": 2026,
+        "sequencialCompra": 58,
+        "sequencialDocumento": 2,
+        "titulo": "20.1_-_ANEXO_I_-_TR_PROC__057-2026_-_Copia.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08096083000176/compras/2026/58/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08096083000176/compras/2026/58/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-02T07:50:08",
+        "cnpj": "08096083000176",
+        "anoCompra": 2026,
+        "sequencialCompra": 58,
+        "sequencialDocumento": 3,
+        "titulo": "20.2_-_APENEDICE_I_-_ETP_PROC_057-2026_-_Copia.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08096083000176/compras/2026/58/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08096083000176/compras/2026/58/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-02T07:50:12",
+        "cnpj": "08096083000176",
+        "anoCompra": 2026,
+        "sequencialCompra": 58,
+        "sequencialDocumento": 4,
+        "titulo": "20.3_-_ANEXO_II_-_MINUTA_CONTRATO_-_PROC._057-2026_-_Copia.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08096083000176/compras/2026/58/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08096083000176/compras/2026/58/arquivos/5",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-02T07:50:12",
+        "cnpj": "08096083000176",
+        "anoCompra": 2026,
+        "sequencialCompra": 58,
+        "sequencialDocumento": 5,
+        "titulo": "20.4_-_ANEXO_III_-_PLANILHA_DE_COMPOSI__O_DE_PRE_OS_-_VENDA_-_Copia.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

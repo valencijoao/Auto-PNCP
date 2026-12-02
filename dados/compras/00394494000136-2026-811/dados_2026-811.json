@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "00394494000136-1-000811/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=20032605005042026",
+    "linkProcessoEletronico": "https://sei.mj.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=34251590",
+    "anoCompra": 2026,
+    "sequencialCompra": 811,
+    "numeroCompra": "504",
+    "processo": "08016.026610/2024-51",
+    "orgaoEntidade": {
+        "cnpj": "00394494000136",
+        "razaoSocial": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "codigoUnidade": "200326",
+        "nomeUnidade": "DEPEN - DIRETORIA EXECUTIVA",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoIbge": "5300108"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição, via sistema de registro de preços, de AMBULÂNCIA TIPO B - Veículo para transporte de pessoas privadas de liberdade, para uso em políticas penitenciárias fomentadas pela Secretaria Nacional de Políticas Penais (SENAPPEN), ",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-04T04:00:13"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-04T04:00:12",
+    "dataAberturaProposta": "2026-09-01T08:00:00",
+    "dataEncerramentoProposta": "2026-09-15T13:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-04T04:00:12",
+    "dataAtualizacao": "2026-08-31T12:52:27",
+    "dataAtualizacaoGlobal": "2026-08-31T12:52:27",
+    "usuarioNome": "Compras.gov.br"
+}

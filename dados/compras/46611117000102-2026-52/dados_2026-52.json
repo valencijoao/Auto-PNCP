@@ -1,0 +1,75 @@
+{
+    "valorTotalEstimado": 303296.67,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46611117000102-1-000052/2026",
+    "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]IH_WMhhbUKeo7yJcqvAD6rsQnrJrW4qH090O4oVUJjYNgshfPLpy9pxns/cedTjCev_aksSX2d6xyki0lIRbiydL2KaqSUMqQPoIcYgGzOw=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 52,
+    "numeroCompra": "036",
+    "processo": "069/2026",
+    "orgaoEntidade": {
+        "cnpj": "46611117000102",
+        "razaoSocial": "MUNICIPIO DE URANIA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Urânia",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE URANIA - SP",
+        "codigoUnidade": "1",
+        "codigoIbge": "3555802"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": ": AQUISIÇÃO DE VEÍCULO TIPO VAN, ZERO QUILÔMETRO, DE GRANDE PORTE, DEVIDAMENTE ADAPTADO PARA TRANSPORTE DE PACIENTES, COM CAPACIDADE PARA TRANSPORTAR SIMULTANEAMENTE 02 (DUAS) MACAS E 03 (TRÊS) POLTRONAS, DESTINADO AO ATENDIMENTO DAS DEMANDAS DA SECRETARIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DE URÂNIA/SP.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-17T10:07:26"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-17T10:07:26"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-17T10:07:26"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-17T10:07:25",
+    "dataAberturaProposta": "2026-11-23T08:00:00",
+    "dataEncerramentoProposta": "2026-12-09T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-17T10:07:25",
+    "dataAtualizacao": "2026-11-17T10:07:25",
+    "dataAtualizacaoGlobal": "2026-11-17T10:07:26",
+    "usuarioNome": "BLL Compras"
+}

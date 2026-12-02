@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/25324187000100/compras/2026/69/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25324187000100/compras/2026/69/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-11T11:01:41",
+        "cnpj": "25324187000100",
+        "anoCompra": 2026,
+        "sequencialCompra": 69,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_DE_LICITACAO_PREGAO_ELETRONICO_N_0442026.pdf",
+        "tipoDocumentoId": 2
+    }
+]

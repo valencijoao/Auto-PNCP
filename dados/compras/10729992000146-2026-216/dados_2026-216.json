@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 3572049.95,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "10729992000146-1-000216/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15812605001672026",
+    "linkProcessoEletronico": "https://suap.ifsul.edu.br/processo_eletronico/processo/183834/",
+    "anoCompra": 2026,
+    "sequencialCompra": 216,
+    "numeroCompra": "167",
+    "processo": "23703.000484.2026-12",
+    "orgaoEntidade": {
+        "cnpj": "10729992000146",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA SUL-RIO-GRANDENSE - RS",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Sul",
+        "ufSigla": "RS",
+        "municipioNome": "Pelotas",
+        "codigoUnidade": "158126",
+        "nomeUnidade": "INSTITUTO FED SUL R.GRANDENSE",
+        "codigoIbge": "4314407"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de veículos automóveis novos.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-21T04:00:31"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-21T04:00:31",
+    "dataAberturaProposta": "2026-11-09T08:00:00",
+    "dataEncerramentoProposta": "2026-11-19T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-21T04:00:31",
+    "dataAtualizacao": "2026-11-09T08:07:07",
+    "dataAtualizacaoGlobal": "2026-11-09T08:07:07",
+    "usuarioNome": "Compras.gov.br"
+}

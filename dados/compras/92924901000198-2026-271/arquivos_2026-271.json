@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/271/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/271/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "92924901000198",
+        "anoCompra": 2026,
+        "sequencialCompra": 271,
+        "dataPublicacaoPncp": "2026-11-10T13:53:03",
+        "titulo": "Edital_PE_230-2026.pdf",
+        "sequencialDocumento": 1,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/271/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/271/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "92924901000198",
+        "anoCompra": 2026,
+        "sequencialCompra": 271,
+        "dataPublicacaoPncp": "2026-11-10T13:53:05",
+        "titulo": "Minuta_de_Contrato_PE_230-2026.pdf",
+        "sequencialDocumento": 2,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/271/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/271/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "92924901000198",
+        "anoCompra": 2026,
+        "sequencialCompra": 271,
+        "dataPublicacaoPncp": "2026-11-10T13:53:06",
+        "titulo": "D_DAB.pdf",
+        "sequencialDocumento": 3,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/271/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/271/arquivos/4",
+        "statusAtivo": true,
+        "cnpj": "92924901000198",
+        "anoCompra": 2026,
+        "sequencialCompra": 271,
+        "dataPublicacaoPncp": "2026-11-10T13:53:07",
+        "titulo": "Especificacao_Tecnica_Reboque_Plataforma_Setembro_26_.pdf",
+        "sequencialDocumento": 4,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/271/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/92924901000198/compras/2026/271/arquivos/5",
+        "statusAtivo": true,
+        "cnpj": "92924901000198",
+        "anoCompra": 2026,
+        "sequencialCompra": 271,
+        "dataPublicacaoPncp": "2026-11-10T13:53:24",
+        "titulo": "Compilado_Publica__o_DOPA_e_GC_PE_230-2026.pdf",
+        "sequencialDocumento": 5,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 57019.16,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "28305936000140-1-000293/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92515306002432026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 293,
+    "numeroCompra": "243",
+    "processo": "20.22.0001.0051464.2026-04",
+    "orgaoEntidade": {
+        "cnpj": "28305936000140",
+        "razaoSocial": "MINISTERIO PUBLICO DO ESTADO DO RIO DE JANEIRO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "codigoUnidade": "925153",
+        "nomeUnidade": "ERJ-MINISTÉRIO PUBLICO ESTADO RIO DE JANEIRO",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "codigoIbge": "3304557"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "codigo": 19
+    },
+    "objetoCompra": "CONTRATAÇÃO DE SOCIEDADE EMPRESÁRIA PARA O FORNECIMENTO, EM ETAPA ÚNICA, DE COMPONENTES (MOTOREDUTOR, DISJUNTORES E INVERSORES DE FREQUÊNCIA), DIVIDIDOS EM 03 (TRÊS) LOTES, DESTINADOS À MANUTENÇÃO DO SISTEMA DE AR-CONDICIONADO CENTRAL DO COMPLEXO SEDE DO MINISTÉRIO PÚBLICO DO ESTADO DO RIO DE JANEIRO",
+    "informacaoComplementar": "ATENÇÃO!!! APENAS A MARCA/MODELO GEREMIA MRGA-160 SERÁ ACEITA PARA O LOTE 1 (MOTOREDUTOR), CONFORME JUSTIFICATIVA APRESENTADA PELO ÓRGÃO DEMANDANTE NO TERMO DE REFERÊNCIA, COM AMPARO NO ART. 41, I, ALÍNEA C, DA LEI Nº 14.133/2021.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-25T09:46:35"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-25T09:46:35",
+    "dataAberturaProposta": "2026-08-25T13:30:00",
+    "dataEncerramentoProposta": "2026-09-01T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-25T09:46:35",
+    "dataAtualizacao": "2026-08-25T09:46:35",
+    "dataAtualizacaoGlobal": "2026-08-25T09:48:21",
+    "usuarioNome": "Compras.gov.br"
+}

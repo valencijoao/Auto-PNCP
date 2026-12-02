@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18239616000185/compras/2026/120/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18239616000185/compras/2026/120/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-29T07:44:11",
+        "cnpj": "18239616000185",
+        "anoCompra": 2026,
+        "sequencialCompra": 120,
+        "titulo": "06 - PREG?O ELETRO 70 - 2026 - RP. SERV. LOC. BIPA",
+        "sequencialDocumento": 1,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

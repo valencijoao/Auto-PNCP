@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "16958425000148-1-000443/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92799605001522026",
+    "linkProcessoEletronico": "http://www.licitacao.ac.gov.br",
+    "anoCompra": 2026,
+    "sequencialCompra": 443,
+    "numeroCompra": "152",
+    "processo": "0000131/2026-SEJUSP",
+    "orgaoEntidade": {
+        "cnpj": "16958425000148",
+        "razaoSocial": "SECRETARIA DE ESTADO DE INDUSTRIA, CIENCIA E TECNOLOGIA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Acre",
+        "ufSigla": "AC",
+        "municipioNome": "Rio Branco",
+        "codigoIbge": "1200401",
+        "nomeUnidade": "EAC-SECRETARIA DE EST.INDÚST.CIÊNCIA E TECNOL",
+        "codigoUnidade": "927996"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preços para aquisição de Material Permanente (caminhão guincho tipo auto plataforma), devidamente adaptado e transformado, para atender às necessidades da Secretaria de Estado de Justiça e Segurança Pública - SEJUSP, e a Polícia Militar do Estado do Acre-PMAC, com recursos oriundos de Plano de Ação an 2026, Fundo Nacional de Segurança Pública (Eixo RMVI), conforme as especificações técnicas constantes no Termo de Referência.",
+    "informacaoComplementar": "PREGÃO ELETRÔNICO SRP Nº 152 2026 SEJUSP - AQUISIÇÃO DE MATERIAL PERMANENTE",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-16T11:44:48"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-16T11:44:48",
+    "dataAberturaProposta": "2026-10-19T10:00:00",
+    "dataEncerramentoProposta": "2026-11-03T09:15:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-16T11:44:48",
+    "dataAtualizacao": "2026-10-16T11:44:48",
+    "dataAtualizacaoGlobal": "2026-10-16T11:45:49",
+    "usuarioNome": "Compras.gov.br"
+}

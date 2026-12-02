@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 23181.9,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "78279973000107-1-000219/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98845305000552026",
+    "linkProcessoEletronico": "https://turvopr.equiplano.com.br:7069/transparencia/licitacoes",
+    "anoCompra": 2026,
+    "sequencialCompra": 219,
+    "numeroCompra": "55",
+    "processo": "6.358/2026",
+    "orgaoEntidade": {
+        "cnpj": "78279973000107",
+        "razaoSocial": "MUNICIPIO DE TURVO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Turvo",
+        "codigoIbge": "4127965",
+        "codigoUnidade": "988453",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE TURVO - PR"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE ESTABILIZADORES DE TENSÃO/ENERGIA, DESTINADOS À PROTEÇÃO DOS EQUIPAMENTOS ELÉTRICOS DOS SISTEMAS MUNICIPAIS DE ABASTECIMENTO DE ÁGUA DO PROGRAMA ÁGUA É SAÚDE, VISANDO MINIMIZAR OS EFEITOS DAS OSCILAÇÕES E QUEDAS DE ENERGIA ELÉTRICA E PREVENIR DANOS AOS EQUIPAMENTOS.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-21T11:23:05"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-21T11:23:04",
+    "dataAberturaProposta": "2026-10-02T08:00:00",
+    "dataEncerramentoProposta": "2026-10-19T13:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-21T11:23:04",
+    "dataAtualizacao": "2026-10-01T14:24:30",
+    "dataAtualizacaoGlobal": "2026-10-01T14:24:30",
+    "usuarioNome": "Compras.gov.br"
+}

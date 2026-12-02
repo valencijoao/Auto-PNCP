@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 103995909.08,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00399857000126-1-000338/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=19500605000552026",
+    "linkProcessoEletronico": "https://ecodevasf.codevasf.gov.br/?a=processoEletronico&f=folhear&idprocesso=162160",
+    "anoCompra": 2026,
+    "sequencialCompra": 338,
+    "numeroCompra": "55",
+    "processo": "59500.001946/2026-42-e",
+    "orgaoEntidade": {
+        "cnpj": "00399857000126",
+        "razaoSocial": "COMPANHIA DE DESENV. DO VALE DO SAO FRANCISCO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoIbge": "5300108",
+        "codigoUnidade": "195006",
+        "nomeUnidade": "CIA DE DESENV. DO VALE DO SAO FRANCISCO-DF"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;",
+        "codigo": 113
+    },
+    "objetoCompra": "Fornecimento, transporte, carga e descarga de CAMINHÕES TRUCADO BASCULANTES, por \nsistema de registro de preços – SRP, destinados ao atendimento de diversos municípios na área de atuação da Codevasf nos Estados do Amapá, Pará, Ceará, Paraíba, Pernambuco (15ª/SR), Minas Gerais (16ª/SR), Rio Grande do Norte, Tocantins, Goiás e Distrito Federal distribuídos em 10 (dez) itens.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-02T09:04:55"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-02T09:04:55",
+    "dataAberturaProposta": "2026-10-05T08:00:00",
+    "dataEncerramentoProposta": "2026-10-19T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-02T09:04:55",
+    "dataAtualizacao": "2026-10-02T09:04:55",
+    "dataAtualizacaoGlobal": "2026-10-02T09:07:27",
+    "usuarioNome": "Compras.gov.br"
+}

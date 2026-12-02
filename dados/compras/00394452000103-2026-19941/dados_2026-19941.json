@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 2520388.51,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394452000103-1-019941/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16051805002532026",
+    "linkProcessoEletronico": "https://www.comprasnet.gov.br/seguro/loginPortal.asp",
+    "anoCompra": 2026,
+    "sequencialCompra": 19941,
+    "numeroCompra": "253",
+    "processo": "64009.007630/2026-55",
+    "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "razaoSocial": "COMANDO DO EXERCITO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Taubaté",
+        "codigoIbge": "3554102",
+        "codigoUnidade": "160518",
+        "nomeUnidade": "BASE DE AVIACAO DE TAUBATE"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "2 BAvEx\tEventual aquisição de materiais e equipamentos de informática e de CFTV para as Unidades do Complexo de Aviação do Exército",
+    "informacaoComplementar": "Havendo divergência entre o sistema e o Termo de Referência (TR), atentar as especificações do TR.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-15T04:00:17"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-15T04:00:16",
+    "dataAberturaProposta": "2026-09-15T09:30:00",
+    "dataEncerramentoProposta": "2026-10-29T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-15T04:00:16",
+    "dataAtualizacao": "2026-09-15T04:00:16",
+    "dataAtualizacaoGlobal": "2026-09-15T04:01:41",
+    "usuarioNome": "Compras.gov.br"
+}

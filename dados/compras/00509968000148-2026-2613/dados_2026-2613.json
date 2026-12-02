@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 107884.93,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00509968000148-1-002613/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=08001105001572026",
+    "linkProcessoEletronico": "https://docs.google.com/spreadsheets/d/18nxxrx5f5TjF0A_DbAOH4fTejFuvWDUWoxbeXpsJaB0/edit?gid=0#gid=0&fvid=237527314",
+    "anoCompra": 2026,
+    "sequencialCompra": 2613,
+    "numeroCompra": "157",
+    "processo": "827/2026",
+    "orgaoEntidade": {
+        "cnpj": "00509968000148",
+        "razaoSocial": "TRIBUNAL SUPERIOR DO TRABALHO",
+        "poderId": "J",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "080011",
+        "nomeUnidade": "TRIBUNAL REGIONAL DO TRABALHO DA 15A.REGIAO",
+        "ufSigla": "SP",
+        "municipioNome": "Campinas",
+        "codigoIbge": "3509502"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de serviços de manutenção, recarga e testes hidrostáticos em extintores e mangueiras incluindo fornecimento de peças, pintura e demais serviços necessários aos  equipamentos sob a responsabilidade do TRT da 15ª Região, situado no município de Campinas/SP.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-13T04:00:03"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-13T04:00:01",
+    "dataAberturaProposta": "2026-08-13T08:00:00",
+    "dataEncerramentoProposta": "2026-08-27T14:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-13T04:00:01",
+    "dataAtualizacao": "2026-08-13T04:00:01",
+    "dataAtualizacaoGlobal": "2026-08-13T04:00:03",
+    "usuarioNome": "Compras.gov.br"
+}

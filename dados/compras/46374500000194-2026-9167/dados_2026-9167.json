@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 113637.5,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46374500000194-1-009167/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09015905000432026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 9167,
+    "numeroCompra": "43",
+    "processo": "024.00117068/2026-97",
+    "orgaoEntidade": {
+        "cnpj": "46374500000194",
+        "razaoSocial": "SECRETARIA DE ESTADO DA SAUDE",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoUnidade": "090159",
+        "nomeUnidade": "ESP-HOSP. GERAL S.MATEUS, DR.MANOEL BIFULCO",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "AQUISIÇÃO DE CONJUNTO PARA CPAP, GUIA DE ENTUBAÇÃO, SISTEMA DE CÂNULAS E OUTROS",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-03T15:03:35"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-03T15:03:34",
+    "dataAberturaProposta": "2026-11-05T08:00:00",
+    "dataEncerramentoProposta": "2026-11-17T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-03T15:03:34",
+    "dataAtualizacao": "2026-11-03T15:03:34",
+    "dataAtualizacaoGlobal": "2026-11-03T15:25:36",
+    "usuarioNome": "Compras.gov.br"
+}

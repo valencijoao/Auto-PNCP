@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/07528292000189/compras/2026/81/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07528292000189/compras/2026/81/arquivos/1",
+        "cnpj": "07528292000189",
+        "anoCompra": 2026,
+        "sequencialCompra": 81,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-26T11:18:34",
+        "sequencialDocumento": 1,
+        "titulo": "01. Edital - oxigenio.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/07528292000189/compras/2026/81/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07528292000189/compras/2026/81/arquivos/2",
+        "cnpj": "07528292000189",
+        "anoCompra": 2026,
+        "sequencialCompra": 81,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-26T11:21:20",
+        "sequencialDocumento": 2,
+        "titulo": "02. Anexo do edital - Oxigenio.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/07528292000189/compras/2026/81/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07528292000189/compras/2026/81/arquivos/3",
+        "cnpj": "07528292000189",
+        "anoCompra": 2026,
+        "sequencialCompra": 81,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-26T11:22:04",
+        "sequencialDocumento": 3,
+        "titulo": "03 - Aviso e Publicacoes do aviso - Oxigenio.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

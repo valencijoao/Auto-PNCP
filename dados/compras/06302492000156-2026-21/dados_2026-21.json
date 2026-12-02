@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 665600.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "06302492000156-1-000021/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=07001805001572026",
+    "linkProcessoEletronico": "https://sei.tre-sp.jus.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=7608795",
+    "anoCompra": 2026,
+    "sequencialCompra": 21,
+    "numeroCompra": "157",
+    "processo": "0051102-17.2025.6.26.8000",
+    "orgaoEntidade": {
+        "cnpj": "06302492000156",
+        "poderId": "J",
+        "esferaId": "F",
+        "razaoSocial": "TRIBUNAL REGIONAL ELEITORAL DE SAO PAULO"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoUnidade": "070018",
+        "nomeUnidade": "ESP-TRIBUNAL REGIONAL ELEITORAL DE SAO PAULO",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Registro de preços para a contratação de serviços de monitoramento eletrônico remoto ininterrupto, mediante sistema integrado de central de alarme e de intrusão, e CFTV, incluindo fornecimento, instalação e remoção de equipamentos, acessórios e materiais necessários, utilizados sob o regime de comodato, bem como manutenções preventivas, corretivas, treinamento de usuários, disponibilização de acompanhamento através de website, em tempo real, ou app mobile, mediante login e senha, e fornecimento.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-15T04:00:21"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-15T04:00:20",
+    "dataAberturaProposta": "2026-09-15T08:00:00",
+    "dataEncerramentoProposta": "2026-09-29T13:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-15T04:00:20",
+    "dataAtualizacao": "2026-09-15T04:00:20",
+    "dataAtualizacaoGlobal": "2026-09-15T04:01:03",
+    "usuarioNome": "Compras.gov.br"
+}

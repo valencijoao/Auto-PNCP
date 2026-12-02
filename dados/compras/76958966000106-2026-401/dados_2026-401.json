@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 1102542.4,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "76958966000106-1-000401/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98742705000322026",
+    "linkProcessoEletronico": "https://arapongas.atende.net/subportal/licitacao",
+    "anoCompra": 2026,
+    "sequencialCompra": 401,
+    "numeroCompra": "32",
+    "processo": "284",
+    "orgaoEntidade": {
+        "cnpj": "76958966000106",
+        "razaoSocial": "MUNICIPIO DE ARAPONGAS",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Arapongas",
+        "codigoUnidade": "987427",
+        "nomeUnidade": "MPR-PREFEITURA MUNICIPAL DE ARAPONGAS",
+        "codigoIbge": "4101507"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Registro de preço para aquisição de oxigênio medicinal acondicionado em cilindros, nitrogênio líquido e ar comprimido, em atendimento a Secretaria Municipal de Saúde.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-28T08:51:54"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-28T08:51:54"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-28T08:51:54",
+    "dataAberturaProposta": "2026-09-30T08:00:00",
+    "dataEncerramentoProposta": "2026-10-14T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-28T08:51:54",
+    "dataAtualizacao": "2026-09-28T08:51:54",
+    "dataAtualizacaoGlobal": "2026-09-28T08:52:56",
+    "usuarioNome": "Compras.gov.br"
+}

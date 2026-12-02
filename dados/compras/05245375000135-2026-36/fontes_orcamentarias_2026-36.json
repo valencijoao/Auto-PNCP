@@ -1,0 +1,12 @@
+[
+    {
+        "numeroControlePNCPCompra": "05245375000135-1-000036/2026",
+        "fonteOrcamentaria": {
+            "id": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "statusAtivo": true
+        },
+        "dataInclusao": "2026-10-21T14:09:34"
+    }
+]

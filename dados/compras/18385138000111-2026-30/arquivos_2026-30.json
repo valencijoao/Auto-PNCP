@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18385138000111/compras/2026/30/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18385138000111/compras/2026/30/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-02T16:40:14",
+        "cnpj": "18385138000111",
+        "anoCompra": 2026,
+        "sequencialCompra": 30,
+        "sequencialDocumento": 1,
+        "titulo": "PREGAO_VEICULOS_LEVES_E_VAN",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/68949894000102/compras/2026/2/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/68949894000102/compras/2026/2/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T10:21:40",
+        "cnpj": "68949894000102",
+        "anoCompra": 2026,
+        "sequencialCompra": 2,
+        "sequencialDocumento": 1,
+        "titulo": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/68949894000102/compras/2026/2/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/68949894000102/compras/2026/2/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T10:24:18",
+        "cnpj": "68949894000102",
+        "anoCompra": 2026,
+        "sequencialCompra": 2,
+        "sequencialDocumento": 2,
+        "titulo": "ESTUDO TECNICO PRELIMINAR",
+        "tipoDocumentoId": 7,
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/68949894000102/compras/2026/2/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/68949894000102/compras/2026/2/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T10:24:18",
+        "cnpj": "68949894000102",
+        "anoCompra": 2026,
+        "sequencialCompra": 2,
+        "sequencialDocumento": 3,
+        "titulo": "PARECER JURIDICO INICIAL",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/68949894000102/compras/2026/2/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/68949894000102/compras/2026/2/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T10:24:51",
+        "cnpj": "68949894000102",
+        "anoCompra": 2026,
+        "sequencialCompra": 2,
+        "sequencialDocumento": 4,
+        "titulo": "TERMO DE REFERENCIA",
+        "tipoDocumentoId": 4,
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    }
+]

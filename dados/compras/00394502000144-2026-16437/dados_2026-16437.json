@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 7466666.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394502000144-1-016437/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=74100005001642026",
+    "linkProcessoEletronico": "https://licitacoescontratos.dadm.mb/admin/licitacao/36753",
+    "anoCompra": 2026,
+    "sequencialCompra": 16437,
+    "numeroCompra": "164",
+    "processo": "63014.004619/2026-00",
+    "orgaoEntidade": {
+        "cnpj": "00394502000144",
+        "esferaId": "F",
+        "razaoSocial": "COMANDO DA MARINHA",
+        "poderId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "nomeUnidade": "ARSENAL DE MARINHA DO RIO DE JANEIRO/RJ",
+        "codigoUnidade": "741000",
+        "codigoIbge": "3304557"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preços para futuras aquisições de Carretas Rodoviárias para transporte das Lanchas de Operações Ribeirinhas, com dimensões de 8,94M de comprimento, 2,74M de boca, 0,56M de calado e 5 toneladas de peso, conforme condições e exigências estabelecidas no TR.",
+    "informacaoComplementar": "Havendo divergência entre a descrição do item constante no Comprasnet, oriunda do código CATMAT, e as especificações constantes no Termo de Referência, prevalecerá este último. ",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-16T04:00:16"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-16T04:00:13",
+    "dataAberturaProposta": "2026-11-17T08:00:00",
+    "dataEncerramentoProposta": "2026-12-01T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-16T04:00:13",
+    "dataAtualizacao": "2026-11-16T04:00:13",
+    "dataAtualizacaoGlobal": "2026-11-16T04:01:31",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-08-28T19:18:33",
+        "compraOrgaoCnpj": "18313866000118",
+        "compraAno": 2026,
+        "compraSequencial": 79,
+        "itemNumero": null,
+        "itemResultadoNumero": null,
+        "documentoTipo": null,
+        "itemResultadoSequencial": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação",
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-08-28T19:18:34",
+        "compraOrgaoCnpj": "18313866000118",
+        "compraAno": 2026,
+        "compraSequencial": 79,
+        "itemNumero": null,
+        "itemResultadoNumero": null,
+        "documentoTipo": "Edital",
+        "itemResultadoSequencial": null,
+        "documentoTitulo": "PE_0632026_Onibus_Convenio.zip",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online"
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 285883.2,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "76282656000106-1-000788/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98769105003932026",
+    "linkProcessoEletronico": "https://sei.maringa.pr.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?b8KonRc4PhMd2VSffotPEnhXq__qwBOdSj4Kl7AJcv7OQ1yfxbtDA6LlUC7w0qN3AJ04m5vvFP0iF1QjCimDjaOEBY7U0cNT4meB2f3UhlByaDhzWXmQH6LuY4d8ti7X",
+    "anoCompra": 2026,
+    "sequencialCompra": 788,
+    "numeroCompra": "393",
+    "processo": "01.05.00144456/2026.56",
+    "orgaoEntidade": {
+        "cnpj": "76282656000106",
+        "razaoSocial": "MUNICIPIO DE MARINGA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "987691",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE MARINGA - PR",
+        "ufSigla": "PR",
+        "municipioNome": "Maringá",
+        "codigoIbge": "4115200"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preços para aquisição de Motobombas multiestágio submersas, incluindo a prestação de serviço para instalação.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-23T08:37:09"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-23T08:37:09",
+    "dataAberturaProposta": "2026-09-25T08:00:00",
+    "dataEncerramentoProposta": "2026-10-15T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-23T08:37:09",
+    "dataAtualizacao": "2026-09-23T08:37:09",
+    "dataAtualizacaoGlobal": "2026-09-23T08:38:10",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "11097292000149-1-000089/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98247705000632026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 89,
+    "numeroCompra": "63",
+    "processo": "057/2026",
+    "orgaoEntidade": {
+        "cnpj": "11097292000149",
+        "razaoSocial": "MUNICIPIO DE LIMOEIRO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pernambuco",
+        "ufSigla": "PE",
+        "municipioNome": "Limoeiro",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE LIMOEIRO - PE",
+        "codigoUnidade": "982477",
+        "codigoIbge": "2608909"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE MÁQUINA E EQUIPAMENTOS (CAMINHÃO CAÇAMBA E RETROESCAVADEIRA) PARA ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE AGRICULTURA DO MUNICÍPIO DE LIMOEIRO, CONVÊNIO CÓDIGO 999346, Nº PROCESSO: 21000042567202671, CONCEDENTE: MINISTÉRIO DA AGRICULTURA E PECUÁRIA.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-20T15:32:31"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-08-20T15:32:30",
+    "dataAberturaProposta": "2026-10-29T09:00:00",
+    "dataEncerramentoProposta": "2026-11-16T09:30:00",
+    "situacaoCompraId": 3,
+    "situacaoCompraNome": "Anulada",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-20T15:32:30",
+    "dataAtualizacao": "2026-10-27T14:23:46",
+    "dataAtualizacaoGlobal": "2026-10-27T14:23:46",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18239616000185/compras/2026/108/arquivos/1",
+        "tipoDocumentoId": 2,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18239616000185/compras/2026/108/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-04T09:57:26",
+        "cnpj": "18239616000185",
+        "anoCompra": 2026,
+        "sequencialCompra": 108,
+        "sequencialDocumento": 1,
+        "titulo": "06 - PREG?O ELETRO 64 -2026 - RP. AQ. OXIGENIO MED",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

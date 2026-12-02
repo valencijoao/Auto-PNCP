@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-10T15:52:36",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "E & L PRODUCOES DE SOFTWARE LTDA",
+        "categoriaLogManutencaoNome": "Contratação",
+        "compraOrgaoCnpj": "17955535000119",
+        "compraAno": 2026,
+        "compraSequencial": 260,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-10T15:52:36",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Edital - PE 116-2026",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "E & L PRODUCOES DE SOFTWARE LTDA",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "compraOrgaoCnpj": "17955535000119",
+        "compraAno": 2026,
+        "compraSequencial": 260,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

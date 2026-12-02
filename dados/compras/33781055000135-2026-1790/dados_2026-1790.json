@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 6435.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "33781055000135-1-001790/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=25442306001322026",
+    "linkProcessoEletronico": "https://sei.fiocruz.br/sei/modulos/pesquisa/md_pesq_processo_pesquisar.php?acao_externa=protocolo_pesquisar&acao_origem_externa=protocolo_pesquisar&id_orgao_acesso_externo=0",
+    "anoCompra": 2026,
+    "sequencialCompra": 1790,
+    "numeroCompra": "132",
+    "processo": "25381.000661/2026-76",
+    "orgaoEntidade": {
+        "cnpj": "33781055000135",
+        "razaoSocial": "FUNDACAO OSWALDO CRUZ",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Belo Horizonte",
+        "codigoUnidade": "254423",
+        "nomeUnidade": "CENTRO DE PESQUISAS RENE RACHAU",
+        "codigoIbge": "3106200"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "codigo": 19
+    },
+    "objetoCompra": "Aquisição de garrafa armazenamento  de nitrogênio líquido",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-20T13:56:12"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-20T13:56:12",
+    "dataAberturaProposta": "2026-10-20T14:00:00",
+    "dataEncerramentoProposta": "2026-10-26T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-20T13:56:12",
+    "dataAtualizacao": "2026-10-20T13:56:12",
+    "dataAtualizacaoGlobal": "2026-10-20T14:04:14",
+    "usuarioNome": "Compras.gov.br"
+}

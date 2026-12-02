@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 59276.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "75095679000149-1-000507/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15307906006212026",
+    "linkProcessoEletronico": "https://sei.ufpr.br/sei/web/modulos/pesquisa/md_pesq_processo_exibir.php?acao_externa=md_pesq_processo_exibir&id_orgao_acesso_externo=0&id_procedimento=9922371",
+    "anoCompra": 2026,
+    "sequencialCompra": 507,
+    "numeroCompra": "621",
+    "processo": "23075.051674/2026-41",
+    "orgaoEntidade": {
+        "cnpj": "75095679000149",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DO PARANA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Curitiba",
+        "codigoUnidade": "153079",
+        "nomeUnidade": "UNIVERSIDADE FEDERAL DO PARANA",
+        "codigoIbge": "4106902"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "codigo": 19,
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras"
+    },
+    "objetoCompra": "Contratação de empresa especializada na prestação de serviços de interpretação (tradução oral) simultânea de idiomas estrangeiros para o português, incluindo o fornecimento de infraestrutura tecnológica (equipamentos de sonorização, cabines e transmissão) para o evento Assembleia Geral e Seminário Internacional do Grupo de Cooperação Internacional de Universidades Brasileiras (GCUB), a se realizar na Universidade Federal do Paraná entre os dias 24 e 27 de novembro de 2026",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-24T15:55:38"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-24T15:55:38",
+    "dataAberturaProposta": "2026-09-24T17:00:00",
+    "dataEncerramentoProposta": "2026-09-29T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-24T15:55:38",
+    "dataAtualizacao": "2026-09-24T15:55:38",
+    "dataAtualizacaoGlobal": "2026-09-24T16:04:17",
+    "usuarioNome": "Compras.gov.br"
+}

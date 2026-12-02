@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-29T08:06:45",
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "categoriaLogManutencaoNome": "Contratação",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "25970260000110",
+        "compraAno": 2026,
+        "compraSequencial": 79,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-29T08:06:46",
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Edital_Oxigenio_Medicinal.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "25970260000110",
+        "compraAno": 2026,
+        "compraSequencial": 79,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

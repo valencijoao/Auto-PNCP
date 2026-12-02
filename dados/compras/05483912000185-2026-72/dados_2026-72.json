@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 5328000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "05483912000185-1-000072/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92512905000212026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 72,
+    "numeroCompra": "21",
+    "processo": "19.13.0051.0024964/2026-29",
+    "orgaoEntidade": {
+        "cnpj": "05483912000185",
+        "razaoSocial": "ESTADO DO MARANHAO - PROCURADORIA GERAL DA JUSTICA",
+        "poderId": "J",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Maranhão",
+        "codigoUnidade": "925129",
+        "nomeUnidade": "PROCURADORIA GERAL DE JUSTIÇA DO MARANHÃO",
+        "ufSigla": "MA",
+        "municipioNome": "São Luís",
+        "codigoIbge": "2111300"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Formação de registro de preços para a eventual aquisição de veículos micro-ônibus adaptado para funcionar como Unidade Móvel do Ministério Público do Maranhão, para compor frota do Ministério Público do Maranhão, conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-16T14:08:33"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-16T14:08:33",
+    "dataAberturaProposta": "2026-09-22T08:00:00",
+    "dataEncerramentoProposta": "2026-10-02T08:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-16T14:08:33",
+    "dataAtualizacao": "2026-09-21T14:08:50",
+    "dataAtualizacaoGlobal": "2026-09-21T14:08:50",
+    "usuarioNome": "Compras.gov.br"
+}

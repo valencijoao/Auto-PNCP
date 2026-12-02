@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 112000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00348003000110-1-001253/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=13505805001122026",
+    "linkProcessoEletronico": "https://www.gov.br/compras/pt-br/sistemas/conheca-o-compras/conheca-o-compras",
+    "anoCompra": 2026,
+    "sequencialCompra": 1253,
+    "numeroCompra": "112",
+    "processo": "21148.010459/2026-64",
+    "orgaoEntidade": {
+        "cnpj": "00348003000110",
+        "razaoSocial": "EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoUnidade": "135058",
+        "nomeUnidade": "EMBRAPA/GERENCIA-ADJ. DE CONTRATACOES/DF",
+        "codigoIbge": "5300108"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para prestação de serviços de consultoria destinada ao diagnóstico, planejamento e apoio à implementação da metodologia BIM (Building Information Modeling) na Embrapa, incluindo análise e estruturação de processos, elaboração de diretrizes e documentos para implementação, capacitação e transferência de conhecimento à equipe técnica.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-13T14:29:44"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-13T14:29:43",
+    "dataAberturaProposta": "2026-10-14T08:00:00",
+    "dataEncerramentoProposta": "2026-10-29T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-13T14:29:43",
+    "dataAtualizacao": "2026-10-13T14:29:43",
+    "dataAtualizacaoGlobal": "2026-10-13T14:29:44",
+    "usuarioNome": "Compras.gov.br"
+}

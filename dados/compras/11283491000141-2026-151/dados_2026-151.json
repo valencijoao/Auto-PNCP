@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 40130.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "11283491000141-1-000151/2026",
+    "linkSistemaOrigem": null,
+    "linkProcessoEletronico": "https://bomjardimdegoias.megasofttransparencia.com.br/contratos-convenios-e-licitacoes/procedimentos-licitatorios?codigoDaLicitacao=8892",
+    "anoCompra": 2026,
+    "sequencialCompra": 151,
+    "numeroCompra": "(8892) | 5-0",
+    "processo": "7899/2026",
+    "orgaoEntidade": {
+        "cnpj": "11283491000141",
+        "razaoSocial": "FUNDO MUNICIPAL DE SAUDE",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Goiás",
+        "ufSigla": "GO",
+        "municipioNome": "Bom Jardim de Goiás",
+        "codigoIbge": "5203401",
+        "codigoUnidade": "22",
+        "nomeUnidade": "FMS FUNDO MUNICIPAL DE SAUDE"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "SOLICITAÇÃO DE CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO FORNECIMENTO DE OXIGÊNIO MEDICINAL (HOSPITALAR), INCLUINDO O FORNECIMENTO EM REGIME DE COMODATO DOS CILINDROS DE DIVERSAS CAPACIDADES, BEM COMO A RECARGA DESSES CILINDROS, PARA ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE DE BOM JARDIM DE GOIÁS, CONTEMPLANDO AS UNIDADES BÁSICAS DE SAÚDE, HOSPITAL MUNICIPAL, SERVIÇO DE ATENDIMENTO MÓVEL DE URGÊNCIA – SAMU, TRANSPORTE DE PACIENTES.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-09T19:26:56"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-09T19:26:56"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-09T19:26:56",
+    "dataAberturaProposta": "2026-11-10T08:30:00",
+    "dataEncerramentoProposta": "2026-11-25T08:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-09T19:26:56",
+    "dataAtualizacao": "2026-11-09T19:26:56",
+    "dataAtualizacaoGlobal": "2026-11-09T19:27:02",
+    "usuarioNome": "Megasoft Informática"
+}

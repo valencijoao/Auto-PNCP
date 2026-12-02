@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46200846000176/compras/2026/9832/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46200846000176/compras/2026/9832/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "46200846000176",
+        "anoCompra": 2026,
+        "sequencialCompra": 9832,
+        "dataPublicacaoPncp": "2026-10-15T16:04:20",
+        "titulo": "Pregao Eletronico 90062-2026 - Aquisicao de caminhoes de lixo - Edital Retificado.zip",
+        "sequencialDocumento": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

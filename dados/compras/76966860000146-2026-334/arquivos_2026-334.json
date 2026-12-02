@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76966860000146/compras/2026/334/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76966860000146/compras/2026/334/arquivos/3",
+        "tipoDocumentoId": 7,
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "cnpj": "76966860000146",
+        "anoCompra": 2026,
+        "sequencialCompra": 334,
+        "sequencialDocumento": 3,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-11T13:54:59",
+        "titulo": "ESTUDO TECNICO PRELIMINAR.pdf",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76966860000146/compras/2026/334/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76966860000146/compras/2026/334/arquivos/4",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "cnpj": "76966860000146",
+        "anoCompra": 2026,
+        "sequencialCompra": 334,
+        "sequencialDocumento": 4,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-24T07:15:04",
+        "titulo": "Aviso de errata e reabertura - PE 82-2026.pdf",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76966860000146/compras/2026/334/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76966860000146/compras/2026/334/arquivos/5",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "cnpj": "76966860000146",
+        "anoCompra": 2026,
+        "sequencialCompra": 334,
+        "sequencialDocumento": 5,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-24T07:15:04",
+        "titulo": "EDITAL PE 82-2026 - VEICULOS - SAUDE - retificado.pdf",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

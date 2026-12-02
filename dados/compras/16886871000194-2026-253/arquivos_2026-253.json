@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/16886871000194/compras/2026/253/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/16886871000194/compras/2026/253/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "16886871000194",
+        "anoCompra": 2026,
+        "sequencialCompra": 253,
+        "dataPublicacaoPncp": "2026-11-05T17:48:46",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_PE_99_RP_OXIGENIO.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

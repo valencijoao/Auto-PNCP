@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/45547403000193/compras/2026/107/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45547403000193/compras/2026/107/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "45547403000193",
+        "anoCompra": 2026,
+        "sequencialCompra": 107,
+        "dataPublicacaoPncp": "2026-11-10T08:38:46",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_P.E.R.P._085_2026__LOCAO_DE_APARELHO_BIPAP_E_CPAP",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

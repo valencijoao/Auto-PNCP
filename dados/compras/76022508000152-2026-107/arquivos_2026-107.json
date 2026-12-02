@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76022508000152/compras/2026/107/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76022508000152/compras/2026/107/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "76022508000152",
+        "anoCompra": 2026,
+        "sequencialCompra": 107,
+        "dataPublicacaoPncp": "2026-10-22T14:32:35",
+        "sequencialDocumento": 1,
+        "titulo": "Capa-Licitacao",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76022508000152/compras/2026/107/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76022508000152/compras/2026/107/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "76022508000152",
+        "anoCompra": 2026,
+        "sequencialCompra": 107,
+        "dataPublicacaoPncp": "2026-10-22T14:33:02",
+        "sequencialDocumento": 2,
+        "titulo": "Pregao-Eletronico-n_-042.2026---Aquisicao-de...",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76022508000152/compras/2026/107/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76022508000152/compras/2026/107/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "76022508000152",
+        "anoCompra": 2026,
+        "sequencialCompra": 107,
+        "dataPublicacaoPncp": "2026-10-22T14:33:32",
+        "sequencialDocumento": 3,
+        "titulo": "TR--CAMINHAO-BASCULANTE-E-RETROESCAVADEIRA.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76022508000152/compras/2026/107/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76022508000152/compras/2026/107/arquivos/4",
+        "statusAtivo": true,
+        "cnpj": "76022508000152",
+        "anoCompra": 2026,
+        "sequencialCompra": 107,
+        "dataPublicacaoPncp": "2026-10-22T14:34:02",
+        "sequencialDocumento": 4,
+        "titulo": "ETP-CAMINHAO-BASCULANTE-E-RETROESCAVADEIRA.pdf",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "tipoDocumentoId": 7
+    }
+]

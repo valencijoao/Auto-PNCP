@@ -1,0 +1,63 @@
+{
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "anoCompra": 2026,
+    "dataAberturaProposta": "2026-11-24T09:00:00",
+    "dataAtualizacao": "2026-11-24T04:03:15",
+    "dataAtualizacaoGlobal": "2026-11-24T04:18:20",
+    "dataEncerramentoProposta": "2026-12-08T09:00:00",
+    "dataInclusao": "2026-11-24T04:03:15",
+    "dataPublicacaoPncp": "2026-11-24T04:03:15",
+    "emendaParlamentar": null,
+    "existeResultado": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-24T04:03:15"
+        }
+    ],
+    "informacaoComplementar": "Projeto de Assentamento Santa Luzia, situado no município de Cantagalo/PR; Projeto de Assentamento Mandaçaia, situado no município de Tamarana/PR; Projeto de Assentamento Mundo Novo, situado no município de Tamarana/PR; Projeto de Assentamento Sol Nascente, situado no município de São Jerônimo da Serra/PR; e Projeto de Assentamento Maila Sabrina, situado no município de Ortigueira/PR.",
+    "justificativaPresencial": null,
+    "linkProcessoEletronico": "https://sei.incra.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=34305908&infra_sistema=100000100&infra_unidade_atual=110000263&infra_hash=26e51610cfff120d9bfb6be51005fb9e0c5061c0d485fda575c0bbf4fb0e6a34",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=37306705000412026",
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "numeroCompra": "41",
+    "numeroControlePNCP": "03204421000122-1-000305/2026",
+    "objetoCompra": "Contratação de serviços de engenharia de cunho geodésicos/cartográficos para medição e demarcação georreferenciada de perímetros e lotes de imóveis afetos a Reforma Agrária de Projetos de Assentamento no Estado do Paraná.",
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "orgaoEntidade": {
+        "cnpj": "03204421000122",
+        "esferaId": "F",
+        "poderId": "E",
+        "razaoSocial": "INST. NAC. COLON. REFORMA AGRARIA - INCRA"
+    },
+    "orgaoSubRogado": null,
+    "processo": "54000.167514/2026-11",
+    "sequencialCompra": 305,
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "srp": false,
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "unidadeOrgao": {
+        "codigoIbge": "4106902",
+        "codigoUnidade": "373067",
+        "municipioNome": "Curitiba",
+        "nomeUnidade": "SUPERINTENDENCIA REGIONAL DO INCRA/PR",
+        "ufNome": "Paraná",
+        "ufSigla": "PR"
+    },
+    "unidadeSubRogada": null,
+    "usuarioNome": "Compras.gov.br",
+    "valorTotalEstimado": 545704.9,
+    "valorTotalHomologado": null
+}

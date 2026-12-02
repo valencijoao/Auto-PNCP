@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-09T10:27:59",
+        "usuarioNome": "IPM Sistemas",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "76208867000107",
+        "compraAno": 2026,
+        "compraSequencial": 571,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-09T10:28:01",
+        "usuarioNome": "IPM Sistemas",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "edital comprasgov.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "76208867000107",
+        "compraAno": 2026,
+        "compraSequencial": 571,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 166909.78,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394452000103-1-020158/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16037205000152026",
+    "linkProcessoEletronico": "https://licitacoeseb.3rm.eb.mil.br/communities/b39f8ee4-eb26-4b38-b375-0e1d86ce3fe8",
+    "anoCompra": 2026,
+    "sequencialCompra": 20158,
+    "numeroCompra": "15",
+    "processo": "64261.004033/2026-88",
+    "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "razaoSocial": "COMANDO DO EXERCITO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Sul",
+        "codigoUnidade": "160372",
+        "nomeUnidade": "COMANDO DE ARTILHARIA DIVISIONARIA/3/RS",
+        "ufSigla": "RS",
+        "municipioNome": "Cruz Alta",
+        "codigoIbge": "4306106"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de reagentes e materiais laboratoriais em proveito do Laboratório de Análises Clínicas do Posto Médico de Guarnição de Cruz Alta.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-17T04:00:06"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-17T04:00:06",
+    "dataAberturaProposta": "2026-09-21T08:00:00",
+    "dataEncerramentoProposta": "2026-10-01T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-17T04:00:06",
+    "dataAtualizacao": "2026-09-21T04:14:50",
+    "dataAtualizacaoGlobal": "2026-09-21T04:14:50",
+    "usuarioNome": "Compras.gov.br"
+}

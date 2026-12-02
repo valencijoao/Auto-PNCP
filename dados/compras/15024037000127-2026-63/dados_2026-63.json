@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 109464.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "15024037000127-1-000063/2026",
+    "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]9wKMPTbcYwTmD8XKiSC4Qf7pqN640urrgzwfT3A5MiaqwRmOXbTnw/C5gAK6UnIrux_lT/Hi4K_qgv1yNq6IreUihMvHGsSuVEOsP78FtnA=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 63,
+    "numeroCompra": "031",
+    "processo": "093/2026",
+    "orgaoEntidade": {
+        "cnpj": "15024037000127",
+        "razaoSocial": "MUNICIPIO DE SAO JOSE DO RIO CLARO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Mato Grosso",
+        "ufSigla": "MT",
+        "municipioNome": "São José do Rio Claro",
+        "codigoIbge": "5107305",
+        "codigoUnidade": "3351",
+        "nomeUnidade": "MUNICÍPIO DE SÃO JOSÉ DO RIO CLARO/MT"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE OXIGÊNIO MEDICINAL, A FIM DE ATENDER À SECRETARIA  MUNICIPAL DE SAÚDE.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-15T12:53:13"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-15T12:53:13",
+    "dataAberturaProposta": "2026-10-16T08:00:00",
+    "dataEncerramentoProposta": "2026-10-29T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-15T12:53:13",
+    "dataAtualizacao": "2026-10-15T12:53:13",
+    "dataAtualizacaoGlobal": "2026-10-15T12:53:13",
+    "usuarioNome": "BLL Compras"
+}

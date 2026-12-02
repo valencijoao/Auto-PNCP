@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/45196698000109/compras/2026/52/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45196698000109/compras/2026/52/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "45196698000109",
+        "anoCompra": 2026,
+        "sequencialCompra": 52,
+        "dataPublicacaoPncp": "2026-11-10T11:48:00",
+        "sequencialDocumento": 1,
+        "titulo": "PE_047_2026____Proc_3558_2026_07___Aquisicao_de_veiculo",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-19T14:34:03",
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "categoriaLogManutencaoNome": "Contratação",
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "compraOrgaoCnpj": "46341038000129",
+        "compraAno": 2026,
+        "compraSequencial": 693,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-19T14:34:03",
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "PE_314__26_Prot._107.361_26_RP_Locao_deconcentradores_de_oxignio_de_uso_domiciliar_com_locao_de_cilindros_e_recarga_de_gs_SAUDE",
+        "compraOrgaoCnpj": "46341038000129",
+        "compraAno": 2026,
+        "compraSequencial": 693,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

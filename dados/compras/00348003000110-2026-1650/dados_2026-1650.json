@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "00348003000110-1-001650/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=13501205000532026",
+    "linkProcessoEletronico": "https://sei.sede.embrapa.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=rel_bloco_protocolo_listar&acao_retorno=rel_bloco_protocolo_listar&id_procedimento=14797559&id_bloco=428843&infra_sistema=100000100&infra_unidade_atual=110001349&infra_hash=c04a70b0e9e63d441840cffdc13f182b9b66b0a8916a9fdc051b3680a54954f3",
+    "anoCompra": 2026,
+    "sequencialCompra": 1650,
+    "numeroCompra": "53",
+    "processo": "21198.001247/2026-09",
+    "orgaoEntidade": {
+        "cnpj": "00348003000110",
+        "esferaId": "F",
+        "razaoSocial": "EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA",
+        "poderId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pernambuco",
+        "ufSigla": "PE",
+        "municipioNome": "Petrolina",
+        "codigoUnidade": "135012",
+        "nomeUnidade": "EMBRAPA SEMIARIDO/PETROLINA/PE",
+        "codigoIbge": "2611101"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;",
+        "codigo": 113
+    },
+    "objetoCompra": "Formação de Registro de Preços para eventual aquisição de Equipamentos Agrícolas.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-12T16:56:47"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-12T16:56:47",
+    "dataAberturaProposta": "2026-11-13T09:00:00",
+    "dataEncerramentoProposta": "2026-11-24T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-12T16:56:47",
+    "dataAtualizacao": "2026-11-12T16:56:47",
+    "dataAtualizacaoGlobal": "2026-11-12T16:57:49",
+    "usuarioNome": "Compras.gov.br"
+}

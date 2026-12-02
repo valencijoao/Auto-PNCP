@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/87531976000179/compras/2026/101/arquivos/1",
+        "tipoDocumentoId": 2,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/87531976000179/compras/2026/101/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-04T10:03:04",
+        "cnpj": "87531976000179",
+        "anoCompra": 2026,
+        "sequencialCompra": 101,
+        "sequencialDocumento": 1,
+        "titulo": "Edital 39.2026   Aquisicao de caminhao 4x2 Sederga",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/87531976000179/compras/2026/101/arquivos/2",
+        "tipoDocumentoId": 2,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/87531976000179/compras/2026/101/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-04T10:03:10",
+        "cnpj": "87531976000179",
+        "anoCompra": 2026,
+        "sequencialCompra": 101,
+        "sequencialDocumento": 2,
+        "titulo": "Anexo II  Termo de Referencia",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/87531976000179/compras/2026/101/arquivos/3",
+        "tipoDocumentoId": 2,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/87531976000179/compras/2026/101/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-04T10:03:11",
+        "cnpj": "87531976000179",
+        "anoCompra": 2026,
+        "sequencialCompra": 101,
+        "sequencialDocumento": 3,
+        "titulo": "Anexo III  Especificacoes Tecnicas Minimas do Objeto",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/87531976000179/compras/2026/101/arquivos/4",
+        "tipoDocumentoId": 7,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/87531976000179/compras/2026/101/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-04T10:10:11",
+        "cnpj": "87531976000179",
+        "anoCompra": 2026,
+        "sequencialCompra": 101,
+        "sequencialDocumento": 4,
+        "titulo": "Estudo Tecnico Preliminar",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/87531976000179/compras/2026/101/arquivos/5",
+        "tipoDocumentoId": 2,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/87531976000179/compras/2026/101/arquivos/5",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-18T16:35:35",
+        "cnpj": "87531976000179",
+        "anoCompra": 2026,
+        "sequencialCompra": 101,
+        "sequencialDocumento": 5,
+        "titulo": "Edital 39.2026  Caminhao SEDERGA  Retificacao I",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

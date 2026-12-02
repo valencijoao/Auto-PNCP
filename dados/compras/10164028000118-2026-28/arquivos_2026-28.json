@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/10164028000118/compras/2026/28/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10164028000118/compras/2026/28/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-10T10:55:50",
+        "cnpj": "10164028000118",
+        "anoCompra": 2026,
+        "sequencialCompra": 28,
+        "sequencialDocumento": 1,
+        "titulo": "EditalCaminho_Compactador_1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

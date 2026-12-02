@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 271482.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "04823494000165-1-000160/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=46068105000082026",
+    "linkProcessoEletronico": "https://www.cispar.pr.gov.br/site/",
+    "anoCompra": 2026,
+    "sequencialCompra": 160,
+    "numeroCompra": "8",
+    "processo": "208",
+    "orgaoEntidade": {
+        "cnpj": "04823494000165",
+        "razaoSocial": "CONSORCIO INTERMUNICIPAL DE SANEAMENTO DO PARANA - CISPAR",
+        "poderId": "E",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Jussara",
+        "nomeUnidade": "CONSÓRCIO INTERM. DE SANEAMENTO DO PARANÁ",
+        "codigoUnidade": "460681",
+        "codigoIbge": "4113007"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para o fornecimento parcelado, sob demanda, de gases especiais de alta pureza, compreendendo Hélio 5.0, Nitrogênio 5.0 e Argônio 5.0, com disponibilização de cilindros em regime de comodato, destinados ao atendimento das rotinas analíticas e ao funcionamento dos equipamentos do Laboratório do CISPAR.",
+    "informacaoComplementar": "Conforme edital.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-05T11:32:57"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-05T11:32:57",
+    "dataAberturaProposta": "2026-11-09T08:00:00",
+    "dataEncerramentoProposta": "2026-11-19T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-05T11:32:57",
+    "dataAtualizacao": "2026-11-05T11:32:57",
+    "dataAtualizacaoGlobal": "2026-11-05T11:33:58",
+    "usuarioNome": "Compras.gov.br"
+}

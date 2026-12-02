@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 344498.33,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "16752446000102-1-000237/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98435905000202026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 237,
+    "numeroCompra": "20",
+    "processo": "040/2026",
+    "orgaoEntidade": {
+        "cnpj": "16752446000102",
+        "razaoSocial": "MUNICIPIO DE CONGONHAS",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Congonhas",
+        "codigoUnidade": "984359",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE CONGONHAS - MG",
+        "codigoIbge": "3118007"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Contratação de empresa para aquisição de 01 (um) veículo automotor tipo van passageiro com acessibilidade para atender as necessidades da Administração Pública Municipal",
+    "informacaoComplementar": "Todas as especificações e condições para a aquisição estão no edital e seus anexos",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-16T15:12:05"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-16T15:12:04",
+    "dataAberturaProposta": "2026-09-18T08:00:00",
+    "dataEncerramentoProposta": "2026-09-30T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-16T15:12:04",
+    "dataAtualizacao": "2026-09-16T15:12:04",
+    "dataAtualizacaoGlobal": "2026-09-16T15:13:05",
+    "usuarioNome": "Compras.gov.br"
+}

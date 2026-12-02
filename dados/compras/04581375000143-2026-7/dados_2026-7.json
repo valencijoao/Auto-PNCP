@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "04581375000143-1-000007/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45993105000982026",
+    "linkProcessoEletronico": "https://defensoria.ac.def.br/portal-da-transparencia/licitacoes-contratos-convenios/editaisLicitacoes/portal-licitacoes",
+    "anoCompra": 2026,
+    "sequencialCompra": 7,
+    "numeroCompra": "98",
+    "processo": "0305.03103/2025-91",
+    "orgaoEntidade": {
+        "cnpj": "04581375000143",
+        "razaoSocial": "DEFENSORIA PUBLICA -GERAL DO ESTADO DO ACRE",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Acre",
+        "codigoUnidade": "459931",
+        "nomeUnidade": "DEFENSORIA PÚBLICA GERAL DO ESTADO DO ACRE",
+        "ufSigla": "AC",
+        "municipioNome": "Rio Branco",
+        "codigoIbge": "1200401"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preços para futura e eventual aquisição de switches gerenciáveis e pontos de acesso, bem como para a prestação de serviços de instalação especializada, treinamento presencial e suporte técnico, visando atender às necessidades da sede da Defensoria Pública e da Escola Superior da Defensoria Pública.",
+    "informacaoComplementar": "Em caso de divergência existente entre as especificações deste objeto descritas no COMPRASGOV e as especificações constantes do Edital prevalecerão às últimas.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-07-31T11:45:55"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-07-31T11:45:55",
+    "dataAberturaProposta": "2026-09-14T11:00:00",
+    "dataEncerramentoProposta": "2026-09-24T11:00:00",
+    "situacaoCompraId": 2,
+    "situacaoCompraNome": "Revogada",
+    "existeResultado": false,
+    "dataInclusao": "2026-07-31T11:45:55",
+    "dataAtualizacao": "2026-09-14T11:13:01",
+    "dataAtualizacaoGlobal": "2026-09-14T11:13:01",
+    "usuarioNome": "Compras.gov.br"
+}

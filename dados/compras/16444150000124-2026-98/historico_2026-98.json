@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-11-17T22:59:31",
+        "usuarioNome": "Instituto Municipal de Administração Pública - IMAP",
+        "compraOrgaoCnpj": "16444150000124",
+        "compraAno": 2026,
+        "compraSequencial": 98,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "categoriaLogManutencaoNome": "Contratação",
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemNumero": null,
+        "documentoTipo": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-11-17T22:59:32",
+        "usuarioNome": "Instituto Municipal de Administração Pública - IMAP",
+        "compraOrgaoCnpj": "16444150000124",
+        "compraAno": 2026,
+        "compraSequencial": 98,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "documentoTitulo": "EDITAL PE 015 2026 - AQUISIÇÃO DE VAN FURG.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemNumero": null,
+        "documentoTipo": "Edital"
+    }
+]

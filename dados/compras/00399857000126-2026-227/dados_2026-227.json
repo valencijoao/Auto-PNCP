@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 55734966.15,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00399857000126-1-000227/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=19500405000192026",
+    "linkProcessoEletronico": "https://editais2026.codevasf.gov.br/licitacoes/2a-superintendencia-regional-bom-jesus-da-lapa-ba/pregao-eletronico/editais-publicados-em-2026",
+    "anoCompra": 2026,
+    "sequencialCompra": 227,
+    "numeroCompra": "19",
+    "processo": "59520.000307/2026-21-e",
+    "orgaoEntidade": {
+        "cnpj": "00399857000126",
+        "poderId": "E",
+        "esferaId": "F",
+        "razaoSocial": "COMPANHIA DE DESENV. DO VALE DO SAO FRANCISCO"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Bahia",
+        "ufSigla": "BA",
+        "municipioNome": "Bom Jesus da Lapa",
+        "codigoUnidade": "195004",
+        "nomeUnidade": "CIA DE DESENV. DO VALE DO SAO FRANCISCO-BA",
+        "codigoIbge": "2903904"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Fornecimento, por Sistema de Registro de Preços - SRP, de caminhões diversos, visando atender demandas de municípios, associações, cooperativas e de outras ações na área de atuação da Codevasf, no Estado da Bahia, sob a gestão da 2ª Superintendência Regional da Codevasf.",
+    "informacaoComplementar": "O Edital e seus Anexos também poderão ser acessados na íntegra no sítio da Codevasf, no endereço eletrônico https://editais2026.codevasf.gov.br/licitacoes/2a-superintendencia-regional-bom-jesus-da-lapa-ba/pregao-eletronico/editais-publicados-em-2026. Na fase de habilitação as licitantes vencedoras deverão apresentar Registro de capital social mínimo de 10% (dez por cento) do valor orçado pela Codevasf, por item que concorrer na licitação, não sendo de forma cumulativa, conforme subitem 9.3.1 do Termo de Referência",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-10T10:34:47"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-10T10:34:47",
+    "dataAberturaProposta": "2026-09-01T08:00:00",
+    "dataEncerramentoProposta": "2026-09-17T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-10T10:34:47",
+    "dataAtualizacao": "2026-08-28T08:19:26",
+    "dataAtualizacaoGlobal": "2026-08-28T08:19:26",
+    "usuarioNome": "Compras.gov.br"
+}

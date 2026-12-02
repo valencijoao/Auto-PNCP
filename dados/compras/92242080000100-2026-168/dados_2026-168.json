@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 2144923.2,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "92242080000100-1-000168/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15404705001602026",
+    "linkProcessoEletronico": "https://sei.ufpel.edu.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=4395018",
+    "anoCompra": 2026,
+    "sequencialCompra": 168,
+    "numeroCompra": "160",
+    "processo": "23110.017191/2026-44",
+    "orgaoEntidade": {
+        "cnpj": "92242080000100",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DE PELOTAS",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Sul",
+        "codigoIbge": "4314407",
+        "ufSigla": "RS",
+        "municipioNome": "Pelotas",
+        "codigoUnidade": "154047",
+        "nomeUnidade": "UNIVERSIDADE FEDERAL DE PELOTAS/RS"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "objetoCompra": "CONTRATAÇÃO DE EMPRESA PRESTADORA DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA EM GRUPOS GERADORES DE ENERGIA ELÉTRICA DA UFPEL",
+    "informacaoComplementar": "",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-21T04:11:20"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-21T04:11:20",
+    "dataAberturaProposta": "2026-09-22T08:00:00",
+    "dataEncerramentoProposta": "2026-10-06T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-21T04:11:20",
+    "dataAtualizacao": "2026-09-21T04:11:20",
+    "dataAtualizacaoGlobal": "2026-09-21T04:24:41",
+    "usuarioNome": "Compras.gov.br"
+}

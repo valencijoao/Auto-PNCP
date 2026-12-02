@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/03442597000112/compras/2026/76/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03442597000112/compras/2026/76/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "03442597000112",
+        "anoCompra": 2026,
+        "sequencialCompra": 76,
+        "dataPublicacaoPncp": "2026-10-16T10:09:31",
+        "sequencialDocumento": 1,
+        "titulo": "Edital__RP__Prego_Eletrnico_022.2026__Aquisio_de_materiais_e_reagentes",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

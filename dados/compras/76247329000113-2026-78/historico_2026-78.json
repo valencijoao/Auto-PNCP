@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-05T09:41:44",
+        "categoriaLogManutencaoNome": "Contratação",
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "76247329000113",
+        "compraAno": 2026,
+        "compraSequencial": 78,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "itemNumero": null,
+        "usuarioNome": "E & L PRODUCOES DE SOFTWARE LTDA"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-05T09:41:44",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "documentoTipo": "Edital",
+        "documentoTitulo": "8 EDITAL PARANA CIDADE.docx",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "76247329000113",
+        "compraAno": 2026,
+        "compraSequencial": 78,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "itemNumero": null,
+        "usuarioNome": "E & L PRODUCOES DE SOFTWARE LTDA"
+    }
+]

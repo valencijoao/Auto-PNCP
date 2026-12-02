@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76309806000128/compras/2026/312/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76309806000128/compras/2026/312/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "76309806000128",
+        "anoCompra": 2026,
+        "sequencialCompra": 312,
+        "dataPublicacaoPncp": "2026-11-06T11:55:32",
+        "sequencialDocumento": 1,
+        "titulo": "AVISO - PE 140-2026 - Abertura -Locacao de concentradores de oxigenio.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76309806000128/compras/2026/312/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76309806000128/compras/2026/312/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "76309806000128",
+        "anoCompra": 2026,
+        "sequencialCompra": 312,
+        "dataPublicacaoPncp": "2026-11-06T11:55:41",
+        "sequencialDocumento": 2,
+        "titulo": "Edital PE 140-26 - Prot 12626-26 - Locacao de concentradores de oxigenio em regime de comodato.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76309806000128/compras/2026/312/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76309806000128/compras/2026/312/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "76309806000128",
+        "anoCompra": 2026,
+        "sequencialCompra": 312,
+        "dataPublicacaoPncp": "2026-11-06T14:30:42",
+        "sequencialDocumento": 3,
+        "titulo": "PE 140-26 Fase Interna .pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

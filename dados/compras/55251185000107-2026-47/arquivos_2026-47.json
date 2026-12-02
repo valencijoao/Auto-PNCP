@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/55251185000107/compras/2026/47/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/55251185000107/compras/2026/47/arquivos/1",
+        "cnpj": "55251185000107",
+        "anoCompra": 2026,
+        "sequencialCompra": 47,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-03T11:47:51",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL P.E 0272026  oxigenio medicinal",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/55251185000107/compras/2026/47/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/55251185000107/compras/2026/47/arquivos/2",
+        "cnpj": "55251185000107",
+        "anoCompra": 2026,
+        "sequencialCompra": 47,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-03T11:47:57",
+        "sequencialDocumento": 2,
+        "titulo": "004 ETP OXIGENIO",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "tipoDocumentoId": 7
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/55251185000107/compras/2026/47/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/55251185000107/compras/2026/47/arquivos/3",
+        "cnpj": "55251185000107",
+        "anoCompra": 2026,
+        "sequencialCompra": 47,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-03T11:47:59",
+        "sequencialDocumento": 3,
+        "titulo": "006 TR OXIGENIO",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    }
+]

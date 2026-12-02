@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 88511841.99,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00399857000126-1-000331/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=19500605000722026",
+    "linkProcessoEletronico": "https://ecodevasf.codevasf.gov.br/?a=processoEletronico&f=folhear&idprocesso=162162",
+    "anoCompra": 2026,
+    "sequencialCompra": 331,
+    "numeroCompra": "72",
+    "processo": "59500.001948/2026-31-e",
+    "orgaoEntidade": {
+        "cnpj": "00399857000126",
+        "razaoSocial": "COMPANHIA DE DESENV. DO VALE DO SAO FRANCISCO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoIbge": "5300108",
+        "codigoUnidade": "195006",
+        "nomeUnidade": "CIA DE DESENV. DO VALE DO SAO FRANCISCO-DF"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "codigo": 113,
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;"
+    },
+    "objetoCompra": "Fornecimento, transporte, carga e descarga de Caminhões Pipa de 12000 Litros, por sistema de registro\nde preços – SRP, destinados ao atendimento de diversos municípios na área de atuação da Codevasf\nnos Estados do Amapá (11ª/SR), Ceará (14ª/SR), Paraíba (13ª/SR), Pernambuco (15ª/SR), Minas Gerais\n(16ª/SR), Rio Grande do Norte (12ª/SR), Tocantins (10ª/SR), Goiás (9ª/SR) e Distrito Federal distribuídos\nem 9 (nove) itens",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-29T09:43:46"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-29T09:43:46",
+    "dataAberturaProposta": "2026-09-30T08:00:00",
+    "dataEncerramentoProposta": "2026-10-14T14:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-29T09:43:46",
+    "dataAtualizacao": "2026-09-29T09:43:46",
+    "dataAtualizacaoGlobal": "2026-09-29T09:48:46",
+    "usuarioNome": "Compras.gov.br"
+}

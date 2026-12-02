@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "15126437000305-1-004549/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15591305002402026",
+    "linkProcessoEletronico": "https://sei.ebserh.gov.br/sei/modulos/ebserh/tlc/md_ebserh_tlc_processo_exibir.php?hash=YzU2Yjg4ZDZjOTliYzdhZjY0MTFkZDEwOTIyNDZhMTk0NWExZmRhOWMzSnpQWHg4ZURnM1IzaHpOMGw2VFZrOWZId3pOVFEwT1h4OA==",
+    "anoCompra": 2026,
+    "sequencialCompra": 4549,
+    "numeroCompra": "240",
+    "processo": "23820.013517/2026-58",
+    "orgaoEntidade": {
+        "cnpj": "15126437000305",
+        "razaoSocial": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Santa Catarina",
+        "ufSigla": "SC",
+        "municipioNome": "Florianópolis",
+        "codigoUnidade": "155913",
+        "codigoIbge": "4205407",
+        "nomeUnidade": "EBSERH - H U PROF POLYDORO ERNANI DE S THIAGO"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para o fornecimento POR DEMANDA de GASES INDUSTRIAIS E ESPECIAIS COM FORNECIMENTO DOS CILINDROS ACONDICIONADORES POR COMODATO",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-05T04:03:00"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-05T04:02:59",
+    "dataAberturaProposta": "2026-11-05T08:00:00",
+    "dataEncerramentoProposta": "2026-11-18T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-05T04:02:59",
+    "dataAtualizacao": "2026-11-05T04:02:59",
+    "dataAtualizacaoGlobal": "2026-11-05T04:13:41",
+    "usuarioNome": "Compras.gov.br"
+}

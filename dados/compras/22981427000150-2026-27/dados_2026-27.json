@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1905834.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "22981427000150-1-000027/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98059305000112026",
+    "linkProcessoEletronico": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-area-trabalho-web/seguro/governo/area-trabalho",
+    "anoCompra": 2026,
+    "sequencialCompra": 27,
+    "numeroCompra": "11",
+    "processo": "112026",
+    "orgaoEntidade": {
+        "cnpj": "22981427000150",
+        "razaoSocial": "MUNICIPIO DE PACAJA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pará",
+        "codigoUnidade": "980593",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE PACAJA - PA",
+        "ufSigla": "PA",
+        "municipioNome": "Pacajá",
+        "codigoIbge": "1505486"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;",
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "codigo": 113
+    },
+    "objetoCompra": "AQUISIÇÃO DE OXIGÊNIO MEDICINAL E INSUMOS PARA ATENDER AS DEMANDAS DO FUNDO MUNICIPAL DE SAÚDE DE PACAJÁ/PA",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-28T09:10:53"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-28T09:10:53",
+    "dataAberturaProposta": "2026-09-01T09:00:00",
+    "dataEncerramentoProposta": "2026-09-17T08:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-28T09:10:53",
+    "dataAtualizacao": "2026-08-28T09:10:53",
+    "dataAtualizacaoGlobal": "2026-08-28T09:11:56",
+    "usuarioNome": "Compras.gov.br"
+}

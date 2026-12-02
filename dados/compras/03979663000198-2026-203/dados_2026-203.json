@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 2438260.65,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "03979663000198-1-000203/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92973505003512026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 203,
+    "numeroCompra": "351",
+    "processo": "00101301-47.2026.8.12.9157",
+    "orgaoEntidade": {
+        "cnpj": "03979663000198",
+        "razaoSocial": "TRIBUNAL DE JUSTICA DO ESTADO MATO GROSSO DO SUL",
+        "poderId": "J",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Mato Grosso do Sul",
+        "ufSigla": "MS",
+        "municipioNome": "Campo Grande",
+        "codigoUnidade": "929735",
+        "nomeUnidade": "FUNDO ESPECIAL INST.D.A.ATIV.J.ESP.C.CRIMINAL",
+        "codigoIbge": "5002704"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição veículos automotores novos, zero quilômetro, blindados categoria SUV grande, padronizados, marca Jeep Commander., com adicionias de acordo com a Proposta detalhe e TR.  ",
+    "informacaoComplementar": "Em caso de divergência entre as especificações deste objeto constante no Edital e de seus anexos e a descrição constante no sistema eletrônico do Portal de Compras do Governo Federal, compras.gov.br, prevalecerão sempre as constantes no edital e proposta detalhe.   - Padronizados de acordo com a Portaria nº 3.239, de 17 de março 2026, publicada no Diário da Justiça/MS nº 5832, pág. 2, de 23 de março de 2026.  -                             Obs: Com Adicionais: blindagem nível III-A,  conforme especificação contida na cláusula 5ª do TR, película escura nos vidros (item 5.2 do TR), jogo de tapetes com borda elevada específicos do modelo, frisos laterais nas quarto portas pintados na cor do carro, emplacamento, documentação conforme item 5.6 do TR e tanque com combustível em nível mínimo de ¼ de sua capacidade.         -  Garantia para a manta balística (item 5.24 do TR) e  Garantia de 06 (seis) meses para trincas espontâneas no material transparente (item 5.25 do TR) .        - Garantia para o material transparente (item 5.26 do TR):  - Prazo para execução dos reparos das partes opacas e transparentes é de ________________\n\n- Prazo de entrega: 90 (noventa) dias, contados da assinatura do contrato\n\n",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-31T17:50:03"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-31T17:50:03",
+    "dataAberturaProposta": "2026-09-01T08:00:00",
+    "dataEncerramentoProposta": "2026-09-15T14:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-31T17:50:03",
+    "dataAtualizacao": "2026-08-31T17:50:03",
+    "dataAtualizacaoGlobal": "2026-08-31T17:51:05",
+    "usuarioNome": "Compras.gov.br"
+}

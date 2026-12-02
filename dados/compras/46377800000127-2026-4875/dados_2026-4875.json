@@ -1,0 +1,63 @@
+{
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "anoCompra": 2026,
+    "dataAberturaProposta": "2026-11-06T08:00:00",
+    "dataAtualizacao": "2026-11-05T20:48:32",
+    "dataAtualizacaoGlobal": "2026-11-05T20:48:32",
+    "dataEncerramentoProposta": "2026-11-26T08:00:00",
+    "dataInclusao": "2026-11-05T16:40:38",
+    "dataPublicacaoPncp": "2026-11-05T16:40:38",
+    "emendaParlamentar": null,
+    "existeResultado": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-05T16:40:40"
+        }
+    ],
+    "informacaoComplementar": null,
+    "justificativaPresencial": null,
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=142187122",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=18010105001572026",
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "numeroCompra": "157",
+    "numeroControlePNCP": "46377800000127-1-004875/2026",
+    "objetoCompra": "Contratação de solução integrada de SENSORES de leitura de placas veiculares (LPR) e detecção e captura facial para o Programa Muralha Paulista",
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "orgaoEntidade": {
+        "cnpj": "46377800000127",
+        "esferaId": "E",
+        "poderId": "E",
+        "razaoSocial": "SAO PAULO SECRETARIA DA SEGURANCA PUBLICA"
+    },
+    "orgaoSubRogado": null,
+    "processo": "025.00011196/2026-08",
+    "sequencialCompra": 4875,
+    "situacaoCompraId": 4,
+    "situacaoCompraNome": "Suspensa",
+    "srp": false,
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "unidadeOrgao": {
+        "codigoIbge": "3550308",
+        "codigoUnidade": "180101",
+        "municipioNome": "São Paulo",
+        "nomeUnidade": "ESP-GABINETE DO SECRETARIO E ASSES.SEC.S.PUBL",
+        "ufNome": "São Paulo",
+        "ufSigla": "SP"
+    },
+    "unidadeSubRogada": null,
+    "usuarioNome": "Compras.gov.br",
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null
+}

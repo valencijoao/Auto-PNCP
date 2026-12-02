@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 511015.22,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46599809000182-1-000295/2026",
+    "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]RgQfYKi_f8YibP7On/WS3cC4kVu0Cz2yzFIjEBmQPIQ/XRNvEW0r4K6KgAPnYL/wqEnkFbaVaVmpQGfyGPPYxBfA4GqS2U1ojTp01N15s3A=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 295,
+    "numeroCompra": "130",
+    "processo": "267/2026",
+    "orgaoEntidade": {
+        "cnpj": "46599809000182",
+        "razaoSocial": "MUNICIPIO DE VOTUPORANGA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "4",
+        "nomeUnidade": "PREFEITURA DO MUNICÍPIO DE VOTUPORANGA",
+        "ufSigla": "SP",
+        "municipioNome": "Votuporanga",
+        "codigoIbge": "3557105"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresas especializadas para locação de estruturas, equipamentos e mobiliários, bem como prestação de serviços técnicos e operacionais destinados à realização dos 88º Jogos Abertos do Interior no Município de Votuporanga, SP. ",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-25T11:18:57"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-25T11:18:56",
+    "dataAberturaProposta": "2026-08-25T14:00:00",
+    "dataEncerramentoProposta": "2026-09-10T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-25T11:18:56",
+    "dataAtualizacao": "2026-08-25T11:18:56",
+    "dataAtualizacaoGlobal": "2026-08-25T11:18:57",
+    "usuarioNome": "BLL Compras"
+}

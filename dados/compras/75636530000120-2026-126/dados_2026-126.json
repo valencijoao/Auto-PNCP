@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 1081666.67,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "75636530000120-1-000126/2026",
+    "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]k0T1zAFgn9d5sTaGY8K0qcJXUY24M6kRh8Eh_9iZ47PS9hl8ve1pXhDqlDOnn4DKGl5FSxIv1k6FUDr5NVZdRYMLGTVRTLz5mQtzpOLtKvE=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 126,
+    "numeroCompra": "0000056",
+    "processo": "00000000000000000056",
+    "orgaoEntidade": {
+        "cnpj": "75636530000120",
+        "razaoSocial": "MUNICIPIO DE VERE",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Verê",
+        "codigoUnidade": "4641",
+        "nomeUnidade": "Prefeitura Municipal de Verê",
+        "codigoIbge": "4128609"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de caminhão equipado com prancha para atender às necessidades da Secretaria Municipal de Viação e Serviços Públicos do Município de Verê, em conformidade com o Convênio nº 155/2026 - SEAB.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-24T15:46:14"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-24T15:46:14"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-24T15:46:14",
+    "dataAberturaProposta": "2026-09-25T08:00:00",
+    "dataEncerramentoProposta": "2026-10-14T07:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-24T15:46:14",
+    "dataAtualizacao": "2026-09-24T15:46:14",
+    "dataAtualizacaoGlobal": "2026-09-24T15:46:14",
+    "usuarioNome": "BLL Compras"
+}

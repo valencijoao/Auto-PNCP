@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2026/186/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2026/186/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-18T04:00:10",
+        "cnpj": "95591764000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 186,
+        "sequencialDocumento": 1,
+        "titulo": "Pregao  056-2026.zip",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2026/186/arquivos/2",
+        "tipoDocumentoNome": "Outros Documentos",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2026/186/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-18T04:01:12",
+        "cnpj": "95591764000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 186,
+        "sequencialDocumento": 2,
+        "titulo": "Anexo ao TR 180 do Pregao 056-2026.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2026/186/arquivos/3",
+        "tipoDocumentoNome": "Termo de Referência",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2026/186/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-18T04:01:13",
+        "cnpj": "95591764000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 186,
+        "sequencialDocumento": 3,
+        "titulo": "180/2026.pdf",
+        "tipoDocumentoId": 4,
+        "tipoDocumentoDescricao": "Termo de Referência"
+    }
+]

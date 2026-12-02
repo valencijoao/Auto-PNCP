@@ -1,0 +1,30 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88601943000110/compras/2026/296/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88601943000110/compras/2026/296/arquivos/1",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-04T09:42:02",
+        "cnpj": "88601943000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 296,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_DE_PREG_O_ELETR_NICO_32-2026_-_TIRAS_REAGENTES.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88601943000110/compras/2026/296/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88601943000110/compras/2026/296/arquivos/2",
+        "tipoDocumentoId": 4,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-04T09:42:05",
+        "cnpj": "88601943000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 296,
+        "sequencialDocumento": 2,
+        "titulo": "TERMO_DE_REFER_NCIA.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    }
+]

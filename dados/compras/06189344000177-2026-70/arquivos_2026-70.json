@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/06189344000177/compras/2026/70/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06189344000177/compras/2026/70/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-31T09:06:01",
+        "cnpj": "06189344000177",
+        "anoCompra": 2026,
+        "sequencialCompra": 70,
+        "sequencialDocumento": 1,
+        "titulo": "22 -   Edital PE SRP-22.2026 robotica",
+        "tipoDocumentoId": 2
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 11927221.28,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "09499757000146-1-000065/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92546705001332026",
+    "linkProcessoEletronico": "https://www.tce.ce.gov.br/contexto/#/processos-protocolos",
+    "anoCompra": 2026,
+    "sequencialCompra": 65,
+    "numeroCompra": "133",
+    "processo": "08112/2026-8",
+    "orgaoEntidade": {
+        "cnpj": "09499757000146",
+        "razaoSocial": "TRIBUNAL DE CONTAS DO CEARA",
+        "poderId": "L",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Ceará",
+        "ufSigla": "CE",
+        "municipioNome": "Fortaleza",
+        "nomeUnidade": "TRIBUNAL DE CONTAS DO ESTADO DO CEARÁ",
+        "codigoIbge": "2304400",
+        "codigoUnidade": "925467"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de preços para futura e eventual contratação de empresa especializada no fornecimen-to e na implantação de solução integrada de infraestrutura de rede corporativa, composta por switches de core, distribuição, topo de rack e acesso, cabos DAC, transceivers, soluções de gerenciamento centralizado, controle de acesso e monitoramento, respectivos licenciamentos, garantia, suporte técnico e serviços de instalação, implementação, configuração, integração, testes, documentação e transferência de conhecimento, conforme Anexo I do Edital.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-16T14:18:08"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-16T14:18:08",
+    "dataAberturaProposta": "2026-11-11T08:00:00",
+    "dataEncerramentoProposta": "2026-11-26T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-16T14:18:08",
+    "dataAtualizacao": "2026-11-10T14:55:20",
+    "dataAtualizacaoGlobal": "2026-11-10T14:55:20",
+    "usuarioNome": "Compras.gov.br"
+}

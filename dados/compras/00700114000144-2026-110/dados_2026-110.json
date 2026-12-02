@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 241784.85,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00700114000144-1-000110/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92947205000672026",
+    "linkProcessoEletronico": "https://cpb.org.br/licitacoes/",
+    "anoCompra": 2026,
+    "sequencialCompra": 110,
+    "numeroCompra": "67",
+    "processo": "0796/2026",
+    "orgaoEntidade": {
+        "cnpj": "00700114000144",
+        "razaoSocial": "COMITE PARAOLIMPICO BRASILEIRO",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "929472",
+        "nomeUnidade": "COMITE PARALIMPICO BRASILEIRO/SP",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Constituição de Sistema de Registro de Preços, visando a Aquisição de Gases Refrigerantes, para atender as necessidades do Comitê Paralímpico Brasileiro",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-12T16:09:53"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-12T16:09:53",
+    "dataAberturaProposta": "2026-08-13T08:00:00",
+    "dataEncerramentoProposta": "2026-08-26T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-12T16:09:53",
+    "dataAtualizacao": "2026-08-12T16:09:53",
+    "dataAtualizacaoGlobal": "2026-08-12T16:09:56",
+    "usuarioNome": "Compras.gov.br"
+}

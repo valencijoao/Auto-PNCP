@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 340770.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394502000144-1-011682/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=79118005001342026",
+    "linkProcessoEletronico": "https://www.marinha.mil.br/licitacoes-e-contratos",
+    "anoCompra": 2026,
+    "sequencialCompra": 11682,
+    "numeroCompra": "134",
+    "processo": "63015.003205/2026-45",
+    "orgaoEntidade": {
+        "cnpj": "00394502000144",
+        "razaoSocial": "COMANDO DA MARINHA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "codigoUnidade": "791180",
+        "nomeUnidade": "BASE AEREA NAVAL DE SAO PEDRO DA ALDEIA/RJ",
+        "ufSigla": "RJ",
+        "municipioNome": "São Pedro da Aldeia",
+        "codigoIbge": "3305208"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de de módulos de potência necessários para a manutenção da UPS (fonte de alimentação ininterrupta)\ndo APP (controle de aproximação), a torre de controle, a sala de Comunicações, o VOR-DOPPLER, a Estação Metereológica de Superfície (EMS) e o Radar, do aeródromo militar Tenente Jorge Henrique Möller (SBES), localizado na Base Aérea Naval de São Pedro da Aldeia (BaeNSPA)",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-15T04:00:16"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-15T04:00:16",
+    "dataAberturaProposta": "2026-09-15T09:00:00",
+    "dataEncerramentoProposta": "2026-09-28T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-15T04:00:16",
+    "dataAtualizacao": "2026-09-15T04:00:16",
+    "dataAtualizacaoGlobal": "2026-09-15T04:01:03",
+    "usuarioNome": "Compras.gov.br"
+}

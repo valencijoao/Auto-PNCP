@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/55356653000108/compras/2026/262/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/55356653000108/compras/2026/262/arquivos/5",
+        "statusAtivo": true,
+        "cnpj": "55356653000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 262,
+        "dataPublicacaoPncp": "2026-11-09T16:05:14",
+        "sequencialDocumento": 5,
+        "titulo": "Edital.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/55356653000108/compras/2026/262/arquivos/6",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/55356653000108/compras/2026/262/arquivos/6",
+        "statusAtivo": true,
+        "cnpj": "55356653000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 262,
+        "dataPublicacaoPncp": "2026-11-09T16:05:23",
+        "sequencialDocumento": 6,
+        "titulo": "TR_UNIFICADO_OXIGENIO_08_10_2026.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/55356653000108/compras/2026/262/arquivos/7",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/55356653000108/compras/2026/262/arquivos/7",
+        "statusAtivo": true,
+        "cnpj": "55356653000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 262,
+        "dataPublicacaoPncp": "2026-11-09T16:05:36",
+        "sequencialDocumento": 7,
+        "titulo": "ETP_Oxigenoterapia_DEFINITIVO_08_10_2026.pdf",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "tipoDocumentoId": 7
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/55356653000108/compras/2026/262/arquivos/8",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/55356653000108/compras/2026/262/arquivos/8",
+        "statusAtivo": true,
+        "cnpj": "55356653000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 262,
+        "dataPublicacaoPncp": "2026-11-09T16:05:47",
+        "sequencialDocumento": 8,
+        "titulo": "licitacaoformulario2.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/55356653000108/compras/2026/262/arquivos/9",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/55356653000108/compras/2026/262/arquivos/9",
+        "statusAtivo": true,
+        "cnpj": "55356653000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 262,
+        "dataPublicacaoPncp": "2026-11-09T16:06:02",
+        "sequencialDocumento": 9,
+        "titulo": "11853_minuta_contrato.pdf",
+        "tipoDocumentoNome": "Minuta do Contrato",
+        "tipoDocumentoDescricao": "Minuta do Contrato",
+        "tipoDocumentoId": 3
+    }
+]

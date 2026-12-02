@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 80000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "32479123000143-1-000141/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15305005000352026",
+    "linkProcessoEletronico": "https://protocolo.ufes.br/#/documentos/6319886/",
+    "anoCompra": 2026,
+    "sequencialCompra": 141,
+    "numeroCompra": "35",
+    "processo": "23068.030049/2026-55",
+    "orgaoEntidade": {
+        "cnpj": "32479123000143",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DO ESPIRITO SANTO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Espírito Santo",
+        "ufSigla": "ES",
+        "municipioNome": "Alegre",
+        "codigoUnidade": "153050",
+        "nomeUnidade": "CENTRO DE CIÊNCIAS AGRÁRIAS DA UFES",
+        "codigoIbge": "3200201"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de nitrogênio líquido.",
+    "informacaoComplementar": "Se houver divergências entre a descrição e as quantidades dos itens divulgada no site Compras.gov.br, que constará nas notas de empenhos a serem emitidas após a homologação da licitação, e o que consta no Termo de Referência/EDITAL, prevalecerá o que consta no Termo de Referência/EDITAL. Os produtos deverão ser ofertados conforme: condições, quantidades, especificações e exigências contidas no Termo de Referência.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-11T04:03:03"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-11T04:03:02",
+    "dataAberturaProposta": "2026-09-11T08:00:00",
+    "dataEncerramentoProposta": "2026-09-23T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-11T04:03:02",
+    "dataAtualizacao": "2026-09-11T04:03:02",
+    "dataAtualizacaoGlobal": "2026-09-11T04:25:04",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/17935396000161/compras/2026/166/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17935396000161/compras/2026/166/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-22T16:10:41",
+        "cnpj": "17935396000161",
+        "anoCompra": 2026,
+        "sequencialCompra": 166,
+        "sequencialDocumento": 1,
+        "titulo": "Capa-Licitacao",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/17935396000161/compras/2026/166/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17935396000161/compras/2026/166/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-22T16:11:02",
+        "cnpj": "17935396000161",
+        "anoCompra": 2026,
+        "sequencialCompra": 166,
+        "sequencialDocumento": 2,
+        "titulo": "2---Edital-Concentradores-de-Oxigenio-pos-pa...",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/17935396000161/compras/2026/166/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17935396000161/compras/2026/166/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-24T16:26:54",
+        "cnpj": "17935396000161",
+        "anoCompra": 2026,
+        "sequencialCompra": 166,
+        "sequencialDocumento": 3,
+        "titulo": "2---Edital-Concentradores-de-Oxigenio---REPU...",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

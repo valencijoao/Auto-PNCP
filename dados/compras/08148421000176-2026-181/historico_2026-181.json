@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-11-19T11:52:28",
+        "itemResultadoSequencial": null,
+        "itemResultadoNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "itemNumero": null,
+        "usuarioNome": "TOP DOWN CONSULTORIA LTDA",
+        "compraOrgaoCnpj": "08148421000176",
+        "categoriaLogManutencaoNome": "Contratação",
+        "compraAno": 2026,
+        "compraSequencial": 181,
+        "tipoLogManutencaoNome": "Inclusão"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-11-19T11:52:29",
+        "itemResultadoSequencial": null,
+        "itemResultadoNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "06+-+Edital+e+Anexos+Aquisi%c3%a7%c3%a3o+Unidade+M%c3%b3vel+Odontol%c3%b3gica",
+        "documentoSequencial": 1,
+        "itemNumero": null,
+        "usuarioNome": "TOP DOWN CONSULTORIA LTDA",
+        "compraOrgaoCnpj": "08148421000176",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "compraAno": 2026,
+        "compraSequencial": 181,
+        "tipoLogManutencaoNome": "Inclusão"
+    }
+]

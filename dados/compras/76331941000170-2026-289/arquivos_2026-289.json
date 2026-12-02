@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76331941000170/compras/2026/289/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76331941000170/compras/2026/289/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T11:42:47",
+        "cnpj": "76331941000170",
+        "anoCompra": 2026,
+        "sequencialCompra": 289,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL  PREGAO 0472026",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

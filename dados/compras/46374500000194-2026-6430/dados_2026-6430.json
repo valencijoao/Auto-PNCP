@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 638382000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46374500000194-1-006430/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09010205000332026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=116761446",
+    "anoCompra": 2026,
+    "sequencialCompra": 6430,
+    "numeroCompra": "33",
+    "processo": "024.00027987/2026-70",
+    "orgaoEntidade": {
+        "cnpj": "46374500000194",
+        "razaoSocial": "SECRETARIA DE ESTADO DA SAUDE",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "nomeUnidade": "ESP-COORD. GERAL ADMINIST. - CGA",
+        "codigoUnidade": "090102",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "RENOVAÇÃO DE ATA DE REGISTRO DE PREÇOS DE VEÍCULOS TIPO AMBULÂNCIA DE SIMPLES REMOÇÃO E DE VANS",
+    "informacaoComplementar": "VEÍCULOS TIPO AMBULÂNCIA DE SIMPLES REMOÇÃO E DE VANS - 33/2026 - IRP 021/2026",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-07T14:22:51"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-08-07T14:22:51",
+    "dataAberturaProposta": "2026-10-13T08:00:00",
+    "dataEncerramentoProposta": "2026-10-23T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-07T14:22:51",
+    "dataAtualizacao": "2026-10-09T18:21:03",
+    "dataAtualizacaoGlobal": "2026-10-09T18:21:03",
+    "usuarioNome": "Compras.gov.br"
+}

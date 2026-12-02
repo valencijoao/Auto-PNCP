@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-15T10:45:27",
+        "categoriaLogManutencaoNome": "Contratação",
+        "usuarioNome": "Licitanet Licitações Eletrônicas LTDA",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "03788239000166",
+        "compraAno": 2026,
+        "compraSequencial": 252,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-15T10:45:28",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "usuarioNome": "Licitanet Licitações Eletrônicas LTDA",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "0_pe_0722026_rp_aquisicao_de_oxigenio_medicinal_1792069001.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "03788239000166",
+        "compraAno": 2026,
+        "compraSequencial": 252,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

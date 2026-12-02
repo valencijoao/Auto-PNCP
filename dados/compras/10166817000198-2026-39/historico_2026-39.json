@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-22T12:01:11",
+        "documentoSequencial": null,
+        "documentoTitulo": null,
+        "compraOrgaoCnpj": "10166817000198",
+        "compraAno": 2026,
+        "compraSequencial": 39,
+        "itemResultadoNumero": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemResultadoSequencial": null,
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "documentoTipo": null,
+        "itemNumero": null,
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-22T12:01:11",
+        "documentoSequencial": 1,
+        "documentoTitulo": "9__Edital_PE_Aquisicao_Carro_Cesto_Nazare_da_Mata",
+        "compraOrgaoCnpj": "10166817000198",
+        "compraAno": 2026,
+        "compraSequencial": 39,
+        "itemResultadoNumero": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemResultadoSequencial": null,
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "documentoTipo": "Edital",
+        "itemNumero": null,
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-21T15:29:22",
+        "usuarioNome": "CONTASS SISTEMAS PUBLICOS LTDA",
+        "categoriaLogManutencaoNome": "Contratação",
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "compraOrgaoCnpj": "01612477000190",
+        "compraAno": 2026,
+        "compraSequencial": 16,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-21T15:29:23",
+        "usuarioNome": "CONTASS SISTEMAS PUBLICOS LTDA",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "P.L N? 060-2026 - P.E SRP N? 011-2026 - GASES MEDICINAIS.pdf",
+        "documentoSequencial": 1,
+        "compraOrgaoCnpj": "01612477000190",
+        "compraAno": 2026,
+        "compraSequencial": 16,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1233154.91,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "05659015000180-1-000046/2026",
+    "linkSistemaOrigem": null,
+    "linkProcessoEletronico": "https://processos.prefeitura.sp.gov.br/Forms/principal.aspx",
+    "anoCompra": 2026,
+    "sequencialCompra": 46,
+    "numeroCompra": "48",
+    "processo": "6042.2026/0004673-1",
+    "orgaoEntidade": {
+        "cnpj": "05659015000180",
+        "razaoSocial": "SUBPREFEITURA JABAQUARA",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoIbge": "3550308",
+        "codigoUnidade": "925078",
+        "nomeUnidade": "PMSP - SUBPREFEITURA JABAQUARA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 5,
+    "modalidadeNome": "Concorrência - Presencial",
+    "justificativaPresencial": "Portaria 16/2023 de SIURB e Decreto Municipal 62.100",
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, II ",
+        "descricao": "concorrência: modalidade de licitação para contratação de bens e serviços especiais e de obras e serviços comuns e especiais de engenharia",
+        "codigo": 2
+    },
+    "objetoCompra": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM ENGENHARIA OU ARQUITETURA PARA EXECUÇÃO DE SERVIÇOS COMUNS DE REVITALIZAÇÃO DE ÁREA PÚBLICA",
+    "informacaoComplementar": "Verificar EDITAL e ANEXO",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-05T19:21:19"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-05T19:21:18",
+    "dataAberturaProposta": "2026-10-06T08:00:00",
+    "dataEncerramentoProposta": "2026-10-22T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-05T19:21:18",
+    "dataAtualizacao": "2026-10-05T19:25:19",
+    "dataAtualizacaoGlobal": "2026-10-05T19:25:19",
+    "usuarioNome": "Compras.gov.br"
+}

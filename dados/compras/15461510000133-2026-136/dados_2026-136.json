@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 2021928.18,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "15461510000133-1-000136/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15405405003572026",
+    "linkProcessoEletronico": "https://sei.ufms.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?iI3OtHvPArITY997V09rhsSkbDKbaYSycOHqqF2xsM0IaDkkEyJpus7kCPb435VNEAb16AAxmJKUdrsNWVIqQ3beUWSAhxcRFITppAGqxNX_q7JV0IGK-zA7ubDr_7am",
+    "anoCompra": 2026,
+    "sequencialCompra": 136,
+    "numeroCompra": "357",
+    "processo": "23104.013321/2026-59",
+    "orgaoEntidade": {
+        "cnpj": "15461510000133",
+        "razaoSocial": "FUNDACAO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Mato Grosso do Sul",
+        "ufSigla": "MS",
+        "municipioNome": "Campo Grande",
+        "codigoIbge": "5002704",
+        "codigoUnidade": "154054",
+        "nomeUnidade": "FUNDACAO UNIVERS.FEDERAL/MS"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Aquisição de Gases Especiais com fornecimento, em comodato, de cilindros e tanques",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-30T04:00:05"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-30T04:00:04",
+    "dataAberturaProposta": "2026-09-30T08:00:00",
+    "dataEncerramentoProposta": "2026-10-13T09:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-30T04:00:04",
+    "dataAtualizacao": "2026-09-30T04:00:04",
+    "dataAtualizacaoGlobal": "2026-09-30T04:04:31",
+    "usuarioNome": "Compras.gov.br"
+}

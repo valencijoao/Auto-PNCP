@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/03238888000193/compras/2026/24/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03238888000193/compras/2026/24/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-28T15:12:31",
+        "cnpj": "03238888000193",
+        "anoCompra": 2026,
+        "sequencialCompra": 24,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_PE_006-2026_-_Assinado_.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/03238888000193/compras/2026/24/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03238888000193/compras/2026/24/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-28T15:12:33",
+        "cnpj": "03238888000193",
+        "anoCompra": 2026,
+        "sequencialCompra": 24,
+        "sequencialDocumento": 2,
+        "titulo": "1__RETIFICA__O_E_PRORROGA__O_EDITAL_PE_006-2026_-_Assinado_.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/03238888000193/compras/2026/24/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03238888000193/compras/2026/24/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-09T14:42:58",
+        "cnpj": "03238888000193",
+        "anoCompra": 2026,
+        "sequencialCompra": 24,
+        "sequencialDocumento": 3,
+        "titulo": "DECIS_O_ADMINISTRATIVA_-_Impugna__o_AHO_FRANCE_LTDA_-_Assinado.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/03238888000193/compras/2026/24/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03238888000193/compras/2026/24/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-09T20:07:27",
+        "cnpj": "03238888000193",
+        "anoCompra": 2026,
+        "sequencialCompra": 24,
+        "sequencialDocumento": 4,
+        "titulo": "2__RETIFICAC__807_A__771_O_E_PRORROGAC__807_A__771_O_EDITAL_PE_006-2026_-_Assinado_.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

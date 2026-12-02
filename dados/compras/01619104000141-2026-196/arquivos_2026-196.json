@@ -1,0 +1,30 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01619104000141/compras/2026/196/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01619104000141/compras/2026/196/arquivos/1",
+        "tipoDocumentoId": 16,
+        "statusAtivo": true,
+        "cnpj": "01619104000141",
+        "anoCompra": 2026,
+        "sequencialCompra": 196,
+        "dataPublicacaoPncp": "2026-11-10T09:44:41",
+        "sequencialDocumento": 1,
+        "titulo": "Aviso - Edital Pregao Eletronico 105-2026-PMQC..pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01619104000141/compras/2026/196/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01619104000141/compras/2026/196/arquivos/2",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "cnpj": "01619104000141",
+        "anoCompra": 2026,
+        "sequencialCompra": 196,
+        "dataPublicacaoPncp": "2026-11-10T09:45:03",
+        "sequencialDocumento": 2,
+        "titulo": "Edital - Pregao Eletronico 105-2026-PMQC..pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

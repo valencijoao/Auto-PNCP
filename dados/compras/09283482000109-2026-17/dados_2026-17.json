@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 6370927.38,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "09283482000109-1-000017/2026",
+    "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]86VEs81Mi3VCtnd7iunouNAXd8L47dN7UcOroSMjpaZzMwfwajGG1E7e3QgKh1bnPkq47FufBsjEA1f3pr/rSGrwASDYa/GQ6lbRK/SUejw=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 17,
+    "numeroCompra": "05",
+    "processo": "001298/2026",
+    "orgaoEntidade": {
+        "cnpj": "09283482000109",
+        "razaoSocial": "CAMARA MUNICIPAL DE JOAO PESSOA",
+        "poderId": "L",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraíba",
+        "codigoUnidade": "1",
+        "nomeUnidade": "Câmara Municipal de João Pessoa",
+        "ufSigla": "PB",
+        "municipioNome": "João Pessoa",
+        "codigoIbge": "2507507"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para a prestação de serviços de assistência à saúde suplementar (Operadora de Plano de Saúde), com cobertura médico-hospitalar, abrangência nacional, acomodação em padrão apartamento e sem coparticipação, para atender às necessidades dos vereadores e servidores ativos, dependentes e demais beneficiários da Câmara Municipal de João Pessoa.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-31T11:37:29"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-31T11:37:28",
+    "dataAberturaProposta": "2026-09-01T00:00:00",
+    "dataEncerramentoProposta": "2026-09-16T09:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-31T11:37:28",
+    "dataAtualizacao": "2026-08-31T11:37:28",
+    "dataAtualizacaoGlobal": "2026-08-31T12:05:08",
+    "usuarioNome": "Bolsa Nacional De Compras - BNC"
+}

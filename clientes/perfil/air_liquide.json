@@ -1,0 +1,144 @@
+{
+    "cliente": "Air Liquide",
+    "identidade": {
+        "nome_oficial": "Air Liquide Brasil",
+        "cnpj": "00.331.788/0001-19",
+        "site_oficial": "https://br.airliquide.com",
+        "resumo": "Air Liquide é uma empresa francesa que atua no segmento de gases industriais. A Air Liquide presta serviços para várias indústrias, incluindo fabricantes de produtos médicos, químicos e eletrônicos."
+  },
+    "produtos_servicos": [
+    {
+      "categoria": "gases_industriais",
+      "itens": [
+        {
+          "nome": "Acetileno",
+          "termos_associados": ["acetileno"]
+        },
+        {
+          "nome": "Argônio",
+          "termos_associados": ["argônio", "argônio industrial"]
+        },
+        {
+          "nome": "Dióxido de carbono",
+          "termos_associados": ["dióxido de carbono", "CO2", "gás carbônico"]
+        },
+        {
+          "nome": "Hidrogênio",
+          "termos_associados": ["hidrogênio", "H2"]
+        },
+        {
+          "nome": "Hélio",
+          "termos_associados": ["hélio", "He"]
+        },
+        {
+          "nome": "Nitrogênio",
+          "termos_associados": ["nitrogênio", "N2"]
+        },
+        {
+          "nome": "Oxigênio",
+          "termos_associados": ["oxigênio", "O2"]
+        }
+      ]
+    },
+    {
+      "categoria": "linhas_de_produtos",
+      "itens": [
+        {"nome": "ALIGAL", "termos_associados": ["ALIGAL"]},
+        {"nome": "ARCAL", "termos_associados": ["ARCAL"]},
+        {"nome": "AZETHYL", "termos_associados": ["AZETHYL"]},
+        {"nome": "FLAMAL", "termos_associados": ["FLAMAL"]},
+        {"nome": "LASAL", "termos_associados": ["LASAL"]},
+        {"nome": "SPRAL", "termos_associados": ["SPRAL"]},
+        {"nome": "ALPHAGAZ gases puros", "termos_associados": ["ALPHAGAZ", "gases puros"]},
+        {"nome": "ALPHAGAZ misturas", "termos_associados": ["ALPHAGAZ", "mistura gasosa"]},
+        {"nome": "CALGAZ", "termos_associados": ["CALGAZ", "gás de calibração"]}
+      ]
+    },
+    {
+      "categoria": "gases_medicinais",
+      "itens": [
+        {
+          "nome": "Oxigênio medicinal",
+          "termos_associados": ["oxigênio medicinal", "O2 medicinal"]
+        },
+        {
+          "nome": "Ar sintético medicinal",
+          "termos_associados": ["ar sintético medicinal", "ar medicinal"]
+        },
+        {
+          "nome": "Óxido nítrico medicinal",
+          "termos_associados": ["óxido nítrico medicinal", "NO medicinal"]
+        },
+        {
+          "nome": "Dióxido de carbono medicinal",
+          "termos_associados": ["dióxido de carbono medicinal", "CO2 medicinal"]
+        },
+        {
+          "nome": "Óxido nitroso medicinal",
+          "termos_associados": ["óxido nitroso medicinal", "N2O medicinal"]
+        },
+        {
+          "nome": "Cilindros portáteis de oxigênio Intelli-OX e Ez-OX",
+          "termos_associados": ["Intelli-OX", "Ez-OX", "cilindro portátil de oxigênio"]
+        }
+            ]
+    }
+                    ],
+  
+        "equipamentos_e_servicos": [
+            {
+        "nome": "Reguladores e equipamentos de gasoterapia",
+        "termos_associados": ["regulador de gás", "gasoterapia"]
+            },
+            {
+        "nome": "Painéis de alarme e painéis hospitalares de gases",
+        "termos_associados": ["painel de alarme", "painel hospitalar", "régua de gases"]
+            },
+            {
+        "nome": "Projeto e instalação de redes de gases medicinais",
+        "termos_associados": ["rede de gases medicinais", "instalação de gases hospitalares"]
+            },
+            {
+        "nome": "ModulAir",
+        "termos_associados": ["geração de ar medicinal", "ModulAir"]
+            },
+            {
+        "nome": "ModulVide",
+        "termos_associados": ["vácuo clínico", "ModulVide"]
+            }
+        ],
+
+        "formas_de_fornecimento": [
+            "cilindros",
+            "dewars",
+            "containers para gases líquidos",
+            "fornecimento a granel",
+            "produção on-site",
+            "gasodutos"
+        ],
+        
+        "aplicacoes": [
+            "soldagem",
+            "corte a laser",
+            "análise e controle de qualidade",
+            "embalagem sob atmosfera modificada",
+            "carbonatação",
+            "tratamento de água",
+            "controle de emissões"
+        ],
+
+    
+    "especificacoes": {
+        "restricoes": []
+     },
+  
+  "fontes": [
+    "https://br.airliquide.com/produtos-e-servicos/nossos-gases",
+    "https://br.healthcare.airliquide.com/nossas-solucoes/gases-medicinais",
+    "https://br.healthcare.airliquide.com/nossas-solucoes/sistema-de-distribuicao-de-gases-medicinais",
+    "https://br.airliquide.com/produtos-e-servicos/modos-de-fornecimento"
+  ],
+ 
+  "consultado_em": "2026-11-11"
+}
+

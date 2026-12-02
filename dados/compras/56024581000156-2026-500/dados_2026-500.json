@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 20208.16,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "56024581000156-1-000500/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98696906002732026",
+    "linkProcessoEletronico": "https://processodigital.ribeiraopreto.sp.gov.br/atendimento/inicio",
+    "anoCompra": 2026,
+    "sequencialCompra": 500,
+    "numeroCompra": "273",
+    "processo": "2026/222017",
+    "orgaoEntidade": {
+        "cnpj": "56024581000156",
+        "razaoSocial": "MUNICIPIO DE RIBEIRAO PRETO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Ribeirão Preto",
+        "codigoUnidade": "986969",
+        "codigoIbge": "3543402",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE RIBEIRAO PRETO - SP"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "codigo": 19
+    },
+    "objetoCompra": "Contratação de serviços, aquisição de itens e fornecimento de kit lanche para Conferência Municipal dos Direitos da Criança e do Adolescente.",
+    "informacaoComplementar": "Obs 1: HAVENDO DIVERGÊNCIA ENTRE AS ESPECIFICAÇÕES CONSTANTES NO SISTEMA COMPRAS.GOV E AS DO TERMO DE REFERÊNCIA, PREVALECERÃO AS ESPECIFICAÇÕES DO TERMO DE REFERÊNCIA\n\nOBS 2: As empresas arrematantes deverão formalizar proposta comercial conforme ANEXO I do respectivo Aviso de Contratação Direta, ou seja, discriminando valores, unitário e total, de cada item, com a observação dos seus valores estimados.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-05T17:12:53"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-05T17:12:53",
+    "dataAberturaProposta": "2026-11-05T17:30:00",
+    "dataEncerramentoProposta": "2026-11-11T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-05T17:12:53",
+    "dataAtualizacao": "2026-11-05T17:12:53",
+    "dataAtualizacaoGlobal": "2026-11-05T17:13:55",
+    "usuarioNome": "Compras.gov.br"
+}

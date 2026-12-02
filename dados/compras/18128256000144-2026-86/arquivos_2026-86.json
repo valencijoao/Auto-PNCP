@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18128256000144/compras/2026/86/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18128256000144/compras/2026/86/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-02T10:00:04",
+        "cnpj": "18128256000144",
+        "anoCompra": 2026,
+        "sequencialCompra": 86,
+        "sequencialDocumento": 1,
+        "titulo": "Edital__recarga_de_oxigenio_e_locacao_de_aparelhos_2026.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

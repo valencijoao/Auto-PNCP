@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 727465.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "04293700000172-1-000260/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92500605002232026",
+    "linkProcessoEletronico": "https://sei.tjro.jus.br/sei/modulos/pesquisa/md_pesq_processo_pesquisar.php?acao_externa=protocolo_pesquisar&acao_origem_externa=protocolo_pesquisar&id_orgao_acesso_externo=0",
+    "anoCompra": 2026,
+    "sequencialCompra": 260,
+    "numeroCompra": "223",
+    "processo": "0001342-11.2026.8.22.8000",
+    "orgaoEntidade": {
+        "cnpj": "04293700000172",
+        "razaoSocial": "TRIBUNAL DE JUSTICA DO ESTADO DE RONDONIA",
+        "poderId": "J",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rondônia",
+        "ufSigla": "RO",
+        "municipioNome": "Porto Velho",
+        "nomeUnidade": "TRIBUNAL DE JUSTIÇA DO ESTADO DE RONDÔNIA",
+        "codigoUnidade": "925006",
+        "codigoIbge": "1100205"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de material permanente (veículo tipo caminhão) para atender o Tribunal de Justiça do Estado de Rondônia",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-20T14:43:36"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-20T14:43:36",
+    "dataAberturaProposta": "2026-10-21T08:00:00",
+    "dataEncerramentoProposta": "2026-11-05T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-20T14:43:36",
+    "dataAtualizacao": "2026-10-20T14:43:36",
+    "dataAtualizacaoGlobal": "2026-10-20T14:44:36",
+    "usuarioNome": "Compras.gov.br"
+}

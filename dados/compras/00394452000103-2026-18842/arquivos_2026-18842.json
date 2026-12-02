@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/18842/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/18842/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-28T04:03:04",
+        "cnpj": "00394452000103",
+        "anoCompra": 2026,
+        "sequencialCompra": 18842,
+        "sequencialDocumento": 1,
+        "titulo": "01. Edital Pregao Nr 32.zip",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoNome": "Edital"
+    }
+]

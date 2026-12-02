@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-08-26T11:50:48",
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "12332987000120",
+        "compraAno": 2026,
+        "compraSequencial": 51,
+        "itemNumero": null,
+        "itemResultadoNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação",
+        "usuarioNome": "Bolsa Nacional De Compras - BNC"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-08-26T11:50:48",
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "12332987000120",
+        "compraAno": 2026,
+        "compraSequencial": 51,
+        "itemNumero": null,
+        "itemResultadoNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "18._EDITAL_PE_15__2026__AQUISIO_DE_VECULOS",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "usuarioNome": "Bolsa Nacional De Compras - BNC"
+    }
+]

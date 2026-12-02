@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/54801121000161/compras/2026/102/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/54801121000161/compras/2026/102/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-24T09:33:02",
+        "cnpj": "54801121000161",
+        "anoCompra": 2026,
+        "sequencialCompra": 102,
+        "sequencialDocumento": 1,
+        "titulo": "Edital__Prego_Eletrnico_n._292026__OXIGNIO_MEDICINAL",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

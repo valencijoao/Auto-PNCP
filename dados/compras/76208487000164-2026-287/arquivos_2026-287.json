@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76208487000164/compras/2026/287/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76208487000164/compras/2026/287/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-11T13:07:44",
+        "cnpj": "76208487000164",
+        "anoCompra": 2026,
+        "sequencialCompra": 287,
+        "sequencialDocumento": 1,
+        "titulo": "PREGAO 099 2026 - ELETRONICO - AQUISICAO DE CAMINHAO COMPACTADOR.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76208487000164/compras/2026/287/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76208487000164/compras/2026/287/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-14T14:46:27",
+        "cnpj": "76208487000164",
+        "anoCompra": 2026,
+        "sequencialCompra": 287,
+        "sequencialDocumento": 2,
+        "titulo": "PREGAO N 099 2026 - ELETRONICO - FASE INTERNA.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76208487000164/compras/2026/287/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76208487000164/compras/2026/287/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-28T14:23:02",
+        "cnpj": "76208487000164",
+        "anoCompra": 2026,
+        "sequencialCompra": 287,
+        "sequencialDocumento": 3,
+        "titulo": "PREGAO 099 2026 - ELETRONICO - AQUISICAO DE CAMINHAO COMPACTADOR REPUBLICADO.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76208487000164/compras/2026/287/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76208487000164/compras/2026/287/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-28T14:23:09",
+        "cnpj": "76208487000164",
+        "anoCompra": 2026,
+        "sequencialCompra": 287,
+        "sequencialDocumento": 4,
+        "titulo": "AVISO DE LICITACAO - PREGAO 099 2026 - ELETRONICO - AQU. CAMINHAO COMPACTADOR REPUBLICADO.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76208487000164/compras/2026/287/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76208487000164/compras/2026/287/arquivos/5",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-29T14:08:23",
+        "cnpj": "76208487000164",
+        "anoCompra": 2026,
+        "sequencialCompra": 287,
+        "sequencialDocumento": 5,
+        "titulo": "PREGAO N 099 2026 - ELETRONICO - FASE INTERNA1.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

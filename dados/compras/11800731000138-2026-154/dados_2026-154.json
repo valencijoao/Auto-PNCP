@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 15400.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "11800731000138-1-000154/2026",
+    "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]OwmdWaDb0j685whleQsDtVs1b86bdEvEsWSOlLFkWWHFGiV/LvpGsw0gn9qMtZvStDoYJhjtIMA4WOrAVLuK9uW62S02v7Uf6tIQL8YTRKI=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 154,
+    "numeroCompra": "PE 291",
+    "processo": "RSD-020116/005310/2026",
+    "orgaoEntidade": {
+        "cnpj": "11800731000138",
+        "razaoSocial": "FUNDO MUNICIPAL DE SAUDE/SUS DO MUNICIPIO DE RESENDE",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "codigoUnidade": "1405",
+        "nomeUnidade": "FUNDO MUNICIPAL DE SAÚDE DE RESENDE - SUS",
+        "ufSigla": "RJ",
+        "municipioNome": "Resende",
+        "codigoIbge": "3304201"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "RSD-020116/005310/2026 - AQUISIÇÃO DOS EQUIPAMENTOS BIPAP E CPAP, PARA ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE - SMS.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-12T10:27:23"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-12T10:27:23",
+    "dataAberturaProposta": "2026-08-14T08:00:00",
+    "dataEncerramentoProposta": "2026-08-26T13:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-12T10:27:23",
+    "dataAtualizacao": "2026-08-12T10:27:23",
+    "dataAtualizacaoGlobal": "2026-08-12T10:27:23",
+    "usuarioNome": "Bolsa Nacional De Compras - BNC"
+}

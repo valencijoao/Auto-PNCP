@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 128608.32,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "79151312000156-1-000721/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92676405002252026",
+    "linkProcessoEletronico": "https://www.eprotocolo.pr.gov.br",
+    "anoCompra": 2026,
+    "sequencialCompra": 721,
+    "numeroCompra": "225",
+    "processo": "26.396.210-9",
+    "orgaoEntidade": {
+        "cnpj": "79151312000156",
+        "razaoSocial": "UNIVERSIDADE ESTADUAL DE MARINGA",
+        "esferaId": "E",
+        "poderId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Maringá",
+        "codigoIbge": "4115200",
+        "codigoUnidade": "926764",
+        "nomeUnidade": "UNIVERSIDADE ESTADUAL DE MARINGA - PR"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para locação de sistema automatizado de urinálise, com fornecimento de reagentes, controles, calibradores, insumos, acessórios, instalação, treinamento, manutenção preventiva e corretiva, suporte técnico e demais itens necessários à execução dos exames, pelo período de 12 meses podendo ser prorrogado na forma legal. Conforme descrição detalhada no Termo de Referência.",
+    "informacaoComplementar": "Conforme Edital de Pregão Eletrônico 225/2026-HUM e Termo de Referência.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-05T14:26:37"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-05T14:26:36",
+    "dataAberturaProposta": "2026-10-06T08:00:00",
+    "dataEncerramentoProposta": "2026-10-22T08:29:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-05T14:26:36",
+    "dataAtualizacao": "2026-10-05T14:26:36",
+    "dataAtualizacaoGlobal": "2026-10-05T14:27:37",
+    "usuarioNome": "Compras.gov.br"
+}

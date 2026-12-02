@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-14T15:04:15",
+        "categoriaLogManutencaoNome": "Contratação",
+        "compraOrgaoCnpj": "46965083000154",
+        "compraAno": 2026,
+        "compraSequencial": 120,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "usuarioNome": "BLL Compras",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-14T15:04:15",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "compraOrgaoCnpj": "46965083000154",
+        "compraAno": 2026,
+        "compraSequencial": 120,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "usuarioNome": "BLL Compras",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Edital_PE_2626__AQUISIO_DE_BOMBAS_DOSADORAS_MULTIFUNO__AMPLA",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão"
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/33781055000135/compras/2026/1763/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/33781055000135/compras/2026/1763/arquivos/2",
+        "tipoDocumentoId": 7,
+        "statusAtivo": true,
+        "cnpj": "33781055000135",
+        "anoCompra": 2026,
+        "sequencialCompra": 1763,
+        "dataPublicacaoPncp": "2026-10-15T04:01:04",
+        "sequencialDocumento": 2,
+        "titulo": "236/2026.pdf",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/33781055000135/compras/2026/1763/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/33781055000135/compras/2026/1763/arquivos/3",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "cnpj": "33781055000135",
+        "anoCompra": 2026,
+        "sequencialCompra": 1763,
+        "dataPublicacaoPncp": "2026-10-21T04:01:29",
+        "sequencialDocumento": 3,
+        "titulo": "COMPILADO - Edital 872-2026 e ANEXOS - proc.357-2024 - versao PUBLICADA COM ITENS CANCELADOS.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

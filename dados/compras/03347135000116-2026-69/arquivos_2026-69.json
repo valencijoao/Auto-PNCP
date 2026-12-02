@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/03347135000116/compras/2026/69/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03347135000116/compras/2026/69/arquivos/1",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-25T10:04:52",
+        "cnpj": "03347135000116",
+        "anoCompra": 2026,
+        "sequencialCompra": 69,
+        "sequencialDocumento": 1,
+        "titulo": "Edital_Preg._Elet._no_033-2026_-_AQUISICAO_DE_ONIB.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

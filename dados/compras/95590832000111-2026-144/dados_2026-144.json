@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 36940.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "95590832000111-1-000144/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98549505000302026",
+    "linkProcessoEletronico": "https://portal-prefeitura-pinhal.equiplano.cloud/relatorio/licitacao-contrato/licitacoes/licitacoes",
+    "anoCompra": 2026,
+    "sequencialCompra": 144,
+    "numeroCompra": "30",
+    "processo": "63",
+    "orgaoEntidade": {
+        "cnpj": "95590832000111",
+        "razaoSocial": "MUNICIPIO DE PINHAL DO SAO BENTO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Pinhal de São Bento",
+        "codigoUnidade": "985495",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE PINHAL DE SÃO BENTO",
+        "codigoIbge": "4119251"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de nitrogênio líquido para disponibilização e utilização conforme a demanda da Secretaria de desenvolvimento agrícola e pecuária deste Município.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-05T16:38:56"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-05T16:38:56",
+    "dataAberturaProposta": "2026-11-06T08:00:00",
+    "dataEncerramentoProposta": "2026-11-24T14:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-05T16:38:56",
+    "dataAtualizacao": "2026-11-05T16:38:56",
+    "dataAtualizacaoGlobal": "2026-11-05T16:39:57",
+    "usuarioNome": "Compras.gov.br"
+}

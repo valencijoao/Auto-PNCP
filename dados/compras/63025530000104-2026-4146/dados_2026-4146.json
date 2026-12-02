@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 78046.85,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "63025530000104-1-004146/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=10211705000902026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=arvore_visualizar&acao_origem=procedimento_visualizar&id_procedimento=120205031&infra_sistema=100000100&infra_unidade_atual=110049746&infra_hash=47ae6af3a8b04338be32a56e47ef837f2aa6504ebc6f9d8fd72020953ac24644",
+    "anoCompra": 2026,
+    "sequencialCompra": 4146,
+    "numeroCompra": "90",
+    "processo": "154.00005191/2026-16",
+    "orgaoEntidade": {
+        "cnpj": "63025530000104",
+        "razaoSocial": "UNIVERSIDADE DE SAO PAULO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Carlos",
+        "codigoIbge": "3548906",
+        "codigoUnidade": "102117",
+        "nomeUnidade": "ESP-ESCOLA DE ENGENHARIA DE SÃO CARLOS"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de Materiais de Laboratório, reagentes e relacionados para a Escola de Engenharia de São Carlos",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-16T17:55:16"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-16T17:55:16",
+    "dataAberturaProposta": "2026-10-20T09:00:00",
+    "dataEncerramentoProposta": "2026-11-05T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-16T17:55:16",
+    "dataAtualizacao": "2026-10-16T17:55:16",
+    "dataAtualizacaoGlobal": "2026-10-16T17:56:39",
+    "usuarioNome": "Compras.gov.br"
+}

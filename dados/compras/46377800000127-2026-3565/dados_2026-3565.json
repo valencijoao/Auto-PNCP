@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 3179.66,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46377800000127-1-003565/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=18032305000772026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 3565,
+    "numeroCompra": "77",
+    "processo": "20260456237",
+    "orgaoEntidade": {
+        "cnpj": "46377800000127",
+        "razaoSocial": "SAO PAULO SECRETARIA DA SEGURANCA PUBLICA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "180323",
+        "nomeUnidade": "ESP-PRESíDIO DA POL.MIL. \"ROMAO GOMES\" (PMRG)",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Recarga e manutenção de extintores",
+    "informacaoComplementar": "Recarga e manutenção de extintores",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-21T15:34:40"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-21T15:34:39",
+    "dataAberturaProposta": "2026-08-25T08:00:00",
+    "dataEncerramentoProposta": "2026-09-15T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-21T15:34:39",
+    "dataAtualizacao": "2026-08-21T15:34:39",
+    "dataAtualizacaoGlobal": "2026-08-21T15:35:40",
+    "usuarioNome": "Compras.gov.br"
+}

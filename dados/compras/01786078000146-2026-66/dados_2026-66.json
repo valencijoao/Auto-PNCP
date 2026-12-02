@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 184815.33,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "01786078000146-1-000066/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92589205002822026",
+    "linkProcessoEletronico": "https://sei.mpto.mp.br",
+    "anoCompra": 2026,
+    "sequencialCompra": 66,
+    "numeroCompra": "282",
+    "processo": "19.30.1036.0001582/2026-69",
+    "orgaoEntidade": {
+        "cnpj": "01786078000146",
+        "razaoSocial": "TOCANTINS PROCURADORIA GERAL DA JUSTICA",
+        "poderId": "J",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Tocantins",
+        "ufSigla": "TO",
+        "municipioNome": "Palmas",
+        "codigoUnidade": "925892",
+        "nomeUnidade": "ETO-PROCURADORIA GERAL DA JUSTIÇA TOCANTINS",
+        "codigoIbge": "1721000"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Aquisição de 1 (um) Sistema de Nobreak (UPS) de grande porte com capacidade de no mínimo 80 kVA / 80 kW, incluindo o fornecimento de equipamentos novos, banco de baterias de chumbo-ácido reguladas por válvula (VRLA), Serviços Especializados de Instalação, Configuração, Comissionamento, Garantia Integral e Suporte Técnico on-site por 60 (sessenta) meses, destinado à proteção da infraestrutura crítica do Data Center da Sede do Ministério Público do Estado do Tocantins (MPTO) em Palmas-TO.",
+    "informacaoComplementar": "Em caso de discordância existente entre as especificações do objeto descritas no CATMAT/CATSER e as constantes deste edital, prevalecerão as últimas.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-24T11:56:53"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-24T11:56:53",
+    "dataAberturaProposta": "2026-09-24T15:00:00",
+    "dataEncerramentoProposta": "2026-10-09T09:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-24T11:56:53",
+    "dataAtualizacao": "2026-09-24T11:56:53",
+    "dataAtualizacaoGlobal": "2026-09-24T11:57:54",
+    "usuarioNome": "Compras.gov.br"
+}

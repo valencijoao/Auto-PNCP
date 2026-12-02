@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 6715669.85,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394452000103-1-015138/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16010605003012026",
+    "linkProcessoEletronico": "https://www.comprasnet.gov.br/seguro/loginportal.asp",
+    "anoCompra": 2026,
+    "sequencialCompra": 15138,
+    "numeroCompra": "301",
+    "processo": "65308.001191/2026-65",
+    "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "razaoSocial": "COMANDO DO EXERCITO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Araguari",
+        "codigoUnidade": "160106",
+        "nomeUnidade": "2 BATALHAO FERROVIáRIO",
+        "codigoIbge": "3103504"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de materiais de sinalização e segurança viária para atender condições e necessidades do 2° Batalhão Ferroviário na execução das obras de cooperação.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-07-30T04:03:16"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-07-30T04:03:16",
+    "dataAberturaProposta": "2026-09-30T08:00:00",
+    "dataEncerramentoProposta": "2026-10-13T09:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-07-30T04:03:16",
+    "dataAtualizacao": "2026-09-30T04:04:04",
+    "dataAtualizacaoGlobal": "2026-09-30T04:04:04",
+    "usuarioNome": "Compras.gov.br"
+}

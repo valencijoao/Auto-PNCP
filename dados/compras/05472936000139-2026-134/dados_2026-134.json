@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 363844.95,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "05472936000139-1-000134/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92688805000272026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 134,
+    "numeroCompra": "27",
+    "processo": "2026-ETS-103607",
+    "orgaoEntidade": {
+        "cnpj": "05472936000139",
+        "razaoSocial": "SERVICO MUNICIPAL DE AGUA, SANEAMENTO BASICO E INFRA-ESTRUTURA",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Santa Catarina",
+        "ufSigla": "SC",
+        "municipioNome": "Itajaí",
+        "codigoIbge": "4208203",
+        "codigoUnidade": "926888",
+        "nomeUnidade": "SERVIÇO MUN. DE AGUA E SANEA BAS E INFRAE."
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de bombas dosadoras tipo peristálticas nas ETA´s do São Roque e Arapongas para produtos químicos",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-30T14:13:12"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-30T14:13:12",
+    "dataAberturaProposta": "2026-10-02T08:00:00",
+    "dataEncerramentoProposta": "2026-10-15T14:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-30T14:13:12",
+    "dataAtualizacao": "2026-09-30T14:13:12",
+    "dataAtualizacaoGlobal": "2026-09-30T14:14:30",
+    "usuarioNome": "Compras.gov.br"
+}

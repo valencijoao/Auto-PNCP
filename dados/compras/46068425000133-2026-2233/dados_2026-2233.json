@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "46068425000133-1-002233/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45016105025552026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 2233,
+    "numeroCompra": "2555",
+    "processo": "01-P-24810/2026",
+    "orgaoEntidade": {
+        "cnpj": "46068425000133",
+        "razaoSocial": "UNIVERSIDADE ESTADUAL DE CAMPINAS",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Campinas",
+        "codigoIbge": "3509502",
+        "codigoUnidade": "450161",
+        "nomeUnidade": "ESP-UNIVERSIDADE ESTADUAL DE CAMPINAS"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "PG DGA Nº 904646/2026 - Registro de Preços de Conjunto de CPAP neonatal",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-27T15:10:05"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-27T15:10:03",
+    "dataAberturaProposta": "2026-10-29T08:30:00",
+    "dataEncerramentoProposta": "2026-11-18T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-27T15:10:03",
+    "dataAtualizacao": "2026-10-27T15:10:03",
+    "dataAtualizacaoGlobal": "2026-10-27T15:11:07",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 326483.83,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "01072076000195-1-000119/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92622405000322026",
+    "linkProcessoEletronico": "https://sei.defensoria.ro.def.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=988704&infra_sistema=100000100&infra_unidade_atual=110000859&infra_hash=76a727b2fc05d3675faff009a0e978277bf44a0f978c66c267a34e22fc6b6ad8",
+    "anoCompra": 2026,
+    "sequencialCompra": 119,
+    "numeroCompra": "32",
+    "processo": "30011037142026",
+    "orgaoEntidade": {
+        "cnpj": "01072076000195",
+        "razaoSocial": "DEFENSORIA PUBLICA DO ESTADO DE RONDONIA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rondônia",
+        "ufSigla": "RO",
+        "municipioNome": "Porto Velho",
+        "codigoIbge": "1100205",
+        "nomeUnidade": "DEFENSORIA PUBLICA DO ESTADO DE RONDONIA",
+        "codigoUnidade": "926224"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de 01 (um) Veículo automotor tipo Furgão (Van de carga), sem vidros laterais na área de carga, compacto, 0 (zero) quilômetro, ano de fabricação/modelo não inferior ao da licitação, destinado a finalidades específicas dentro da estrutura administrativa da instituição, incluindo transporte de materiais, deslocamentos institucionais e apoio às atividades administrativas da Defensoria Pública do Estado de Rondônia.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-18T10:41:19"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-18T10:41:18",
+    "dataAberturaProposta": "2026-11-23T09:00:00",
+    "dataEncerramentoProposta": "2026-12-03T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-18T10:41:18",
+    "dataAtualizacao": "2026-11-18T10:41:18",
+    "dataAtualizacaoGlobal": "2026-11-18T10:42:22",
+    "usuarioNome": "Compras.gov.br"
+}

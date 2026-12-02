@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76950070000172/compras/2026/140/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76950070000172/compras/2026/140/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "76950070000172",
+        "anoCompra": 2026,
+        "sequencialCompra": 140,
+        "dataPublicacaoPncp": "2026-10-09T13:55:29",
+        "sequencialDocumento": 1,
+        "titulo": "PE 108 Oxigenio.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

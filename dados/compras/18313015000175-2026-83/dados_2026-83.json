@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 307750.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "18313015000175-1-000083/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98464305000432026",
+    "linkProcessoEletronico": "https://pncp.gov.br/app/editais?pagina=1&municipios=2610&q=&status=recebendo_proposta",
+    "anoCompra": 2026,
+    "sequencialCompra": 83,
+    "numeroCompra": "43",
+    "processo": "182",
+    "orgaoEntidade": {
+        "cnpj": "18313015000175",
+        "razaoSocial": "MUNICIPIO DE ITAGUARA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Itaguara",
+        "codigoIbge": "3132206",
+        "codigoUnidade": "984643",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE ITAGUARA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de 01 (um) veículo automotor novo (zero quilômetro), tipo van para transporte de passageiros (capacidade mínima de 16 lugares), destinado ao atendimento das demandas da Secretaria Municipal de Saúde, em cumprimento à Emenda Impositiva Parlamentar nº 10/2025.",
+    "informacaoComplementar": "Divergências na especificação do itens entre o ComprasGov e o edital/TR prevalecerá o Edital/TR.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-17T14:59:47"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-17T14:59:47",
+    "dataAberturaProposta": "2026-11-18T08:00:00",
+    "dataEncerramentoProposta": "2026-12-02T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-17T14:59:47",
+    "dataAtualizacao": "2026-11-17T14:59:47",
+    "dataAtualizacaoGlobal": "2026-11-17T15:00:47",
+    "usuarioNome": "Compras.gov.br"
+}

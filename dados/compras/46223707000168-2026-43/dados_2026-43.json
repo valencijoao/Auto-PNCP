@@ -1,0 +1,75 @@
+{
+    "valorTotalEstimado": 366766.44,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46223707000168-1-000043/2026",
+    "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]/YDvw/R5ld9PWk/AujnhkfQei7XJV_7nB73gh7c1KhK17ReXBukxiGImAdkojbXWuvIT_XBu8VhgNQnopmhNEonWv86RezYc5kNDFIZZCHY=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 43,
+    "numeroCompra": "36",
+    "processo": "81/2026",
+    "orgaoEntidade": {
+        "cnpj": "46223707000168",
+        "razaoSocial": "MUNICIPIO DE FARTURA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Fartura",
+        "codigoUnidade": "2",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE FARTURA",
+        "codigoIbge": "3515400"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de 01 (um) veículo tipo Van de passageiros, zero quilômetro, destinado à Secretaria Municipal da Saúde do Município de Fartura/SP.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-14T09:43:14"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-14T09:43:14"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-14T09:43:14"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-14T09:43:14",
+    "dataAberturaProposta": "2026-10-05T15:45:00",
+    "dataEncerramentoProposta": "2026-10-19T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-14T09:43:14",
+    "dataAtualizacao": "2026-10-14T09:43:14",
+    "dataAtualizacaoGlobal": "2026-10-14T09:43:14",
+    "usuarioNome": "BLL Compras"
+}

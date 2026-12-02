@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 931780.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "14217327000124-1-000228/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98378105000712026",
+    "linkProcessoEletronico": "https://pauloafonso-ba.sogov.com.br/login/servidor/8",
+    "anoCompra": 2026,
+    "sequencialCompra": 228,
+    "numeroCompra": "71",
+    "processo": "004330/000095/2026",
+    "orgaoEntidade": {
+        "cnpj": "14217327000124",
+        "razaoSocial": "MUNICIPIO DE PAULO AFONSO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Bahia",
+        "codigoUnidade": "983781",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE PAULO AFONSO - BA",
+        "ufSigla": "BA",
+        "municipioNome": "Paulo Afonso",
+        "codigoIbge": "2924009"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de 04 (quatro) ambulâncias tipo furgão, novas, zero quilômetro, destinadas ao atendimento das demandas da Atenção Primária à Saúde do Município de Paulo Afonso/BA, compreendendo veículos devidamente adaptados para transporte de pacientes, com todos os equipamentos obrigatórios, acessórios, dispositivos de segurança e demais itens necessários ao \npleno funcionamento, em conformidade com a legislação vigente, as normas do Ministério da Saúde, do CONTRAN e as especificações técnicas estabelecidas no Termo de Referência.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-28T12:59:49"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-28T12:59:48",
+    "dataAberturaProposta": "2026-09-02T08:00:00",
+    "dataEncerramentoProposta": "2026-09-17T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-28T12:59:48",
+    "dataAtualizacao": "2026-08-28T12:59:48",
+    "dataAtualizacaoGlobal": "2026-08-28T13:00:49",
+    "usuarioNome": "Compras.gov.br"
+}

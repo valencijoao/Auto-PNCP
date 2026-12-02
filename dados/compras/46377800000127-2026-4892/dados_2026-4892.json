@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "46377800000127-1-004892/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=18018305000042026",
+    "linkProcessoEletronico": "https://pncp.gov.br/app/editais?pagina=1",
+    "anoCompra": 2026,
+    "sequencialCompra": 4892,
+    "numeroCompra": "4",
+    "processo": "057.00152328/2026-84",
+    "orgaoEntidade": {
+        "cnpj": "46377800000127",
+        "razaoSocial": "SAO PAULO SECRETARIA DA SEGURANCA PUBLICA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoUnidade": "180183",
+        "nomeUnidade": "ESP-DIRETORIA  TEC. INFORMACAO E COMUNICACAO",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Composição de Ata de Registro de Preços destinada à aquisição de Retificadores, Inversores e Painéis",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-06T15:25:53"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-06T15:25:53",
+    "dataAberturaProposta": "2026-11-09T08:00:00",
+    "dataEncerramentoProposta": "2026-11-23T09:29:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-06T15:25:53",
+    "dataAtualizacao": "2026-11-06T15:25:53",
+    "dataAtualizacaoGlobal": "2026-11-06T15:26:55",
+    "usuarioNome": "Compras.gov.br"
+}

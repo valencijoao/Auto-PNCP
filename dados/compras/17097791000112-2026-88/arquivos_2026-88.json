@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/17097791000112/compras/2026/88/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17097791000112/compras/2026/88/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-16T11:40:24",
+        "cnpj": "17097791000112",
+        "anoCompra": 2026,
+        "sequencialCompra": 88,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL__Pregao_Eletronico_N_016.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

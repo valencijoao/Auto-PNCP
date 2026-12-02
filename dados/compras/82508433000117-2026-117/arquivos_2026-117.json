@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/82508433000117/compras/2026/117/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82508433000117/compras/2026/117/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-09T18:32:51",
+        "cnpj": "82508433000117",
+        "anoCompra": 2026,
+        "sequencialCompra": 117,
+        "sequencialDocumento": 1,
+        "titulo": "CASAN - Informe licitacoes_pl_101_2026.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

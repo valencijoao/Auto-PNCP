@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 99217.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "13672605000170-1-000156/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98394905000172026",
+    "linkProcessoEletronico": "https://www.gov.br/compras/pt-br",
+    "anoCompra": 2026,
+    "sequencialCompra": 156,
+    "numeroCompra": "17",
+    "processo": "227/2026",
+    "orgaoEntidade": {
+        "cnpj": "13672605000170",
+        "razaoSocial": "MUNICIPIO DE UNA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Bahia",
+        "codigoUnidade": "983949",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE UNA - BA",
+        "ufSigla": "BA",
+        "municipioNome": "Una",
+        "codigoIbge": "2932507"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa para fornecimento de placas de sinalização de trânsito para serem utilizados na manutenção das atividades da Secretaria de Governo, Administração e Planejamento",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-18T17:17:53"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-18T17:17:53",
+    "dataAberturaProposta": "2026-09-21T08:00:00",
+    "dataEncerramentoProposta": "2026-10-01T09:29:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-18T17:17:53",
+    "dataAtualizacao": "2026-09-18T17:17:53",
+    "dataAtualizacaoGlobal": "2026-09-18T17:18:56",
+    "usuarioNome": "Compras.gov.br"
+}

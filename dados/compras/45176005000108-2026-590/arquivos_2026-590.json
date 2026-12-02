@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br:16895/pncp-api/v1/orgaos/45176005000108/compras/2026/590/arquivos/1",
+        "url": "https://pncp.gov.br:16895/pncp-api/v1/orgaos/45176005000108/compras/2026/590/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "cnpj": "45176005000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 590,
+        "dataPublicacaoPncp": "2026-10-27T20:03:03",
+        "sequencialDocumento": 1,
+        "titulo": "PE_14526__edital_II__aq_veiculo_de_carga_caminhao_bau_e_basculante",
+        "tipoDocumentoId": 2
+    }
+]

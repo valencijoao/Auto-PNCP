@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76217017000167/compras/2026/27/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76217017000167/compras/2026/27/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-02T18:31:06",
+        "cnpj": "76217017000167",
+        "anoCompra": 2026,
+        "sequencialCompra": 27,
+        "sequencialDocumento": 1,
+        "titulo": "PE0742026edital.doc",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

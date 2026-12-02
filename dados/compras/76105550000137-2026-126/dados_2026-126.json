@@ -1,0 +1,63 @@
+{
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "anoCompra": 2026,
+    "dataAberturaProposta": "2026-11-19T08:00:00",
+    "dataAtualizacao": "2026-11-18T10:01:04",
+    "dataAtualizacaoGlobal": "2026-11-18T10:02:09",
+    "dataEncerramentoProposta": "2026-12-03T09:00:00",
+    "dataInclusao": "2026-11-18T10:01:04",
+    "dataPublicacaoPncp": "2026-11-18T10:01:04",
+    "emendaParlamentar": null,
+    "existeResultado": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-18T10:01:05"
+        }
+    ],
+    "informacaoComplementar": "PREGÃO ELETRÔNICO N.º 048/2026",
+    "justificativaPresencial": null,
+    "linkProcessoEletronico": null,
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45597805001502026",
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "numeroCompra": "150",
+    "numeroControlePNCP": "76105550000137-1-000126/2026",
+    "objetoCompra": "AQUISIÇÃO DE 01 SEMIRREBOQUE TIPO BASCULANTE E 01 SEMIRREBOQUE CARREGA TUDO TIPO PRANCHA",
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "orgaoEntidade": {
+        "cnpj": "76105550000137",
+        "esferaId": "M",
+        "poderId": "N",
+        "razaoSocial": "MUNICIPIO DE MANDIRITUBA"
+    },
+    "orgaoSubRogado": null,
+    "processo": "115/2026",
+    "sequencialCompra": 126,
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "srp": false,
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "unidadeOrgao": {
+        "codigoIbge": "4114302",
+        "codigoUnidade": "455978",
+        "municipioNome": "Mandirituba",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE MANDIRITUBA - PR",
+        "ufNome": "Paraná",
+        "ufSigla": "PR"
+    },
+    "unidadeSubRogada": null,
+    "usuarioNome": "Compras.gov.br",
+    "valorTotalEstimado": 381800.0,
+    "valorTotalHomologado": null
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 173719110.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00000368000150-1-000095/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=99019205001952026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=142076169&infra_sistema=100000100&infra_unidade_atual=110000163&infra_hash=6ede029bf7e9d743e208729622f6b4d37cfcd0cbeeed5a34d74d55a79f0ae90d",
+    "anoCompra": 2026,
+    "sequencialCompra": 95,
+    "numeroCompra": "195",
+    "processo": "003.00003678/2026-15",
+    "orgaoEntidade": {
+        "cnpj": "00000368000150",
+        "razaoSocial": "CASA MILITAR DO GABINETE DO GOVERNADOR",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoUnidade": "990192",
+        "codigoIbge": "3550308",
+        "nomeUnidade": "ESP-GABINETE DO GOV CASA MILITAR"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "registro de preços para aquisição futura de caminhão de combate a queimadas (pipa)",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-12T16:34:48"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-12T16:34:47",
+    "dataAberturaProposta": "2026-11-13T09:00:00",
+    "dataEncerramentoProposta": "2026-11-27T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-12T16:34:47",
+    "dataAtualizacao": "2026-11-12T16:34:47",
+    "dataAtualizacaoGlobal": "2026-11-12T16:35:48",
+    "usuarioNome": "Compras.gov.br"
+}

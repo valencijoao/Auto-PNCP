@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/19243500000182/compras/2026/124/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/19243500000182/compras/2026/124/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "19243500000182",
+        "anoCompra": 2026,
+        "sequencialCompra": 124,
+        "dataPublicacaoPncp": "2026-11-10T14:14:34",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_PREGAO.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

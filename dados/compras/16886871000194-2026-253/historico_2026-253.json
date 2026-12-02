@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-11-05T17:48:46",
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "compraOrgaoCnpj": "16886871000194",
+        "compraAno": 2026,
+        "compraSequencial": 253,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "categoriaLogManutencaoNome": "Contratação",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-11-05T17:48:46",
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "compraOrgaoCnpj": "16886871000194",
+        "compraAno": 2026,
+        "compraSequencial": 253,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "EDITAL_PE_99_RP_OXIGENIO.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão"
+    }
+]

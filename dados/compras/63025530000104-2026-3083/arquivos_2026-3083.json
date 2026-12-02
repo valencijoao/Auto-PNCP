@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/63025530000104/compras/2026/3083/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/63025530000104/compras/2026/3083/arquivos/1",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-17T16:37:20",
+        "cnpj": "63025530000104",
+        "anoCompra": 2026,
+        "sequencialCompra": 3083,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL 588-2026.pdf",
+        "tipoDocumentoNome": "Edital"
+    }
+]

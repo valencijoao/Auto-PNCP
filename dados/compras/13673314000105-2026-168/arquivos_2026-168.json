@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/13673314000105/compras/2026/168/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/13673314000105/compras/2026/168/arquivos/1",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "cnpj": "13673314000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 168,
+        "dataPublicacaoPncp": "2026-10-20T10:44:52",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL PE 18 - 2026 - OXIGENIO.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

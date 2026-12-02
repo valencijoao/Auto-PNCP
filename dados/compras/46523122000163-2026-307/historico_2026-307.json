@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-19T14:22:17",
+        "categoriaLogManutencaoNome": "Contratação",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "46523122000163",
+        "compraAno": 2026,
+        "compraSequencial": 307,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "usuarioNome": "CONAM Consultoria em Administração Municipal"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-19T14:22:17",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "\"e-207-2026-kit-lanche-3-caderno.pdf\"",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "46523122000163",
+        "compraAno": 2026,
+        "compraSequencial": 307,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "usuarioNome": "CONAM Consultoria em Administração Municipal"
+    }
+]

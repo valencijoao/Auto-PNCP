@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-08-17T15:38:22",
+        "usuarioNome": "BLL Compras",
+        "compraOrgaoCnpj": "45301652000102",
+        "compraAno": 2026,
+        "compraSequencial": 501,
+        "itemResultadoSequencial": null,
+        "itemNumero": null,
+        "itemResultadoNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-08-17T15:38:22",
+        "usuarioNome": "BLL Compras",
+        "compraOrgaoCnpj": "45301652000102",
+        "compraAno": 2026,
+        "compraSequencial": 501,
+        "itemResultadoSequencial": null,
+        "itemNumero": null,
+        "itemResultadoNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "EDITAL_PREGAO_CPAP_PADRAO_PREFEITURA_COMPLETO__OK",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

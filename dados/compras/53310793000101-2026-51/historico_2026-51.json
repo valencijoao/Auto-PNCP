@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-29T11:14:46",
+        "categoriaLogManutencaoNome": "Contratação",
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "53310793000101",
+        "compraAno": 2026,
+        "compraSequencial": 51,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "itemNumero": null,
+        "usuarioNome": "NOVOSERV INFORMATICA LTDA EPP"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-29T11:14:46",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "documentoTipo": "Edital",
+        "documentoTitulo": "8b775c6398f84b1db186f2d08533e35414.1 - EDITAL - COPA E COZINHA.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "53310793000101",
+        "compraAno": 2026,
+        "compraSequencial": 51,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "itemNumero": null,
+        "usuarioNome": "NOVOSERV INFORMATICA LTDA EPP"
+    }
+]

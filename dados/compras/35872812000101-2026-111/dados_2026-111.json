@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 244382.37,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "35872812000101-1-000111/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15668705001892026",
+    "linkProcessoEletronico": "https://sigs.ufape.edu.br/sipac/protocolo/mesa_virtual/processo.jsf",
+    "anoCompra": 2026,
+    "sequencialCompra": 111,
+    "numeroCompra": "189",
+    "processo": "23875.003923/2026-77",
+    "orgaoEntidade": {
+        "cnpj": "35872812000101",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DO AGRESTE DE PERNAMBUCO - UFAPE",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pernambuco",
+        "ufSigla": "PE",
+        "municipioNome": "Garanhuns",
+        "codigoUnidade": "156687",
+        "nomeUnidade": "UNIVERSIDADE FEDERAL DO AGRESTE DE PERNAMBUCO",
+        "codigoIbge": "2606002"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de uma Van/Microbus zero km, ano igual ou superior a 2026, devidamente licenciado e emplacado em nome da Universidade Federal do Agreste de Pernambuco, adaptado para o transporte de 8 passageiros e 1 motorista.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-12T04:00:29"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-12T04:00:29",
+    "dataAberturaProposta": "2026-11-12T10:00:00",
+    "dataEncerramentoProposta": "2026-11-25T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-12T04:00:29",
+    "dataAtualizacao": "2026-11-12T04:00:29",
+    "dataAtualizacaoGlobal": "2026-11-12T04:25:02",
+    "usuarioNome": "Compras.gov.br"
+}

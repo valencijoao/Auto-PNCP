@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-08-31T18:31:25",
+        "usuarioNome": "Licitações-E BB",
+        "categoriaLogManutencaoNome": "Contratação",
+        "compraOrgaoCnpj": "04342459000124",
+        "compraAno": 2026,
+        "compraSequencial": 23,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-08-31T18:31:26",
+        "usuarioNome": "Licitações-E BB",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "compraOrgaoCnpj": "04342459000124",
+        "compraAno": 2026,
+        "compraSequencial": 23,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "3.EDITAL AL025.2026.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão"
+    }
+]

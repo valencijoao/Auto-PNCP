@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 146026.96,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "15180714000104-1-000253/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15303805003202026",
+    "linkProcessoEletronico": "https://sipac.ufba.br/public/jsp/processos/processo_detalhado.jsf?id=1421682",
+    "anoCompra": 2026,
+    "sequencialCompra": 253,
+    "numeroCompra": "320",
+    "processo": "23066.035339/2026-13",
+    "orgaoEntidade": {
+        "cnpj": "15180714000104",
+        "esferaId": "F",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DA BAHIA",
+        "poderId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Bahia",
+        "ufSigla": "BA",
+        "municipioNome": "Salvador",
+        "nomeUnidade": "UNIVERSIDADE FEDERAL DA BAHIA-UF/BA",
+        "codigoUnidade": "153038",
+        "codigoIbge": "2927408"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de vidrarias de precisão destinadas ao uso laboratorial, compreendendo materiais confeccionados em vidro apropriado para medições, preparo, transferência e armazenamento de soluções, com características de precisão, resistência e qualidade compatíveis com as especificações técnicas estabelecidas no edital.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-21T04:00:56"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-21T04:00:56",
+    "dataAberturaProposta": "2026-10-21T08:00:00",
+    "dataEncerramentoProposta": "2026-11-04T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-21T04:00:56",
+    "dataAtualizacao": "2026-10-21T04:00:56",
+    "dataAtualizacaoGlobal": "2026-10-21T04:25:49",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 118308.94,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "63025530000104-1-003896/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=10211005002392026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei",
+    "anoCompra": 2026,
+    "sequencialCompra": 3896,
+    "numeroCompra": "239",
+    "processo": "154.00012865/2026-21",
+    "orgaoEntidade": {
+        "cnpj": "63025530000104",
+        "razaoSocial": "UNIVERSIDADE DE SAO PAULO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoUnidade": "102110",
+        "nomeUnidade": "ESP-FACULDADE MEDICINA VET. ZOOTECNIA-USP",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de Bombas Peristálticas.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-01T10:23:15"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-01T10:23:14",
+    "dataAberturaProposta": "2026-10-02T08:00:00",
+    "dataEncerramentoProposta": "2026-10-21T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-01T10:23:14",
+    "dataAtualizacao": "2026-10-01T10:23:14",
+    "dataAtualizacaoGlobal": "2026-10-01T10:24:17",
+    "usuarioNome": "Compras.gov.br"
+}

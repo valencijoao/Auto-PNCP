@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "46068425000133-1-001923/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45016105022202026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 1923,
+    "numeroCompra": "2220",
+    "processo": "01-P-9066/2026",
+    "orgaoEntidade": {
+        "cnpj": "46068425000133",
+        "razaoSocial": "UNIVERSIDADE ESTADUAL DE CAMPINAS",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "450161",
+        "nomeUnidade": "ESP-UNIVERSIDADE ESTADUAL DE CAMPINAS",
+        "ufSigla": "SP",
+        "municipioNome": "Campinas",
+        "codigoIbge": "3509502"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "PE DGA 90385/2026 - Registro de Preços de Gases Refrigerantes em cilindros\n",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-14T15:56:39"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-14T15:56:38",
+    "dataAberturaProposta": "2026-09-15T08:30:00",
+    "dataEncerramentoProposta": "2026-09-28T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-14T15:56:38",
+    "dataAtualizacao": "2026-09-14T15:56:38",
+    "dataAtualizacaoGlobal": "2026-09-14T16:00:42",
+    "usuarioNome": "Compras.gov.br"
+}

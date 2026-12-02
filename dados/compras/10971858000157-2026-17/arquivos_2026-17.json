@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/10971858000157/compras/2026/17/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10971858000157/compras/2026/17/arquivos/1",
+        "tipoDocumentoNome": "Outros Documentos",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-14T12:59:28",
+        "cnpj": "10971858000157",
+        "anoCompra": 2026,
+        "sequencialCompra": 17,
+        "sequencialDocumento": 1,
+        "titulo": "Orcamento estimado",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/10971858000157/compras/2026/17/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10971858000157/compras/2026/17/arquivos/2",
+        "tipoDocumentoNome": "Outros Documentos",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-14T12:59:29",
+        "cnpj": "10971858000157",
+        "anoCompra": 2026,
+        "sequencialCompra": 17,
+        "sequencialDocumento": 2,
+        "titulo": "Estudo Tecnico Preliminarassinado",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/10971858000157/compras/2026/17/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10971858000157/compras/2026/17/arquivos/3",
+        "tipoDocumentoNome": "Termo de Referência",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-14T12:59:29",
+        "cnpj": "10971858000157",
+        "anoCompra": 2026,
+        "sequencialCompra": 17,
+        "sequencialDocumento": 3,
+        "titulo": "Termo de referenciaassinado",
+        "tipoDocumentoId": 4,
+        "tipoDocumentoDescricao": "Termo de Referência"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/10971858000157/compras/2026/17/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10971858000157/compras/2026/17/arquivos/4",
+        "tipoDocumentoNome": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-14T12:59:30",
+        "cnpj": "10971858000157",
+        "anoCompra": 2026,
+        "sequencialCompra": 17,
+        "sequencialDocumento": 4,
+        "titulo": "EDITAL PE N02 FMS 2026 Aquisicao Oxigenio medic",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/10971858000157/compras/2026/17/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10971858000157/compras/2026/17/arquivos/5",
+        "tipoDocumentoNome": "Minuta do Contrato",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-14T12:59:31",
+        "cnpj": "10971858000157",
+        "anoCompra": 2026,
+        "sequencialCompra": 17,
+        "sequencialDocumento": 5,
+        "titulo": "TEXTO DE CONTRATO 1",
+        "tipoDocumentoId": 3,
+        "tipoDocumentoDescricao": "Minuta do Contrato"
+    }
+]

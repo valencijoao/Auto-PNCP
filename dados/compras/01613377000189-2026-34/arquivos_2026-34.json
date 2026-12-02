@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01613377000189/compras/2026/34/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01613377000189/compras/2026/34/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T10:53:43",
+        "cnpj": "01613377000189",
+        "anoCompra": 2026,
+        "sequencialCompra": 34,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01613377000189/compras/2026/34/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01613377000189/compras/2026/34/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T10:53:44",
+        "cnpj": "01613377000189",
+        "anoCompra": 2026,
+        "sequencialCompra": 34,
+        "sequencialDocumento": 2,
+        "titulo": "ANEXO_II__Minuta_de_Ata_de_Registro_de_Precos.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01613377000189/compras/2026/34/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01613377000189/compras/2026/34/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T10:53:44",
+        "cnpj": "01613377000189",
+        "anoCompra": 2026,
+        "sequencialCompra": 34,
+        "sequencialDocumento": 3,
+        "titulo": "ANEXO_III__Minuta_de_Contrato.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01613377000189/compras/2026/34/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01613377000189/compras/2026/34/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T10:53:46",
+        "cnpj": "01613377000189",
+        "anoCompra": 2026,
+        "sequencialCompra": 34,
+        "sequencialDocumento": 4,
+        "titulo": "ANEXO_I__Termo_de_Referencia.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 350000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "15180714000104-1-000175/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15024705000962026",
+    "linkProcessoEletronico": "https://sipac.ufba.br/sipac/protocolo/consulta/consulta_processo.jsf",
+    "anoCompra": 2026,
+    "sequencialCompra": 175,
+    "numeroCompra": "96",
+    "processo": "23066.045699/2026-15",
+    "orgaoEntidade": {
+        "cnpj": "15180714000104",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DA BAHIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Bahia",
+        "codigoUnidade": "150247",
+        "nomeUnidade": "COMPLEXO HOSPITALAR E DE SAUDE DA UFBA",
+        "ufSigla": "BA",
+        "municipioNome": "Salvador",
+        "codigoIbge": "2927408"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "AQUISIÇÃO DE REAGENTES PARA ATENDER AS NECESSIDADES DO LABORATÓRIO DE IMUNOLOGIA E BIOLOGIA MOLECULAR ICS/UFBA (setor de URINÁLISE), através de processo licitatório, REGISTRO DE PREÇO com COMODATO/LOCAÇÃO DE EQUIPAMENTO, visando atender às necessidades operacionais e finalísticas do Laboratório de Imunologia e Biologia Molecular (LABIMUNO/ICS/UFBA).",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-19T04:00:23"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-19T04:00:23",
+    "dataAberturaProposta": "2026-09-02T08:00:00",
+    "dataEncerramentoProposta": "2026-09-15T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-19T04:00:23",
+    "dataAtualizacao": "2026-09-02T04:04:13",
+    "dataAtualizacaoGlobal": "2026-09-02T04:04:13",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 573576.6,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "92967595000177-1-000055/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15403205000652026",
+    "linkProcessoEletronico": "https://sei.ufcspa.edu.br/sei/processo_acesso_externo_consulta.php?id_acesso_externo=569252&infra_hash=22e368a982eed70b367ac4a92cce7197",
+    "anoCompra": 2026,
+    "sequencialCompra": 55,
+    "numeroCompra": "65",
+    "processo": "23103.015248/2026-60",
+    "orgaoEntidade": {
+        "cnpj": "92967595000177",
+        "razaoSocial": "FUNDACAO UNIVERSIDADE FEDERAL DE CIENCIAS DA SAUDE DE PORTO ALEGRE",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Sul",
+        "ufSigla": "RS",
+        "municipioNome": "Porto Alegre",
+        "codigoUnidade": "154032",
+        "nomeUnidade": "UNIVERSIDADE FED. DE CIENCIAS DA SAUDE/RS",
+        "codigoIbge": "4314902"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Contratação de empresa especializada para o fornecimento de gases especiais acondicionados em cilindros certificados, bem como para o fornecimento e abastecimento de nitrogênio líquido a granel em galões criogênicos de propriedade da Universidade Federal de Ciências da Saúde de Porto Alegre UFCSPA, conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-14T04:00:13"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-14T04:00:12",
+    "dataAberturaProposta": "2026-09-28T08:00:00",
+    "dataEncerramentoProposta": "2026-10-08T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-14T04:00:12",
+    "dataAtualizacao": "2026-09-28T04:04:16",
+    "dataAtualizacaoGlobal": "2026-09-28T04:04:16",
+    "usuarioNome": "Compras.gov.br"
+}

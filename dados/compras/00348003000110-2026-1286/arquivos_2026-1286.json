@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00348003000110/compras/2026/1286/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00348003000110/compras/2026/1286/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "00348003000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 1286,
+        "dataPublicacaoPncp": "2026-10-14T15:52:22",
+        "sequencialDocumento": 1,
+        "titulo": "SEI_14255141_Edital 45 - Eq. Diversos.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

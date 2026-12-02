@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-08T08:54:07",
+        "usuarioNome": "IPM Sistemas",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação",
+        "compraOrgaoCnpj": "83102467000170",
+        "compraAno": 2026,
+        "compraSequencial": 65,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-08T08:54:07",
+        "usuarioNome": "IPM Sistemas",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "PREGAO ELETRONICO 0232026 OXIGENIO.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "compraOrgaoCnpj": "83102467000170",
+        "compraAno": 2026,
+        "compraSequencial": 65,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

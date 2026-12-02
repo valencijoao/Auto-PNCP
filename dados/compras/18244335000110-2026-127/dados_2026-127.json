@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 264685.42,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "18244335000110-1-000127/2026",
+    "linkSistemaOrigem": "www.bnc.org.br",
+    "linkProcessoEletronico": "https://santoantoniodoamparo.mg.gov.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 127,
+    "numeroCompra": "134 Pregão eletrônico nº 50",
+    "processo": "134",
+    "orgaoEntidade": {
+        "cnpj": "18244335000110",
+        "razaoSocial": "MUNICIPIO DE SANTO ANTONIO DO AMPARO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "codigoUnidade": "04001",
+        "nomeUnidade": "Secretaria Municipal de Administração",
+        "ufSigla": "MG",
+        "municipioNome": "Santo Antônio do Amparo",
+        "codigoIbge": "3159902"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": "",
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA AQUISIÇÃO E IMPLANTAÇÃO DE SISTEMA DE VIDEOMONITORAMENTO NO ÂMBITO DA OPERACIONALIZAÇÃO DA POLÍTICA DE INTEGRAÇÃO DA SEGURANÇA PÚBLICA DE MINAS GERAIS, EM ATENDIMENTO A TRANSFERÊNCIA ESPECIAL N° 1451003916/2026 SEJUSP/MG, CONFORME ANEXO X - TERMO DE REFERÊNCIA. ",
+    "informacaoComplementar": "",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-18T16:44:30"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-18T16:44:30",
+    "dataAberturaProposta": "2026-09-16T12:00:00",
+    "dataEncerramentoProposta": "2026-10-01T12:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-18T16:44:30",
+    "dataAtualizacao": "2026-09-18T16:44:30",
+    "dataAtualizacaoGlobal": "2026-09-18T16:44:30",
+    "usuarioNome": "CONCEITO TECNOLOGIA E ASSESSORIA LTDA"
+}

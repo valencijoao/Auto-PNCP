@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 11860133.79,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "48962625000160-1-000265/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92664105000092026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 265,
+    "numeroCompra": "9",
+    "processo": "4175/2026",
+    "orgaoEntidade": {
+        "cnpj": "48962625000160",
+        "poderId": "E",
+        "esferaId": "M",
+        "razaoSocial": "SAAE SERVICO AUTONOMO DE AGUA E ESGOTO DE JACAREI"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Jacareí",
+        "codigoUnidade": "926641",
+        "nomeUnidade": "SERVIÇO AUTONOMO AGUA E ESGOTO EM JACAREI",
+        "codigoIbge": "3524402"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA, COM FORNECIMENTO DE MATERIAIS/PEÇAS E MÃO DE OBRA, DE SOFT STARTER E INVERSOR DE FREQUÊNCIA DE DIVERSAS MARCAS, MODELOS E POTÊNCIAS",
+    "informacaoComplementar": "Em caso de discordância existente entre as especificações deste objeto descritas no sistema de pregão eletrônico através do site www.gov.br/compras e as especificações constantes no edital, prevalecerão as que constam no edital.\n",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-14T09:07:50"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-14T09:07:49",
+    "dataAberturaProposta": "2026-08-17T08:00:00",
+    "dataEncerramentoProposta": "2026-09-02T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-14T09:07:49",
+    "dataAtualizacao": "2026-08-14T09:07:49",
+    "dataAtualizacaoGlobal": "2026-08-14T09:07:51",
+    "usuarioNome": "Compras.gov.br"
+}

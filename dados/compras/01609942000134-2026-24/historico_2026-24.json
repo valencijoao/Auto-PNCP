@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-08-14T07:59:31",
+        "compraAno": 2026,
+        "usuarioNome": "Memory Projetos e Desenvolvimento de Sistemas LTDA",
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "01609942000134",
+        "compraSequencial": 24,
+        "itemNumero": null,
+        "itemResultadoNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-08-14T07:59:32",
+        "compraAno": 2026,
+        "usuarioNome": "Memory Projetos e Desenvolvimento de Sistemas LTDA",
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "01609942000134",
+        "compraSequencial": 24,
+        "itemNumero": null,
+        "itemResultadoNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Edital",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

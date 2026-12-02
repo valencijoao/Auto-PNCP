@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 762000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "08272049000105-1-000020/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92944805001272026",
+    "linkProcessoEletronico": "https://sei.rn.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=49215917",
+    "anoCompra": 2026,
+    "sequencialCompra": 20,
+    "numeroCompra": "127",
+    "processo": "00710009.000786/2026-06",
+    "orgaoEntidade": {
+        "cnpj": "08272049000105",
+        "razaoSocial": "SECRETARIA DE ESTADO DA AGRICULTURA, DA PECUARIA E DA PESCA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Norte",
+        "ufSigla": "RN",
+        "municipioNome": "Natal",
+        "codigoIbge": "2408102",
+        "codigoUnidade": "929448",
+        "nomeUnidade": "ERN-SECRETARIA DE ESTADO DA AGRICULTURA DA PECUÁRIA E PESCA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Aquisição de 02 (dois) caminhões-baú refrigerados destinados ao fortalecimento da infraestrutura logística de transporte no âmbito das políticas públicas de apoio à produção agropecuária no Estado do Rio Grande do Norte.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-26T14:49:29"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-08-26T14:49:28",
+    "dataAberturaProposta": "2026-10-01T09:00:00",
+    "dataEncerramentoProposta": "2026-10-26T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-26T14:49:28",
+    "dataAtualizacao": "2026-09-30T14:47:49",
+    "dataAtualizacaoGlobal": "2026-09-30T14:47:49",
+    "usuarioNome": "Compras.gov.br"
+}

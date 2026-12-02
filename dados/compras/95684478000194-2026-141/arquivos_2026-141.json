@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/95684478000194/compras/2026/141/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/95684478000194/compras/2026/141/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "95684478000194",
+        "anoCompra": 2026,
+        "sequencialCompra": 141,
+        "dataPublicacaoPncp": "2026-11-05T16:40:52",
+        "sequencialDocumento": 1,
+        "titulo": "Pregao Eletronico 085-2026 (PNCP 046).zip",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

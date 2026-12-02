@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1362583.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "76995380000103-1-000125/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92647805000212026",
+    "linkProcessoEletronico": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-artefatos-web/execucao/edit?id=502057",
+    "anoCompra": 2026,
+    "sequencialCompra": 125,
+    "numeroCompra": "21",
+    "processo": "193",
+    "orgaoEntidade": {
+        "cnpj": "76995380000103",
+        "poderId": "N",
+        "esferaId": "M",
+        "razaoSocial": "MUNICIPIO DE SAO JORGE D'OESTE"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "São Jorge d'Oeste",
+        "codigoUnidade": "926478",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE SAO JORGE D'OESTE-PR",
+        "codigoIbge": "4125209"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa objetivando a aquisição de 02 (dois) ônibus novos, a serem utilizados no transporte sanitário de pacientes da Secretaria Municipal de Saúde do município de São Jorge D’Oeste/PR, com recursos vinculados disponibilizados por meio do Programa de Qualificação da Atenção Primária à Saúde, conforme aderido pela Resolução SESA nº 1985/2025",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-14T09:27:54"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-14T09:27:54",
+    "dataAberturaProposta": "2026-10-15T08:00:00",
+    "dataEncerramentoProposta": "2026-11-03T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-14T09:27:54",
+    "dataAtualizacao": "2026-10-14T09:27:54",
+    "dataAtualizacaoGlobal": "2026-10-14T09:28:56",
+    "usuarioNome": "Compras.gov.br"
+}

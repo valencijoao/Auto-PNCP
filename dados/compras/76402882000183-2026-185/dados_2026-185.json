@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1724106.14,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "76402882000183-1-000185/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98763705000212026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 185,
+    "numeroCompra": "21",
+    "processo": "123",
+    "orgaoEntidade": {
+        "cnpj": "76402882000183",
+        "razaoSocial": "MUNICIPIO DE JANIOPOLIS",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Janiópolis",
+        "codigoIbge": "4112207",
+        "codigoUnidade": "987637",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE JANIOPOLIS - PR"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "codigo": 113,
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;"
+    },
+    "objetoCompra": "AQUISIÇÃO DE 05 (CINCO) VEÍCULOS AUTOMOTORES NOVOS, ZERO QUILÔMETRO, SENDO 02 (DOIS) VEÍCULOS TIPO PICK-UP CABINE DUPLA E 03 (TRÊS) VEÍCULOS TIPO VAN PARA TRANSPORTE ESCOLAR, DESTINADOS A ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE EDUCAÇÃO DE JANIÓPOLIS-PR",
+    "informacaoComplementar": "Havendo qualquer discordância entre a descrição e a unidade de medida do CATMAT e a do Edital (termo de referência), prevalecerá a descrição e a unidade de medida constante no Edital (termo de referência).",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-22T10:14:18"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-22T10:14:18",
+    "dataAberturaProposta": "2026-09-23T08:00:00",
+    "dataEncerramentoProposta": "2026-10-07T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-22T10:14:18",
+    "dataAtualizacao": "2026-09-22T10:14:18",
+    "dataAtualizacaoGlobal": "2026-09-22T10:15:18",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,12 @@
+[
+    {
+        "numeroControlePNCPCompra": "29112760000172-1-000263/2026",
+        "fonteOrcamentaria": {
+            "id": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "statusAtivo": true
+        },
+        "dataInclusao": "2026-09-11T12:25:32"
+    }
+]

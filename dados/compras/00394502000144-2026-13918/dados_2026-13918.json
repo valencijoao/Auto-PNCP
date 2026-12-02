@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 273260.08,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394502000144-1-013918/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=76570105000682026",
+    "linkProcessoEletronico": "https://licitacoescontratos.marinha.mil.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 13918,
+    "numeroCompra": "68",
+    "processo": "630590001396202602",
+    "orgaoEntidade": {
+        "cnpj": "00394502000144",
+        "esferaId": "F",
+        "razaoSocial": "COMANDO DA MARINHA",
+        "poderId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "codigoUnidade": "765701",
+        "nomeUnidade": "HOSPITAL CENTRAL_DA MARINHA",
+        "codigoIbge": "3304557"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "CFTV - HOSPITAL CENTRAL DA MARINHA - Registro de Preço para a contratação de Empresa para o fornecimento de Sistema Integrado de vídeo monitoramento (CFTV), incluindo equipamentos, softwares, infraestrutura, serviço de instalação, configuração, suporte técnico e garantia para atender o Hospital Central da Marinha. ",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-20T04:00:15"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-20T04:00:13",
+    "dataAberturaProposta": "2026-11-11T09:15:00",
+    "dataEncerramentoProposta": "2026-11-24T09:15:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-20T04:00:13",
+    "dataAtualizacao": "2026-11-11T04:11:22",
+    "dataAtualizacaoGlobal": "2026-11-11T04:11:22",
+    "usuarioNome": "Compras.gov.br"
+}

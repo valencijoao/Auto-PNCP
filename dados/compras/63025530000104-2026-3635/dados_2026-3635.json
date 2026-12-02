@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 107321.67,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "63025530000104-1-003635/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=10212705001122026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=140752857",
+    "anoCompra": 2026,
+    "sequencialCompra": 3635,
+    "numeroCompra": "112",
+    "processo": "154.00014808/2026-86",
+    "orgaoEntidade": {
+        "cnpj": "63025530000104",
+        "razaoSocial": "UNIVERSIDADE DE SAO PAULO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "102127",
+        "nomeUnidade": "ESP-MUSEU PAULISTA - USP",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Serviço de Pintura intumescente em 02 escadas de madeira no do Museu Republicano e Pintura Predial Interna do Edifício Anexo do Museu Paulista - Endereço: Av. Nazaré, nº 268 – Ipiranga",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-16T13:31:45"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-16T13:31:44",
+    "dataAberturaProposta": "2026-09-16T13:30:00",
+    "dataEncerramentoProposta": "2026-10-05T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-16T13:31:44",
+    "dataAtualizacao": "2026-09-16T13:31:44",
+    "dataAtualizacaoGlobal": "2026-09-16T13:32:50",
+    "usuarioNome": "Compras.gov.br"
+}

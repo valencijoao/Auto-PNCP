@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-11-18T12:21:36",
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação",
+        "compraOrgaoCnpj": "08865933000153",
+        "compraAno": 2026,
+        "compraSequencial": 41,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-11-18T12:21:37",
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "REV_18_11_PREGAO_CAMINHO_E_CAAMBA_BASCULHANTE_2026_Juripiranga",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "compraOrgaoCnpj": "08865933000153",
+        "compraAno": 2026,
+        "compraSequencial": 41,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

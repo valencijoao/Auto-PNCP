@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18404764000108/compras/2026/67/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18404764000108/compras/2026/67/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T09:47:08",
+        "cnpj": "18404764000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 67,
+        "titulo": "EDITAL_PREGAO_ELETRONICO_053_2026.pdf",
+        "sequencialDocumento": 1,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

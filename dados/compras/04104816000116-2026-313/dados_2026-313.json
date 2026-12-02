@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 3378189.9,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "04104816000116-1-000313/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45052205003852026",
+    "linkProcessoEletronico": "https://transparencia.ariquemes.ro.gov.br/novo/EXECUTIVO/compras-licitacoes/licitacoes/2026/3?page=1&perPage=10",
+    "anoCompra": 2026,
+    "sequencialCompra": 313,
+    "numeroCompra": "385",
+    "processo": "20900",
+    "orgaoEntidade": {
+        "cnpj": "04104816000116",
+        "razaoSocial": "MUNICIPIO DE ARIQUEMES",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rondônia",
+        "ufSigla": "RO",
+        "municipioNome": "Ariquemes",
+        "codigoIbge": "1100023",
+        "codigoUnidade": "450522",
+        "nomeUnidade": "PREFEITURA DO MUNICIPIO DE ARIQUEMES"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preço para Eventual e Futura Aquisição de Ar Medicinal Comprimido, Nitrogênio Medicinal, Óxido Nitroso e Oxigênio Gasoso Medicinal, Com e Sem Fornecimento de Cilindros em Comodato, para atender as necessidades da Secretaria Municipal de Saúde por um período de 12 (doze) meses",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-13T12:07:46"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-13T12:07:46",
+    "dataAberturaProposta": "2026-11-23T09:00:00",
+    "dataEncerramentoProposta": "2026-12-07T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-13T12:07:46",
+    "dataAtualizacao": "2026-11-13T12:07:46",
+    "dataAtualizacaoGlobal": "2026-11-13T12:08:48",
+    "usuarioNome": "Compras.gov.br"
+}

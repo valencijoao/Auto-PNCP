@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-08-18T10:51:03",
+        "usuarioNome": "IPM Sistemas",
+        "compraOrgaoCnpj": "14688861000119",
+        "compraAno": 2026,
+        "compraSequencial": 54,
+        "itemResultadoSequencial": null,
+        "itemNumero": null,
+        "itemResultadoNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-08-18T10:51:03",
+        "usuarioNome": "IPM Sistemas",
+        "compraOrgaoCnpj": "14688861000119",
+        "compraAno": 2026,
+        "compraSequencial": 54,
+        "itemResultadoSequencial": null,
+        "itemNumero": null,
+        "itemResultadoNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Relatorio - Edital - WCO621201-619-RHUQVBOEXFHKAE-2.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

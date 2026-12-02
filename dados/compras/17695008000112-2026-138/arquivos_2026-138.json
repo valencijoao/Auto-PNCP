@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/17695008000112/compras/2026/138/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17695008000112/compras/2026/138/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-02T16:33:17",
+        "cnpj": "17695008000112",
+        "anoCompra": 2026,
+        "sequencialCompra": 138,
+        "sequencialDocumento": 1,
+        "titulo": "PREGAO_ELETRONICO_094_2026_CAMINHAO_BASCULANTE.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46522983000127/compras/2026/384/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46522983000127/compras/2026/384/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "46522983000127",
+        "anoCompra": 2026,
+        "sequencialCompra": 384,
+        "dataPublicacaoPncp": "2026-10-19T14:32:22",
+        "sequencialDocumento": 1,
+        "titulo": "PE_181-2026_-_AQUISI__O_DE_VE_CULOS_EL_TRICOS_E_ESTA__ES_DE_RECARGA_-_SMA_-_Contrato_-_AMPLA_-_3.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46522983000127/compras/2026/384/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46522983000127/compras/2026/384/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "46522983000127",
+        "anoCompra": 2026,
+        "sequencialCompra": 384,
+        "dataPublicacaoPncp": "2026-10-19T14:32:23",
+        "sequencialDocumento": 2,
+        "titulo": "Disponibilidade_de_edital_-_PE_181-2026_-_AQUISI__O_DE_VE_CULOS_EL_TRICOS_E_ESTA__ES_DE_RECARGA_.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

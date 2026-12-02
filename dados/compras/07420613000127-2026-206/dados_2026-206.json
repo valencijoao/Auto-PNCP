@@ -1,0 +1,63 @@
+{
+    "amparoLegal": {
+        "codigo": 19,
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "nome": "Lei 14.133/2021, Art. 75, II"
+    },
+    "anoCompra": 2026,
+    "dataAberturaProposta": "2026-11-19T08:00:00",
+    "dataAtualizacao": "2026-11-18T10:07:20",
+    "dataAtualizacaoGlobal": "2026-11-18T10:08:24",
+    "dataEncerramentoProposta": "2026-11-25T08:00:00",
+    "dataInclusao": "2026-11-18T10:07:20",
+    "dataPublicacaoPncp": "2026-11-18T10:07:20",
+    "emendaParlamentar": null,
+    "existeResultado": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-18T10:07:20"
+        }
+    ],
+    "informacaoComplementar": null,
+    "justificativaPresencial": null,
+    "linkProcessoEletronico": "https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=167083836",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92506206002192026",
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "numeroCompra": "219",
+    "numeroControlePNCP": "07420613000127-1-000206/2026",
+    "objetoCompra": "Aquisição de itens básicos classificados como Materiais de Consumo: Mamadeira, Chupetas e absorventes",
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "orgaoEntidade": {
+        "cnpj": "07420613000127",
+        "esferaId": "M",
+        "poderId": "E",
+        "razaoSocial": "SECRETARIA MUNICIPAL DE DIREITOS HUMANOS E CIDADANIA"
+    },
+    "orgaoSubRogado": null,
+    "processo": "6074.2026/0007595-7",
+    "sequencialCompra": 206,
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "srp": false,
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "unidadeOrgao": {
+        "codigoIbge": "3550308",
+        "codigoUnidade": "925062",
+        "municipioNome": "São Paulo",
+        "nomeUnidade": "PMSP - SECRETARIA DE DIR. HUMANOS E CIDADANIA",
+        "ufNome": "São Paulo",
+        "ufSigla": "SP"
+    },
+    "unidadeSubRogada": null,
+    "usuarioNome": "Compras.gov.br",
+    "valorTotalEstimado": 18276.0,
+    "valorTotalHomologado": null
+}

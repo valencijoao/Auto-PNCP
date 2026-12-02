@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/45479391000107/compras/2026/354/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45479391000107/compras/2026/354/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-01T15:38:03",
+        "cnpj": "45479391000107",
+        "anoCompra": 2026,
+        "sequencialCompra": 354,
+        "sequencialDocumento": 1,
+        "titulo": "Edital_PE_162026__Bombas_Helicoidais",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/45479391000107/compras/2026/354/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45479391000107/compras/2026/354/arquivos/2",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-01T15:38:31",
+        "cnpj": "45479391000107",
+        "anoCompra": 2026,
+        "sequencialCompra": 354,
+        "sequencialDocumento": 2,
+        "titulo": "ETP__Bombas_Helicoidais_para_EEEs",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/45479391000107/compras/2026/354/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45479391000107/compras/2026/354/arquivos/3",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-01T15:38:32",
+        "cnpj": "45479391000107",
+        "anoCompra": 2026,
+        "sequencialCompra": 354,
+        "sequencialDocumento": 3,
+        "titulo": "DFD__Bombas_Helicoidais_para_EEE",
+        "tipoDocumentoId": 16
+    }
+]

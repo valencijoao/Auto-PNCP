@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-09T14:01:57",
+        "usuarioNome": "IPM Sistemas",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "88775390000112",
+        "compraAno": 2026,
+        "compraSequencial": 386,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-09T14:01:57",
+        "usuarioNome": "IPM Sistemas",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "372 EDITAL DE PREGAO ELETRONICO COM REGISTRO DE PRECO - LEI 141332021 - AQUISICAO DE FITAS HGTdocx.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "88775390000112",
+        "compraAno": 2026,
+        "compraSequencial": 386,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

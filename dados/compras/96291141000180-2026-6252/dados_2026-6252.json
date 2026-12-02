@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "96291141000180-1-006252/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=38015305000582026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=134530811",
+    "anoCompra": 2026,
+    "sequencialCompra": 6252,
+    "numeroCompra": "58",
+    "processo": "006.00324708/2026-31",
+    "orgaoEntidade": {
+        "cnpj": "96291141000180",
+        "razaoSocial": "SAO PAULO SECRETARIA DA ADMINISTRACAO PENITENCIARIA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Franco da Rocha",
+        "codigoIbge": "3516408",
+        "codigoUnidade": "380153",
+        "nomeUnidade": "ESP-PENIT. MARIO M.ALBUQUERQUE"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Aquisição de diversos materiais de vidomonitoramento para adequaçãos na infraestrutura da rede de monitoramento da Penitenciária \"Nilton Silva\" deste Compexo Penal I de Franco da Rocha.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-23T13:52:58"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-23T13:52:58",
+    "dataAberturaProposta": "2026-09-24T08:00:00",
+    "dataEncerramentoProposta": "2026-10-07T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-23T13:52:58",
+    "dataAtualizacao": "2026-09-23T13:52:58",
+    "dataAtualizacaoGlobal": "2026-09-23T13:54:00",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-14T12:55:05",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraAno": 2026,
+        "compraSequencial": 335,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "01612516000150",
+        "usuarioNome": "Novo BBMNET Licitações",
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-14T12:55:05",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "EDITAL_REVISADO_PE_1022026",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraAno": 2026,
+        "compraSequencial": 335,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "01612516000150",
+        "usuarioNome": "Novo BBMNET Licitações",
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

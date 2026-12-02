@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-02T16:29:43",
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "76238435000130",
+        "compraAno": 2026,
+        "compraSequencial": 107,
+        "itemResultadoNumero": null,
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "Elotech Gestão Pública Ltda",
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-02T16:29:44",
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "76238435000130",
+        "compraAno": 2026,
+        "compraSequencial": 107,
+        "itemResultadoNumero": null,
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "edital.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "Elotech Gestão Pública Ltda",
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

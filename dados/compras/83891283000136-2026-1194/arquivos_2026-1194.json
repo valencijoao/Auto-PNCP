@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83891283000136/compras/2026/1194/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83891283000136/compras/2026/1194/arquivos/1",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "cnpj": "83891283000136",
+        "anoCompra": 2026,
+        "sequencialCompra": 1194,
+        "dataPublicacaoPncp": "2026-10-19T13:10:30",
+        "sequencialDocumento": 1,
+        "titulo": "Edital PE 1587.2026.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83891283000136/compras/2026/1194/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83891283000136/compras/2026/1194/arquivos/2",
+        "tipoDocumentoId": 4,
+        "statusAtivo": true,
+        "cnpj": "83891283000136",
+        "anoCompra": 2026,
+        "sequencialCompra": 1194,
+        "dataPublicacaoPncp": "2026-10-19T13:10:31",
+        "sequencialDocumento": 2,
+        "titulo": "Anexo I Termo de Referencia.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83891283000136/compras/2026/1194/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83891283000136/compras/2026/1194/arquivos/3",
+        "tipoDocumentoId": 7,
+        "statusAtivo": true,
+        "cnpj": "83891283000136",
+        "anoCompra": 2026,
+        "sequencialCompra": 1194,
+        "dataPublicacaoPncp": "2026-10-19T13:10:33",
+        "sequencialDocumento": 3,
+        "titulo": "Anexo III  ETP.pdf",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83891283000136/compras/2026/1194/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83891283000136/compras/2026/1194/arquivos/4",
+        "tipoDocumentoId": 10,
+        "statusAtivo": true,
+        "cnpj": "83891283000136",
+        "anoCompra": 2026,
+        "sequencialCompra": 1194,
+        "dataPublicacaoPncp": "2026-10-19T13:10:33",
+        "sequencialDocumento": 4,
+        "titulo": "Anexo DOD.pdf",
+        "tipoDocumentoNome": "Documento de Formalização da Demanda - DFD",
+        "tipoDocumentoDescricao": "Documento de Formalização da Demanda - DFD"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83891283000136/compras/2026/1194/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83891283000136/compras/2026/1194/arquivos/5",
+        "tipoDocumentoId": 3,
+        "statusAtivo": true,
+        "cnpj": "83891283000136",
+        "anoCompra": 2026,
+        "sequencialCompra": 1194,
+        "dataPublicacaoPncp": "2026-10-19T13:10:34",
+        "sequencialDocumento": 5,
+        "titulo": "Minuta do Contrato.pdf",
+        "tipoDocumentoNome": "Minuta do Contrato",
+        "tipoDocumentoDescricao": "Minuta do Contrato"
+    }
+]

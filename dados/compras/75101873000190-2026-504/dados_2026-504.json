@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 67288.28,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "75101873000190-1-000504/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15317605001952026",
+    "linkProcessoEletronico": "https://sei.utfpr.edu.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?iI3OtHvPArITY997V09rhsSkbDKbaYSycOHqqF2xsM0IaDkkEyJpus7kCPb435VNEAb16AAxmJKUdrsNWVIqQwyMKtfiNZ5sCcMFTkvg4cgtBgkfxyXm-jwDB-aaZtoX",
+    "anoCompra": 2026,
+    "sequencialCompra": 504,
+    "numeroCompra": "195",
+    "processo": "23064.043923/2026-54",
+    "orgaoEntidade": {
+        "cnpj": "75101873000190",
+        "razaoSocial": "UNIVERSIDADE TECNOLOGICA FEDERAL DO PARANA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Cornélio Procópio",
+        "codigoUnidade": "153176",
+        "nomeUnidade": "UTFPR - NÚCLEO REGIONAL NORTE",
+        "codigoIbge": "4106407"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Futura e eventual aquisição de gases especiais para os campi Apucarana, Cornélio Procópio e Londrina, integrantes do Núcleo Regional Norte da Universidade Tecnológica Federal do Paraná,  conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos.",
+    "informacaoComplementar": "As especificações e descrições técnicas, além das unidades de fornecimento, de maneira completa e precisa, estão descritas no Termo de Referência - Anexo I deste Edital, sendo que na ocorrência de possíveis diferenças entre estas e as encontradas na relação de itens gerada pelo site https://www.gov.br/compras/pt-br e disponível para o registro das propostas, e/ou o que consta no Estudo Técnico preliminar, prevalecerão as que constam no Termo de Referência.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-13T07:00:06"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-13T07:00:06",
+    "dataAberturaProposta": "2026-10-13T08:00:00",
+    "dataEncerramentoProposta": "2026-10-23T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-13T07:00:06",
+    "dataAtualizacao": "2026-10-13T07:00:06",
+    "dataAtualizacaoGlobal": "2026-10-13T07:01:38",
+    "usuarioNome": "Compras.gov.br"
+}

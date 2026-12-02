@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76247329000113/compras/2026/78/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76247329000113/compras/2026/78/arquivos/1",
+        "tipoDocumentoId": 2,
+        "titulo": "8 EDITAL PARANA CIDADE.docx",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-05T09:41:44",
+        "cnpj": "76247329000113",
+        "anoCompra": 2026,
+        "sequencialCompra": 78,
+        "sequencialDocumento": 1,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11417287000176/compras/2026/20/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11417287000176/compras/2026/20/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "11417287000176",
+        "anoCompra": 2026,
+        "sequencialCompra": 20,
+        "dataPublicacaoPncp": "2026-11-09T14:38:07",
+        "sequencialDocumento": 2,
+        "titulo": "Relatorio__Edital__WCO6211021140TTSVWHSCDBZZB4.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11417287000176/compras/2026/20/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11417287000176/compras/2026/20/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "11417287000176",
+        "anoCompra": 2026,
+        "sequencialCompra": 20,
+        "dataPublicacaoPncp": "2026-11-09T14:38:17",
+        "sequencialDocumento": 3,
+        "titulo": "3._Estudo_Tecnico_Preliiminar.pdf",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "tipoDocumentoId": 7
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11417287000176/compras/2026/20/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11417287000176/compras/2026/20/arquivos/4",
+        "statusAtivo": true,
+        "cnpj": "11417287000176",
+        "anoCompra": 2026,
+        "sequencialCompra": 20,
+        "dataPublicacaoPncp": "2026-11-09T14:38:27",
+        "sequencialDocumento": 4,
+        "titulo": "4._Termo_de_Referencia.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    }
+]

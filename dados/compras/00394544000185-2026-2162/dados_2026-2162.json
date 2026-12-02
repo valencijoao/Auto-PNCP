@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 854500.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394544000185-1-002162/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=25704805001492026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 2162,
+    "numeroCompra": "149",
+    "processo": "25060.000402/2026-78",
+    "orgaoEntidade": {
+        "cnpj": "00394544000185",
+        "razaoSocial": "MINISTERIO DA SAUDE",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Curitiba",
+        "codigoUnidade": "257048",
+        "nomeUnidade": "DISTRITO SANIT.ESP.INDÍGENA - LITORAL SUL",
+        "codigoIbge": "4106902"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Trata-se da instrução processual para aquisição de 02 (dois) veículos tipo caminhão, destinados ao apoio logístico das equipes de saúde do DSEI Litoral Sul,",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-02T04:00:16"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-02T04:00:16",
+    "dataAberturaProposta": "2026-10-02T09:00:00",
+    "dataEncerramentoProposta": "2026-10-15T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-02T04:00:16",
+    "dataAtualizacao": "2026-10-02T04:00:16",
+    "dataAtualizacaoGlobal": "2026-10-02T04:15:04",
+    "usuarioNome": "Compras.gov.br"
+}

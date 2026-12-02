@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/72962806000171/compras/2026/85/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/72962806000171/compras/2026/85/arquivos/1",
+        "cnpj": "72962806000171",
+        "anoCompra": 2026,
+        "sequencialCompra": 85,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-21T09:44:01",
+        "sequencialDocumento": 1,
+        "titulo": "Edital_33_26_Laboratorio_com_anexos",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "15126437000305-1-003402/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15501305000362026",
+    "linkProcessoEletronico": "https://sei.ebserh.gov.br/sei/modulos/ebserh/tlc/md_ebserh_tlc_processo_exibir.php?hash=ZWZhNmQ2ZDQzYzgyZDBkOWNjMjhmMTRkZmZhODM5NjNlZDRlYWFmNWMzSnpQWHg4ZVUxaVNucGpla3A1WXpnOWZId3pNemcxTjN4OA==",
+    "anoCompra": 2026,
+    "sequencialCompra": 3402,
+    "numeroCompra": "36",
+    "processo": "23526.014525/2026-46",
+    "orgaoEntidade": {
+        "cnpj": "15126437000305",
+        "razaoSocial": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Norte",
+        "codigoUnidade": "155013",
+        "nomeUnidade": "HOSPITAL UNIVERSITÁRIO ONOFRE LOPES",
+        "ufSigla": "RN",
+        "municipioNome": "Natal",
+        "codigoIbge": "2408102"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de Produtos para Saúde - Reagentes para a realização de testes laboratoriais em microbiologia, gasometria, uroanálise, coagulação e glicemia capilar em sistema de automação​ com comodato de equipamentos.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-26T04:03:15"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-26T04:03:14",
+    "dataAberturaProposta": "2026-09-08T08:00:00",
+    "dataEncerramentoProposta": "2026-09-18T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-26T04:03:14",
+    "dataAtualizacao": "2026-09-08T04:04:08",
+    "dataAtualizacaoGlobal": "2026-09-08T04:04:08",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 514827.94,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394544000185-1-001687/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=25705105001022026",
+    "linkProcessoEletronico": "https://sei.saude.gov.br/sip/login.php?sigla_orgao_sistema=MS&sigla_sistema=SEI&infra_url=L3NlaS8=",
+    "anoCompra": 2026,
+    "sequencialCompra": 1687,
+    "numeroCompra": "102",
+    "processo": "25063.000995/2024-81",
+    "orgaoEntidade": {
+        "cnpj": "00394544000185",
+        "razaoSocial": "MINISTERIO DA SAUDE",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Roraima",
+        "codigoUnidade": "257051",
+        "nomeUnidade": "DISTRITO SANIT.ESP.INDÍGENA - LESTE RR",
+        "ufSigla": "RR",
+        "municipioNome": "Boa Vista",
+        "codigoIbge": "1400100"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Serviços de fornecimento de gás oxigênio medicinal, incluindo a cessão de uso de cilindros em regime de comodato.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-14T04:00:27"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-14T04:00:27",
+    "dataAberturaProposta": "2026-08-14T09:00:00",
+    "dataEncerramentoProposta": "2026-08-27T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-14T04:00:27",
+    "dataAtualizacao": "2026-08-14T04:00:27",
+    "dataAtualizacaoGlobal": "2026-08-14T04:00:50",
+    "usuarioNome": "Compras.gov.br"
+}

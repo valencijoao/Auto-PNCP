@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/03238862000145/compras/2026/86/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03238862000145/compras/2026/86/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-15T18:49:34",
+        "cnpj": "03238862000145",
+        "anoCompra": 2026,
+        "sequencialCompra": 86,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL VAN COM ACESSIBILIDADE PARA CADEIRANTE.pdf",
+        "tipoDocumentoId": 2
+    }
+]

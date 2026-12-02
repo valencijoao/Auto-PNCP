@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/12248878000120/compras/2026/19/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/12248878000120/compras/2026/19/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-12T12:11:33",
+        "cnpj": "12248878000120",
+        "anoCompra": 2026,
+        "sequencialCompra": 19,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL__PE_0122026__caminho_1",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

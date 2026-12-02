@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 247118900.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "06354468000160-1-000004/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=42512805000182026",
+    "linkProcessoEletronico": "https://sei.ma.gov.br/sei/controlador.php?acao=arvore_visualizar&acao_origem=procedimento_visualizar&id_procedimento=16387124&infra_sistema=100000100&infra_unidade_atual=110005004&infra_hash=d25d4e56db156c647c7286fa50c8d0a6d03e9bb863f4e8f74ede0c76b10f56ba",
+    "anoCompra": 2026,
+    "sequencialCompra": 4,
+    "numeroCompra": "18",
+    "processo": "2026.110222.24829",
+    "orgaoEntidade": {
+        "cnpj": "06354468000160",
+        "razaoSocial": "ESTADO DO MARANHAO",
+        "poderId": "N",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Maranhão",
+        "codigoUnidade": "425128",
+        "nomeUnidade": "EMA - SECRETARIA DE ESTADO DA SAÚDE",
+        "ufSigla": "MA",
+        "municipioNome": "São Luís",
+        "codigoIbge": "2111300"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada no fornecimento de gases medicinais - oxigênio líquido por tanque criogênico com respectiva central de reserva de cilindros (backups), incluindo a instalação, montagem e manutenção corretiva e preventiva, bem como fornecimento de oxigênio gasoso e ar medicinal gasoso em cilindros, em conformidade com a Resolução RDC nº 50 de 21.02.2002, da ANVISA, ABNT –NBR 12.188/2012, conforme especificações constantes neste Termo de Referência, ",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-01T15:34:26"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-01T15:34:26",
+    "dataAberturaProposta": "2026-09-04T08:00:00",
+    "dataEncerramentoProposta": "2026-09-23T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-01T15:34:26",
+    "dataAtualizacao": "2026-09-01T15:34:26",
+    "dataAtualizacaoGlobal": "2026-09-01T15:35:38",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-09T15:45:22",
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "categoriaLogManutencaoNome": "Contratação",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "10234992000175",
+        "compraAno": 2026,
+        "itemResultadoNumero": null,
+        "compraSequencial": 40,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-09T15:45:22",
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "EDITAL__GASES_MEDICINAIS_reformulado",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "10234992000175",
+        "compraAno": 2026,
+        "itemResultadoNumero": null,
+        "compraSequencial": 40,
+        "itemResultadoSequencial": null
+    }
+]

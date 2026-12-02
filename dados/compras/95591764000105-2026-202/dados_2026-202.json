@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 62695.08,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "95591764000105-1-000202/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15316405003832026",
+    "linkProcessoEletronico": "https://portal.ufsm.br/documentos/publico/processo/documento.html;jsessionid=4e39f3e756654ed6cdcba5d90da1?idDocumento=15830786",
+    "anoCompra": 2026,
+    "sequencialCompra": 202,
+    "numeroCompra": "383",
+    "processo": "23081.068955/2026-54",
+    "orgaoEntidade": {
+        "cnpj": "95591764000105",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DE SANTA MARIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Sul",
+        "codigoUnidade": "153164",
+        "nomeUnidade": "UNIVERSIDADE FEDERAL DE STA.MARIA/RS",
+        "ufSigla": "RS",
+        "municipioNome": "Santa Maria",
+        "codigoIbge": "4316907"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição e fornecimento continuado de oxigênio medicinal, com cilindro incluso, destinado ao Hospital Veterinário Universitário da Universidade Federal de Santa Maria – UFSM.",
+    "informacaoComplementar": "Conforme estabelece o edital, os descritivos e as unidades a serem consideradas para a elaboração das propostas são os constantes na listagem anexa ao termo de referência (anexo ao TR), emitida pela UFSM. Desta forma, ao incluir sua proposta no sistema, favor considerar apenas os descritivos e unidades constantes no anexo ao Termo de Referência do edital. O edital completo encontra-se disponível em https://www.ufsm.br/orgaos-executivos/demapa/licitacoes",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-28T04:00:18"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-28T04:00:17",
+    "dataAberturaProposta": "2026-09-03T08:00:00",
+    "dataEncerramentoProposta": "2026-09-16T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-28T04:00:17",
+    "dataAtualizacao": "2026-08-31T14:17:39",
+    "dataAtualizacaoGlobal": "2026-08-31T14:17:39",
+    "usuarioNome": "Compras.gov.br"
+}

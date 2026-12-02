@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 957000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "14105183000114-1-000138/2026",
+    "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]Wh2eCuasAKovrf8IxtUETOteWo6ofcSKPIc5MYcB0pS_IHJFaUoyPtO69S5g_PCVMeSGMZ/cm8v_qmeSMKYia3Gpde9JJ51eB3od2tTCf6s=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 138,
+    "numeroCompra": "048",
+    "processo": "232/2026",
+    "orgaoEntidade": {
+        "cnpj": "14105183000114",
+        "razaoSocial": "MUNICIPIO DE BOM JESUS DA LAPA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Bahia",
+        "ufSigla": "BA",
+        "municipioNome": "Bom Jesus da Lapa",
+        "codigoUnidade": "1556",
+        "nomeUnidade": "Prefeitura Municipal de Bom Jesus da Lapa",
+        "codigoIbge": "2903904"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "aquisição de veículos automotores novos (zero quilômetro), do tipo furgão adaptado/convertido para passageiros (Vans), sendo 01 (uma) unidade de porte médio e 01 (uma) unidade de porte grande, para atender às demandas logísticas e de transporte da Secretaria Municipal de Educação",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-28T08:20:59"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-28T08:20:59",
+    "dataAberturaProposta": "2026-09-28T12:00:00",
+    "dataEncerramentoProposta": "2026-10-08T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-28T08:20:59",
+    "dataAtualizacao": "2026-09-28T08:20:59",
+    "dataAtualizacaoGlobal": "2026-09-28T08:20:59",
+    "usuarioNome": "Bolsa Nacional De Compras - BNC"
+}

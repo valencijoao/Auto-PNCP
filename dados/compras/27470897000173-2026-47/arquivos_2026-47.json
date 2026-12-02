@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/27470897000173/compras/2026/47/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27470897000173/compras/2026/47/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-10T13:56:27",
+        "cnpj": "27470897000173",
+        "anoCompra": 2026,
+        "sequencialCompra": 47,
+        "sequencialDocumento": 1,
+        "titulo": "Capa-Licitacao.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/27470897000173/compras/2026/47/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27470897000173/compras/2026/47/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-10T13:59:07",
+        "cnpj": "27470897000173",
+        "anoCompra": 2026,
+        "sequencialCompra": 47,
+        "sequencialDocumento": 4,
+        "titulo": "EDITAL-DE-PREGAO-ELETRONICO-N-021-2026.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/27470897000173/compras/2026/47/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27470897000173/compras/2026/47/arquivos/5",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-10T15:16:18",
+        "cnpj": "27470897000173",
+        "anoCompra": 2026,
+        "sequencialCompra": 47,
+        "sequencialDocumento": 5,
+        "titulo": "Termo_de_Referencia_de_viaturas_descaracterizadas_retificado.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

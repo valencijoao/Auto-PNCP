@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18677609000165/compras/2026/174/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18677609000165/compras/2026/174/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-29T11:59:01",
+        "cnpj": "18677609000165",
+        "anoCompra": 2026,
+        "sequencialCompra": 174,
+        "sequencialDocumento": 1,
+        "titulo": "052-2026%20Edital%20Oxigenio%20entre%20outros.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

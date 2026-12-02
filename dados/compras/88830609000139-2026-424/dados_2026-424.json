@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1144973.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "88830609000139-1-000424/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98859905000612026",
+    "linkProcessoEletronico": "http://cenlic.caxias.rs.gov.br/licitacoes.php",
+    "anoCompra": 2026,
+    "sequencialCompra": 424,
+    "numeroCompra": "61",
+    "processo": "189/2026",
+    "orgaoEntidade": {
+        "cnpj": "88830609000139",
+        "razaoSocial": "MUNICIPIO DE CAXIAS DO SUL",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Sul",
+        "codigoUnidade": "988599",
+        "nomeUnidade": "MRS-PREFEITURA MUNICIPAL DE CAXIAS DO SUL",
+        "ufSigla": "RS",
+        "municipioNome": "Caxias do Sul",
+        "codigoIbge": "4305108"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Fornecimento de oxigênio, com concessão de equipamento(s) em comodato (válvulas reguladoras para os cilindros de gases, fluxômetros com umidificadores para oxigenação, válvulas para aspiração de secreções com frasco coletor e carrinhos para transporte).",
+    "informacaoComplementar": "Em caso de divergência entre as especificações do objeto contidas no Sistema SIASG e as deste Edital e seus Anexos, prevalecerão as constantes nesse último.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-07T08:26:31"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-07T08:26:31",
+    "dataAberturaProposta": "2026-09-03T08:00:00",
+    "dataEncerramentoProposta": "2026-09-16T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-07T08:26:31",
+    "dataAtualizacao": "2026-09-02T10:59:38",
+    "dataAtualizacaoGlobal": "2026-09-02T10:59:38",
+    "usuarioNome": "Compras.gov.br"
+}

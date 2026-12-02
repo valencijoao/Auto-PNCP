@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 2736091.31,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "76282656000106-1-000851/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98769105004142026",
+    "linkProcessoEletronico": "https://sei.maringa.pr.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?S_9j_Fe3RwhnXx3BsfO5jwZvyItlFhqIdlyuzlwm6WBZ8bPRsQOiQ3RH9d1bBJzxCGdCwVtqRVJvjU3zaUL3f6UaVyIA_SfU7z-PRnnz176Jr6TiJe2P5b2aAGRuxst1",
+    "anoCompra": 2026,
+    "sequencialCompra": 851,
+    "numeroCompra": "414",
+    "processo": "2032026",
+    "orgaoEntidade": {
+        "cnpj": "76282656000106",
+        "razaoSocial": "MUNICIPIO DE MARINGA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Maringá",
+        "codigoIbge": "4115200",
+        "codigoUnidade": "987691",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE MARINGA - PR"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa para implantação de solução semafórica integrada, compreendendo o fornecimento de equipamentos, materiais e componentes, instalação, programação, configuração e integração da solução fornecida, testes, comissionamento e entrega operacional autônoma da solução semafórica integrada nos 11 (onze) cruzamentos definidos no projeto executivo, visando à modernização da infraestrutura semafórica da Avenida Tuiuti, no Município de Maringá/PR.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-02T11:25:05"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-02T11:25:05"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-02T11:25:05",
+    "dataAberturaProposta": "2026-10-06T08:00:00",
+    "dataEncerramentoProposta": "2026-10-27T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-02T11:25:05",
+    "dataAtualizacao": "2026-10-02T11:25:05",
+    "dataAtualizacaoGlobal": "2026-10-02T11:26:15",
+    "usuarioNome": "Compras.gov.br"
+}

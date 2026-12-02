@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 6220.82,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00509968000148-1-003371/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=08000806001042026",
+    "linkProcessoEletronico": "https://portal.trt3.jus.br/internet/transparencia/licitacoes-e-contratos/licitacoes/licitacoes-a-partir-de-2018?year:year=2026&kind=dispensa-eletronica",
+    "anoCompra": 2026,
+    "sequencialCompra": 3371,
+    "numeroCompra": "104",
+    "processo": "19360/2026",
+    "orgaoEntidade": {
+        "cnpj": "00509968000148",
+        "razaoSocial": "TRIBUNAL SUPERIOR DO TRABALHO",
+        "poderId": "J",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Belo Horizonte",
+        "codigoIbge": "3106200",
+        "codigoUnidade": "080008",
+        "nomeUnidade": "TRIBUNAL REGIONAL DO TRABALHO DA 3ª REGIÃO"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "codigo": 19
+    },
+    "objetoCompra": "Contratação de empresa especializada para prestação de serviço de recarga de cilindros com gás medicinal de oxigênio; realização de testes hidrostáticos de pressão; emissão de laudos, aquisição de 02 (dois) reguladores de pressão com fluxômetro para cilindro de oxigênio medicinal e aquisição de 2 kits de oxigênio de 3 litros, nos termos do Aviso de Contratação Direta e seus anexos.",
+    "informacaoComplementar": "SEMPRE QUE A ESPECIFICAÇÃO TÉCNICA DO CATMAT E CATSER NÃO CORRESPONDER À DESCRIÇÃO DO TERMO DE REFERÊNCIA (ANEXO II DO AVISO DE DISPENSA), PREVALECERÁ A QUE CONSTA DO TR.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-02T13:42:33"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-02T13:42:32",
+    "dataAberturaProposta": "2026-10-02T14:00:00",
+    "dataEncerramentoProposta": "2026-10-08T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-02T13:42:32",
+    "dataAtualizacao": "2026-10-02T13:42:32",
+    "dataAtualizacaoGlobal": "2026-10-02T13:43:36",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 1699373.72,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "04092672000125-1-000537/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98000505001362026",
+    "linkProcessoEletronico": "https://eproc.ji-parana.ro.gov.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 537,
+    "numeroCompra": "136",
+    "processo": "1-10076/2026",
+    "orgaoEntidade": {
+        "cnpj": "04092672000125",
+        "razaoSocial": "MUNICIPIO DE JI-PARANA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rondônia",
+        "codigoUnidade": "980005",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE JI-PARANÁ",
+        "ufSigla": "RO",
+        "municipioNome": "Ji-Paraná",
+        "codigoIbge": "1100122"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preços para futura e eventual aquisição de ônibus escolares rurais tipo ORE 1\n(4x4), visando atender as necessidades de transporte escolar da Rede Municipal de Ensino de Ji-\nParaná/RO (SEMED), conforme condições, quantidades e exigências estabelecidas no Edital e seus\nanexos.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-18T14:13:12"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-18T14:13:12"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-18T14:13:12",
+    "dataAberturaProposta": "2026-09-21T08:30:00",
+    "dataEncerramentoProposta": "2026-10-09T09:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-18T14:13:12",
+    "dataAtualizacao": "2026-09-18T14:13:12",
+    "dataAtualizacaoGlobal": "2026-09-18T14:14:13",
+    "usuarioNome": "Compras.gov.br"
+}

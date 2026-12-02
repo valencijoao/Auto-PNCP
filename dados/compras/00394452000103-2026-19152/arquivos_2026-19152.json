@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/19152/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/19152/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-02T08:03:19",
+        "cnpj": "00394452000103",
+        "anoCompra": 2026,
+        "sequencialCompra": 19152,
+        "sequencialDocumento": 1,
+        "titulo": "Autorizacao_OD_-_dispensa_226_2026_assinado.pdf",
+        "tipoDocumentoId": 20,
+        "tipoDocumentoNome": "Ato que autoriza a Contratação Direta",
+        "tipoDocumentoDescricao": "Ato que autoriza a Contratação Direta"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/19152/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/19152/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-02T08:04:19",
+        "cnpj": "00394452000103",
+        "anoCompra": 2026,
+        "sequencialCompra": 19152,
+        "sequencialDocumento": 2,
+        "titulo": "Aviso_de_Contracao_direta_disp_226_assinado.pdf",
+        "tipoDocumentoId": 1,
+        "tipoDocumentoNome": "Aviso de Contratação Direta",
+        "tipoDocumentoDescricao": "Aviso de Contratação Direta"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/19152/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/19152/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-02T08:04:20",
+        "cnpj": "00394452000103",
+        "anoCompra": 2026,
+        "sequencialCompra": 19152,
+        "sequencialDocumento": 3,
+        "titulo": "169/2026.pdf",
+        "tipoDocumentoId": 7,
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/19152/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/19152/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-02T08:11:20",
+        "cnpj": "00394452000103",
+        "anoCompra": 2026,
+        "sequencialCompra": 19152,
+        "sequencialDocumento": 4,
+        "titulo": "98/2026.pdf",
+        "tipoDocumentoId": 4,
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    }
+]

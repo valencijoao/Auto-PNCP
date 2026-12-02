@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 299268.48,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394452000103-1-023925/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16003905001562026",
+    "linkProcessoEletronico": "https://hges.eb.mil.br/index.php/publicacoes/itemlist/category/5-salc",
+    "anoCompra": 2026,
+    "sequencialCompra": 23925,
+    "numeroCompra": "156",
+    "processo": "64585.009782/2026-49",
+    "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "razaoSocial": "COMANDO DO EXERCITO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Bahia",
+        "ufSigla": "BA",
+        "municipioNome": "Salvador",
+        "codigoIbge": "2927408",
+        "nomeUnidade": "HOSPITAL GERAL DE SALVADOR",
+        "codigoUnidade": "160039"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Serviço de locação de central automatizada de suprimento de ar comprimido medicinal e vácuo clinico.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-09T08:03:09"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-09T08:03:08",
+    "dataAberturaProposta": "2026-11-09T09:00:00",
+    "dataEncerramentoProposta": "2026-11-24T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-09T08:03:08",
+    "dataAtualizacao": "2026-11-09T08:03:08",
+    "dataAtualizacaoGlobal": "2026-11-09T08:18:13",
+    "usuarioNome": "Compras.gov.br"
+}

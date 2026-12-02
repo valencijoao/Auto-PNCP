@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/14608771000170/compras/2026/28/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14608771000170/compras/2026/28/arquivos/1",
+        "sequencialDocumento": 1,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-15T14:56:23",
+        "cnpj": "14608771000170",
+        "anoCompra": 2026,
+        "sequencialCompra": 28,
+        "titulo": "ETP 2  OXIGeNIO",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/14608771000170/compras/2026/28/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14608771000170/compras/2026/28/arquivos/2",
+        "sequencialDocumento": 2,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-15T14:56:28",
+        "cnpj": "14608771000170",
+        "anoCompra": 2026,
+        "sequencialCompra": 28,
+        "titulo": "TR",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/14608771000170/compras/2026/28/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14608771000170/compras/2026/28/arquivos/3",
+        "sequencialDocumento": 3,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-15T14:56:28",
+        "cnpj": "14608771000170",
+        "anoCompra": 2026,
+        "sequencialCompra": 28,
+        "titulo": "EDITAL Pregao 27 Oxigenio 27 2026",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/14608771000170/compras/2026/28/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/14608771000170/compras/2026/28/arquivos/4",
+        "sequencialDocumento": 4,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-15T14:56:32",
+        "cnpj": "14608771000170",
+        "anoCompra": 2026,
+        "sequencialCompra": 28,
+        "titulo": "CONTRATO",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

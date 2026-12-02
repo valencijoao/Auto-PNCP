@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76205814000124/compras/2026/318/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76205814000124/compras/2026/318/arquivos/1",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "cnpj": "76205814000124",
+        "anoCompra": 2026,
+        "sequencialCompra": 318,
+        "sequencialDocumento": 1,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-19T17:06:14",
+        "titulo": "Edital - Pregao Eletronico n 80 - Aquisicao de veiculo novo do tipo Van teto alto.docx"
+    }
+]

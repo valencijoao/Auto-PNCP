@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1269975.5,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00509018000113-1-002151/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=07001305001322026",
+    "linkProcessoEletronico": "https://sei.tre-ba.jus.br/sei/controlador_externo.php?acao=usuario_externo_logar&id_orgao_acesso_externo=0",
+    "anoCompra": 2026,
+    "sequencialCompra": 2151,
+    "numeroCompra": "132",
+    "processo": "0012404-87.2026.6.05.8000",
+    "orgaoEntidade": {
+        "cnpj": "00509018000113",
+        "razaoSocial": "TRIBUNAL SUPERIOR ELEITORAL",
+        "poderId": "J",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Bahia",
+        "ufSigla": "BA",
+        "municipioNome": "Salvador",
+        "codigoIbge": "2927408",
+        "codigoUnidade": "070013",
+        "nomeUnidade": "TRIBUNAL REGIONAL ELEITORAL DA BAHIA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Contratação de Empresa de Engenharia para a execução dos serviços de fornecimento e instalação de grupo gerador de energia elétrica, incluindo obras civis, instalações elétricas, painéis de baixa tensão, banco de capacitores, e demais sistemas para a subestação do Anexo II da sede do TRE-BA, situado na Primeira Avenida do CAB, n.º 150, Centro Administrativo da Bahia, Salvador, sob o regime de empreitada por preço unitário.",
+    "informacaoComplementar": "O Edital está disponível no Portal de Compras do Governo Federal (www.gov.br/compras), bem como no Portal Nacional de Compras Públicas (PNCP) e no site do Tribunal, no endereço www.tre-ba.jus.br. Outras informações poderão ser obtidas por meio do telefone (71) 3373-7081.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-15T04:03:12"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-15T04:03:11",
+    "dataAberturaProposta": "2026-09-29T08:00:00",
+    "dataEncerramentoProposta": "2026-10-16T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-15T04:03:11",
+    "dataAtualizacao": "2026-09-29T04:04:01",
+    "dataAtualizacaoGlobal": "2026-09-29T04:04:01",
+    "usuarioNome": "Compras.gov.br"
+}

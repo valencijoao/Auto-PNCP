@@ -1,0 +1,75 @@
+{
+    "valorTotalEstimado": 162608.52,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "75967760000171-1-000112/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98793705000222026",
+    "linkProcessoEletronico": "https://protocolo.betha.cloud/#/modulos",
+    "anoCompra": 2026,
+    "sequencialCompra": 112,
+    "numeroCompra": "22",
+    "processo": "105/2026",
+    "orgaoEntidade": {
+        "cnpj": "75967760000171",
+        "razaoSocial": "MUNICIPIO DE UNIAO DA VITORIA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "União da Vitória",
+        "codigoIbge": "4128203",
+        "codigoUnidade": "987937",
+        "nomeUnidade": "MPR-PREFEITURA MUNICIPAL DE UNIAO DA VITORIA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Registro de Preços para futura e eventual contratação de empresa especializada para o fornecimento parcelado de recargas de oxigênio medicinal em cilindros, incluindo o fornecimento dos respectivos cilindros em regime de comodato, destinados ao atendimento das necessidades das Unidades Básicas de Saúde (UBSs) do Município de União da Vitória/PR, conforme condições, quantidades, especificações e exigências estabelecidas neste Edital e seus respectivos anexos.",
+    "informacaoComplementar": "PREGÃO ELETRÔNICO Nº 47/2026 – PMUVA\n(Processo Administrativo n.º 105/2026)\n",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-29T09:02:42"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-29T09:02:42"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-29T09:02:42"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-29T09:02:42",
+    "dataAberturaProposta": "2026-09-29T09:00:00",
+    "dataEncerramentoProposta": "2026-10-15T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-29T09:02:42",
+    "dataAtualizacao": "2026-09-29T09:02:42",
+    "dataAtualizacaoGlobal": "2026-09-29T09:05:08",
+    "usuarioNome": "Compras.gov.br"
+}

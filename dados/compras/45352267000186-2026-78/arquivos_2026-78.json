@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/45352267000186/compras/2026/78/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45352267000186/compras/2026/78/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-12T13:45:19",
+        "cnpj": "45352267000186",
+        "anoCompra": 2026,
+        "sequencialCompra": 78,
+        "sequencialDocumento": 1,
+        "titulo": "Prego_Eletrnico_n_332026__Recarga_de_Oxignio",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 429777.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394502000144-1-009781/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=76570005000822026",
+    "linkProcessoEletronico": "https://prod.sigad.mar.mil.br/apps/tarefas/administrativo/minhas-tarefas/entrada/tarefa/38680050/processo/797297/visualizar/capa",
+    "anoCompra": 2026,
+    "sequencialCompra": 9781,
+    "numeroCompra": "82",
+    "processo": "63471.001349/2026-80",
+    "orgaoEntidade": {
+        "cnpj": "00394502000144",
+        "razaoSocial": "COMANDO DA MARINHA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "codigoUnidade": "765700",
+        "nomeUnidade": "CENTRO MEDICO ASSISTENCIAL DA MARINHA",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "codigoIbge": "3304557"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de equipamentos, componentes, acessórios e demais materiais destinados ao Sistema de Gases Medicinais e Odontológicos, incluindo fornecimento, instalação, montagem, interligação à infraestrutura existente,\ntestes, comissionamento e treinamento Operacional.",
+    "informacaoComplementar": "Atentar ao Anexo I disposto ao final do Termo de Referência e ao Estudo Técnico Preliminar",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-14T04:00:21"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-14T04:00:20",
+    "dataAberturaProposta": "2026-08-14T08:00:00",
+    "dataEncerramentoProposta": "2026-08-26T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-14T04:00:20",
+    "dataAtualizacao": "2026-08-14T04:00:20",
+    "dataAtualizacaoGlobal": "2026-08-14T04:00:37",
+    "usuarioNome": "Compras.gov.br"
+}

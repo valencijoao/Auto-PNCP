@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18315218000109/compras/2026/67/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18315218000109/compras/2026/67/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-18T13:53:29",
+        "cnpj": "18315218000109",
+        "anoCompra": 2026,
+        "sequencialCompra": 67,
+        "sequencialDocumento": 1,
+        "titulo": "01Edital_Pregao_Eletronico_Pl_2712026.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18315218000109/compras/2026/67/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18315218000109/compras/2026/67/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-18T13:53:37",
+        "cnpj": "18315218000109",
+        "anoCompra": 2026,
+        "sequencialCompra": 67,
+        "sequencialDocumento": 2,
+        "titulo": "TR_PL_2712026.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18315218000109/compras/2026/67/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18315218000109/compras/2026/67/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-22T13:10:40",
+        "cnpj": "18315218000109",
+        "anoCompra": 2026,
+        "sequencialCompra": 67,
+        "sequencialDocumento": 3,
+        "titulo": "Resposta_ao_Pedido_de_Esclarecimento__Mascarello_Carrocerias_e_Onibus_Ltda.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18315218000109/compras/2026/67/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18315218000109/compras/2026/67/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T13:00:40",
+        "cnpj": "18315218000109",
+        "anoCompra": 2026,
+        "sequencialCompra": 67,
+        "sequencialDocumento": 4,
+        "titulo": "271202676__Resposta_ao_Pedido_de_Esclarecimento__MINAS_MAQUINAS_S.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18315218000109/compras/2026/67/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18315218000109/compras/2026/67/arquivos/5",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T13:00:41",
+        "cnpj": "18315218000109",
+        "anoCompra": 2026,
+        "sequencialCompra": 67,
+        "sequencialDocumento": 5,
+        "titulo": "271202676__Julgamento_Impugnacoes_PE_016_2026.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

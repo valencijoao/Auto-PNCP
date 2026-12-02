@@ -1,0 +1,75 @@
+{
+    "valorTotalEstimado": 253981.86,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "13672605000170-1-000174/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98394905000202026",
+    "linkProcessoEletronico": "https://www.gov.br/compras/pt-br",
+    "anoCompra": 2026,
+    "sequencialCompra": 174,
+    "numeroCompra": "20",
+    "processo": "247/2026",
+    "orgaoEntidade": {
+        "cnpj": "13672605000170",
+        "razaoSocial": "MUNICIPIO DE UNA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Bahia",
+        "ufSigla": "BA",
+        "municipioNome": "Una",
+        "codigoUnidade": "983949",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE UNA - BA",
+        "codigoIbge": "2932507"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de reagente e materiais de laboratório para utilização na manutenção das atividades do laboratório do Hospital Municipal Frei Silvério. ",
+    "informacaoComplementar": "Aquisição de reagente e materiais de laboratório para utilização na manutenção das atividades do laboratório do Hospital Municipal Frei Silvério. ",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-19T20:55:50"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-19T20:55:50"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-19T20:55:50"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-19T20:55:50",
+    "dataAberturaProposta": "2026-10-20T08:00:00",
+    "dataEncerramentoProposta": "2026-11-03T10:29:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-19T20:55:50",
+    "dataAtualizacao": "2026-10-19T20:55:50",
+    "dataAtualizacaoGlobal": "2026-10-19T20:57:18",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-11-03T16:19:02",
+        "usuarioNome": "IPM Sistemas",
+        "categoriaLogManutencaoNome": "Contratação",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "76977768000181",
+        "compraAno": 2026,
+        "compraSequencial": 211,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-11-03T16:19:02",
+        "usuarioNome": "IPM Sistemas",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Edital Pregao Eletronico n 0622026 - Aquisicao de Caminhao 0KmSEINFRA.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "76977768000181",
+        "compraAno": 2026,
+        "compraSequencial": 211,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

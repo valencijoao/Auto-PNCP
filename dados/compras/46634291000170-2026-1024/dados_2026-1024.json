@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 632504.48,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46634291000170-1-001024/2026",
+    "linkSistemaOrigem": "",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 1024,
+    "numeroCompra": "168",
+    "processo": "54148/2026",
+    "orgaoEntidade": {
+        "cnpj": "46634291000170",
+        "razaoSocial": "MUNICIPIO DE ITAPETININGA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "4.2026",
+        "nomeUnidade": "SECRETARIA MUNICIPAL DE EDUCACAO ",
+        "ufSigla": "SP",
+        "municipioNome": "Itapetininga",
+        "codigoIbge": "3522307"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": "",
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "ABERTURA DE PROCESSO LICITATÓRIO ATRAVÉS DE REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAL DE HIGIENE - SECRETARIA MUNICIPAL DE EDUCAÇÃO, COM APLICAÇÃO DAS COTAS ABERTAS E RESERVADAS, NOS TERMOS DO ARTIGO 48, INCISO III DA LEI COMPLEMENTAR Nº 123/2006, EM CONFORMIDADE COM A LEI Nº 14.133/2021.",
+    "informacaoComplementar": "COM APLICAÇÃO DAS COTAS ABERTAS E RESERVADAS, NOS TERMOS DO ARTIGO 48, INCISO III DA LEI COMPLEMENTAR Nº 123/2006, EM CONFORMIDADE COM A LEI Nº 14.133/2021.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-14T11:23:41"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-14T11:23:41",
+    "dataAberturaProposta": "2026-09-14T09:00:00",
+    "dataEncerramentoProposta": "2026-09-28T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-14T11:23:41",
+    "dataAtualizacao": "2026-09-14T11:23:41",
+    "dataAtualizacaoGlobal": "2026-09-14T11:23:41",
+    "usuarioNome": "JL Alves Gestão"
+}

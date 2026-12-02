@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-13T09:19:25",
+        "usuarioNome": "HLH Assessoria e Consultoria Ltda",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação",
+        "compraAno": 2026,
+        "compraOrgaoCnpj": "18303222000149",
+        "compraSequencial": 129,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-13T09:19:25",
+        "usuarioNome": "HLH Assessoria e Consultoria Ltda",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "edital - PL 0088 2026 PE 0036 2026 - CONCENTRADORES DE OXIGENIO 114649",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "compraAno": 2026,
+        "compraOrgaoCnpj": "18303222000149",
+        "compraSequencial": 129,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

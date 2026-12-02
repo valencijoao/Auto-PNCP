@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 4765720.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "78680337000770-1-000368/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92609705000632026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 368,
+    "numeroCompra": "63",
+    "processo": "26512852-1",
+    "orgaoEntidade": {
+        "cnpj": "78680337000770",
+        "razaoSocial": "UNIVERSIDADE ESTADUAL DO OESTE DO PARANA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "926097",
+        "nomeUnidade": "UNIVERSIDADE EST OESTE DO PARANA (REITORIA)",
+        "ufSigla": "PR",
+        "municipioNome": "Cascavel",
+        "codigoIbge": "4104808"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Prestação de serviço de contratação para Data Center",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-08T16:35:29"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-08T16:35:29",
+    "dataAberturaProposta": "2026-09-10T08:00:00",
+    "dataEncerramentoProposta": "2026-09-29T08:29:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-08T16:35:29",
+    "dataAtualizacao": "2026-09-08T16:35:29",
+    "dataAtualizacaoGlobal": "2026-09-08T16:36:30",
+    "usuarioNome": "Compras.gov.br"
+}

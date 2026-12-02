@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1533840.36,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394684000153-1-000153/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=97400205000302026",
+    "linkProcessoEletronico": "https://portalsei.df.gov.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 153,
+    "numeroCompra": "30",
+    "processo": "00060-00185916/2026-54",
+    "orgaoEntidade": {
+        "cnpj": "00394684000153",
+        "razaoSocial": "SECRETARIA DE ESTADO DE ECONOMIA DO DISTRITO FEDERAL",
+        "poderId": "E",
+        "esferaId": "D"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoUnidade": "974002",
+        "nomeUnidade": "SECRETARIA DE ESTADO DE ECONOMIA DO DF",
+        "codigoIbge": "5300108"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de preços para a aquisição de veículo tipo van adaptado para unidade móvel odontológica, zero km, para atender a demanda da Secretaria de Estado de Saúde",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 6,
+            "nome": "Distrital",
+            "descricao": "Recurso orçamentário distrital disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-06T15:27:09"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-06T15:27:09",
+    "dataAberturaProposta": "2026-11-09T08:00:00",
+    "dataEncerramentoProposta": "2026-11-23T09:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-06T15:27:09",
+    "dataAtualizacao": "2026-11-06T15:27:09",
+    "dataAtualizacaoGlobal": "2026-11-06T15:28:09",
+    "usuarioNome": "Compras.gov.br"
+}

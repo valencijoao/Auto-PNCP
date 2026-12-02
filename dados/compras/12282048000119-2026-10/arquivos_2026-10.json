@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/12282048000119/compras/2026/10/arquivos/1",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoNome": "Edital",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/12282048000119/compras/2026/10/arquivos/1",
+        "cnpj": "12282048000119",
+        "anoCompra": 2026,
+        "sequencialCompra": 10,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-19T16:41:07",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_DO_PREGO_0442026_SRP__PROC._ADM._20260908001__LOCAO_DE_USINAS_GERADORAS_DE_OXIGNIO_E_AR_MEDICINAL__SESMAB_1",
+        "tipoDocumentoId": 2
+    }
+]

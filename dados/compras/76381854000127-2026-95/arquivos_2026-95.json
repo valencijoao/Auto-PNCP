@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76381854000127/compras/2026/95/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76381854000127/compras/2026/95/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-10T15:29:35",
+        "cnpj": "76381854000127",
+        "anoCompra": 2026,
+        "sequencialCompra": 95,
+        "sequencialDocumento": 1,
+        "titulo": "P_31_OXIGENIO",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76381854000127/compras/2026/95/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76381854000127/compras/2026/95/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-21T13:27:22",
+        "cnpj": "76381854000127",
+        "anoCompra": 2026,
+        "sequencialCompra": 95,
+        "sequencialDocumento": 2,
+        "titulo": "NOTA_DE_SUSPENSO_312026",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76381854000127/compras/2026/95/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76381854000127/compras/2026/95/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-31T11:21:35",
+        "cnpj": "76381854000127",
+        "anoCompra": 2026,
+        "sequencialCompra": 95,
+        "sequencialDocumento": 3,
+        "titulo": "P_31_OXIGENIO.docx_RETIFICADO",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

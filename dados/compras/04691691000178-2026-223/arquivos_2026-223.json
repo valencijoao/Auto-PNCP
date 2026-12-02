@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/04691691000178/compras/2026/223/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04691691000178/compras/2026/223/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-13T08:45:04",
+        "cnpj": "04691691000178",
+        "anoCompra": 2026,
+        "sequencialCompra": 223,
+        "sequencialDocumento": 1,
+        "titulo": "Edital na integra e anexos.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/04691691000178/compras/2026/223/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04691691000178/compras/2026/223/arquivos/2",
+        "tipoDocumentoNome": "Outros Documentos",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-13T08:45:06",
+        "cnpj": "04691691000178",
+        "anoCompra": 2026,
+        "sequencialCompra": 223,
+        "sequencialDocumento": 2,
+        "titulo": "Anexo 4.a - Cronograma (Licitante).xlsx",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/04691691000178/compras/2026/223/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04691691000178/compras/2026/223/arquivos/3",
+        "tipoDocumentoNome": "Outros Documentos",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-13T08:45:06",
+        "cnpj": "04691691000178",
+        "anoCompra": 2026,
+        "sequencialCompra": 223,
+        "sequencialDocumento": 3,
+        "titulo": "Aviso de Abertura de Licitacao.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]

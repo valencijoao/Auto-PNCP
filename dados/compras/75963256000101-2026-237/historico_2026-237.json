@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-11-10T14:42:45",
+        "usuarioNome": "BLL Compras",
+        "categoriaLogManutencaoNome": "Contratação",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "75963256000101",
+        "compraAno": 2026,
+        "compraSequencial": 237,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-11-10T14:42:45",
+        "usuarioNome": "BLL Compras",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "PREGO_1172026_1_CARGA_MEDICINAL_CILINDRO_W_FLUXOMETRO_PARA_A_SEC_DE_SADE",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "75963256000101",
+        "compraAno": 2026,
+        "compraSequencial": 237,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

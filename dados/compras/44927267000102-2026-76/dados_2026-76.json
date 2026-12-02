@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "44927267000102-1-000076/2026",
+    "linkSistemaOrigem": "",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 76,
+    "numeroCompra": "43",
+    "processo": "91/2026",
+    "orgaoEntidade": {
+        "cnpj": "44927267000102",
+        "razaoSocial": "MUNICIPIO DE PACAEMBU",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Pacaembu",
+        "codigoIbge": "3534906",
+        "codigoUnidade": "23.2026",
+        "nomeUnidade": "FUNDO MUNICIPAL DE SAÚDE"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": "",
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "REGISTRO DE PREÇOS para aquisições futuras e parceladas de RECARGAS DE GASES MEDICINAIS E AQUISIÇÃO DE ACESSÓRIO, para atender as necessidades da Prefeitura Municipal de Pacaembu.",
+    "informacaoComplementar": "",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-25T08:24:41"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-25T08:24:41"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-25T08:24:41",
+    "dataAberturaProposta": "2026-09-24T14:00:00",
+    "dataEncerramentoProposta": "2026-10-06T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-25T08:24:41",
+    "dataAtualizacao": "2026-09-25T08:24:41",
+    "dataAtualizacaoGlobal": "2026-09-25T08:24:41",
+    "usuarioNome": "JL Alves Gestão"
+}

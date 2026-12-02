@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-11-18T16:16:42",
+        "usuarioNome": "GCASPP CONSULTORIA CONTABIL E SISTEMAS LTDA",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação",
+        "compraOrgaoCnpj": "45685872000179",
+        "compraAno": 2026,
+        "compraSequencial": 439,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-11-18T16:16:43",
+        "usuarioNome": "GCASPP CONSULTORIA CONTABIL E SISTEMAS LTDA",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "f28cfccedd1b4287a0f26728d5893527PregAo EletrOnico n  10026  Aq de oxigenio.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "compraOrgaoCnpj": "45685872000179",
+        "compraAno": 2026,
+        "compraSequencial": 439,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

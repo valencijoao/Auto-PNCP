@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/12640342000155/compras/2026/68/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/12640342000155/compras/2026/68/arquivos/1",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "cnpj": "12640342000155",
+        "anoCompra": 2026,
+        "sequencialCompra": 68,
+        "dataPublicacaoPncp": "2026-10-20T10:53:05",
+        "sequencialDocumento": 1,
+        "titulo": "020-2026_-_PREGAO_ELETRONICO_-_TIRAS_REAGENTES.pdf.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

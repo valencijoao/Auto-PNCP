@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 393166.67,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46523171000104-1-000385/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45057305001402026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 385,
+    "numeroCompra": "140",
+    "processo": "00.753/2026",
+    "orgaoEntidade": {
+        "cnpj": "46523171000104",
+        "razaoSocial": "MUNICIPIO DE OSASCO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Osasco",
+        "codigoUnidade": "450573",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE OSASCO",
+        "codigoIbge": "3534401"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "AQUISIÇÃO DE CAMINHÃO EQUIPADO COM BAÚ REFRIGERADO ISOTÉRMICO VISANDO ATENDER AS NECESSIDADES DO BANCO DE ALIMENTOS DE OSASCO. ",
+    "informacaoComplementar": "Em caso de discordância existente entre as especificações deste objeto descritas no Comprasgov e as especificações constantes deste Edital, prevalecerá as especificações do EDITAL.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-06T15:29:56"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-06T15:29:56",
+    "dataAberturaProposta": "2026-11-11T10:00:00",
+    "dataEncerramentoProposta": "2026-11-26T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-06T15:29:56",
+    "dataAtualizacao": "2026-11-10T16:30:25",
+    "dataAtualizacaoGlobal": "2026-11-10T16:30:25",
+    "usuarioNome": "Compras.gov.br"
+}

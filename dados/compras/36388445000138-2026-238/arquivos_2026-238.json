@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/36388445000138/compras/2026/238/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/36388445000138/compras/2026/238/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-06T15:30:38",
+        "cnpj": "36388445000138",
+        "anoCompra": 2026,
+        "sequencialCompra": 238,
+        "sequencialDocumento": 1,
+        "titulo": "Pregao Eletronico 0822026 caminhao autobomba.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

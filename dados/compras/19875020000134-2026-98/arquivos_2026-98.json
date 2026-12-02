@@ -1,0 +1,30 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/19875020000134/compras/2026/98/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/19875020000134/compras/2026/98/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "19875020000134",
+        "anoCompra": 2026,
+        "sequencialCompra": 98,
+        "dataPublicacaoPncp": "2026-10-19T12:12:34",
+        "titulo": "Edital_PE_362026__Oxigenio_assinado.pdf",
+        "sequencialDocumento": 1,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/19875020000134/compras/2026/98/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/19875020000134/compras/2026/98/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "19875020000134",
+        "anoCompra": 2026,
+        "sequencialCompra": 98,
+        "dataPublicacaoPncp": "2026-10-19T12:12:35",
+        "titulo": "JUSTIFICATIVA_PARA_AFASTAMENTO_DOS_BENEFICIOS_DA_LC_123.pdf",
+        "sequencialDocumento": 2,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

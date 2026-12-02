@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 840008.43,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "33781055000135-1-001395/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=25442005005062026",
+    "linkProcessoEletronico": "https://sei.fiocruz.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=6431500",
+    "anoCompra": 2026,
+    "sequencialCompra": 1395,
+    "numeroCompra": "506",
+    "processo": "25380.003173/2026-21",
+    "orgaoEntidade": {
+        "cnpj": "33781055000135",
+        "razaoSocial": "FUNDACAO OSWALDO CRUZ",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "codigoUnidade": "254420",
+        "nomeUnidade": "FUNDACAO OSWALDO CRUZ/RJ",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "codigoIbge": "3304557"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "O objeto da presente licitação é a eventual aquisição de Gases Especiais e Medicinais e outros para o desenvolvimento e continuidade de pesquisas nas unidades Fiocruz localizadas nos estados do Ceará, Mato Grosso do Sul, Paraná, Rondônia e São Paulo, conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-18T04:00:18"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-18T04:00:18",
+    "dataAberturaProposta": "2026-08-18T08:00:00",
+    "dataEncerramentoProposta": "2026-08-28T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-18T04:00:18",
+    "dataAtualizacao": "2026-08-18T04:00:18",
+    "dataAtualizacaoGlobal": "2026-08-18T04:01:21",
+    "usuarioNome": "Compras.gov.br"
+}

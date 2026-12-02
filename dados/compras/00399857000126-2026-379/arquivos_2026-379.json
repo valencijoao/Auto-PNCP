@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/379/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/379/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "00399857000126",
+        "anoCompra": 2026,
+        "sequencialCompra": 379,
+        "dataPublicacaoPncp": "2026-10-15T15:03:12",
+        "titulo": "TR E ANEXOS.pdf",
+        "sequencialDocumento": 1,
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/379/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/379/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "00399857000126",
+        "anoCompra": 2026,
+        "sequencialCompra": 379,
+        "dataPublicacaoPncp": "2026-10-15T15:04:13",
+        "titulo": "EDITAL E ANEXOS.pdf",
+        "sequencialDocumento": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/379/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/379/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "00399857000126",
+        "anoCompra": 2026,
+        "sequencialCompra": 379,
+        "dataPublicacaoPncp": "2026-10-15T15:04:14",
+        "titulo": "ANEXO II.pdf",
+        "sequencialDocumento": 3,
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 866100.32,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "15883796000145-1-000060/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92600205000542026",
+    "linkProcessoEletronico": "https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=74326648&infra_sistema=100000100&infra_unidade_atual=110000631&infra_hash=692583cd74173a28f697eddb3492a1281f8a3a5de71e523228d704d9f5cd4802",
+    "anoCompra": 2026,
+    "sequencialCompra": 60,
+    "numeroCompra": "54",
+    "processo": "0010.014547/2026-11",
+    "orgaoEntidade": {
+        "cnpj": "15883796000145",
+        "razaoSocial": "DEPARTAMENTO ESTADUAL DE TRANSITO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rondônia",
+        "ufSigla": "RO",
+        "municipioNome": "Porto Velho",
+        "codigoUnidade": "926002",
+        "nomeUnidade": "ERO-DEPARTAMENTO ESTADUAL DE TRÃNSITO",
+        "codigoIbge": "1100205"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Contratação de empresa especializada para o fornecimento de Materiais de Consumo de Sinalização, Segurança e Apoio Viário (Redutores de Velocidade, Cones de Sinalização, Barreiras Pantográficas, Sinalizadores Inteligentes Monolight, Bastões Sinalizadores, Lanternas Táticas, entre outros).",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-22T13:49:03"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-22T13:49:03",
+    "dataAberturaProposta": "2026-09-23T08:00:00",
+    "dataEncerramentoProposta": "2026-10-13T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-22T13:49:03",
+    "dataAtualizacao": "2026-09-22T13:49:03",
+    "dataAtualizacaoGlobal": "2026-09-22T13:50:06",
+    "usuarioNome": "Compras.gov.br"
+}

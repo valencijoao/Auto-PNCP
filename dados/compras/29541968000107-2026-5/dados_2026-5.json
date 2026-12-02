@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "29541968000107-1-000005/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92939505000032026",
+    "linkProcessoEletronico": "https://eciga.niteroi.rj.gov.br/#/processo/e20c42a3-59b6-4b22-99eb-095d022599c7",
+    "anoCompra": 2026,
+    "sequencialCompra": 5,
+    "numeroCompra": "3",
+    "processo": "9900025678/2026",
+    "orgaoEntidade": {
+        "razaoSocial": "NITEROI - EMPRESA DE LAZER E TURISMO S/A - NELTUR",
+        "poderId": "N",
+        "esferaId": "N",
+        "cnpj": "29541968000107"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "codigoIbge": "3303302",
+        "codigoUnidade": "929395",
+        "nomeUnidade": "NITERÓI EMPRESA DE LAZER E TURISMO S/A - RJ",
+        "ufSigla": "RJ",
+        "municipioNome": "Niterói"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para elaboração de conteúdo editorial, tradução, projeto gráfico, diagramação, produção de versão digital institucional e impressão do “Niterói para Elas: Guia para Mulheres Viajantes”, em formato trilíngue (português, inglês e espanhol), bem como para desenvolvimento e impressão de cartazes institucionais destinados à divulgação do Guia, conforme especificações, quantidades e condições estabelecidas no Termo de Referência – Anexo I.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-22T13:24:29"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-22T13:24:29",
+    "dataAberturaProposta": "2026-09-23T08:00:00",
+    "dataEncerramentoProposta": "2026-10-07T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-22T13:24:29",
+    "dataAtualizacao": "2026-09-22T13:24:29",
+    "dataAtualizacaoGlobal": "2026-09-22T13:25:31",
+    "usuarioNome": "Compras.gov.br"
+}

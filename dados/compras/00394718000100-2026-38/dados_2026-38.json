@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 75086434.4,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394718000100-1-000038/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45010705000262026",
+    "linkProcessoEletronico": "https://sei.df.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=199677582&infra_sistema=100000100&infra_unidade_atual=110049034&infra_hash=913c397aa7243d920695ddefe9888567534d128c024c3a398c245e261aa679f8",
+    "anoCompra": 2026,
+    "sequencialCompra": 38,
+    "numeroCompra": "26",
+    "processo": "00050-00018627/2025-05",
+    "orgaoEntidade": {
+        "cnpj": "00394718000100",
+        "razaoSocial": "SECRETARIA DE ESTADO DE SEGURANCA PUBLICA DO DISTRITO FEDERAL",
+        "poderId": "E",
+        "esferaId": "D"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoIbge": "5300108",
+        "codigoUnidade": "450107",
+        "nomeUnidade": "SECRETARIA DE ESTADO DE SEGURANCA PUBLICA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "O presente Termo de Referência tem por objeto o Registro de Preços para a eventual e futura aquisição de veículos automotores novos (zero quilômetro), de primeiro uso, com ano/modelo vigente ou superior à data de emissão da respectiva Nota de Empenho, integrantes da linha regular de produção do fabricante, de última geração, disponíveis no mercado varejista nacional, destinados à renovação, padronização e modernização da frota institucional da Secretaria de Estado de Segurança Pública do Distrito Federal – SSP/DF, com a participação da Polícia Militar do Distrito Federal – PMDF, na condição de órgão partícipe.\nOs veículos a serem adquiridos encontram-se segmentados por categorias, conforme as necessidades operacionais, administrativas e logísticas dos órgãos participantes, compreendendo, no mínimo: SUV compacto/médio, Sedan, Pick-up e Furgão de carga leve com Peso Bruto Total (PBT) de até 3.500 kg, observadas as especificações técnicas, condições de fornecimento, quantitativos estimados e demais exigências estabelecidas neste Termo de Referência e em seus anexos.",
+    "informacaoComplementar": "A contratação tem como finalidade assegurar meios de transporte adequados às atividades administrativas, operacionais e de apoio logístico, contribuindo para a eficiência na gestão dos recursos públicos, para a preservação das viaturas destinadas ao policiamento ostensivo e para a melhoria da prestação do serviço público de segurança à sociedade.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-09T16:23:35"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-09T16:23:35",
+    "dataAberturaProposta": "2026-11-10T08:00:00",
+    "dataEncerramentoProposta": "2026-11-23T13:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-09T16:23:35",
+    "dataAtualizacao": "2026-11-09T16:23:35",
+    "dataAtualizacaoGlobal": "2026-11-09T16:24:44",
+    "usuarioNome": "Compras.gov.br"
+}

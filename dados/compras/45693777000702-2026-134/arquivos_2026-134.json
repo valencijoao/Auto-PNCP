@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/45693777000702/compras/2026/134/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45693777000702/compras/2026/134/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-11T10:27:30",
+        "cnpj": "45693777000702",
+        "anoCompra": 2026,
+        "sequencialCompra": 134,
+        "sequencialDocumento": 1,
+        "titulo": "PE 51_2026 - Fornecimento de nobreak trifasico de 50 kVA com banco de baterias externas e servico de start-up tecnico autorizado.zip",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "05054952000101-1-000024/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92580105000122026",
+    "linkProcessoEletronico": "https://pae-consulta-publica.sistemas.pa.gov.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 24,
+    "numeroCompra": "12",
+    "processo": "2025/3803388",
+    "orgaoEntidade": {
+        "cnpj": "05054952000101",
+        "esferaId": "E",
+        "razaoSocial": "SECRETARIA DE ESTADO DE SEGURANÇA PÚBLICA E DEFESA SOCIAL",
+        "poderId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pará",
+        "ufSigla": "PA",
+        "municipioNome": "Belém",
+        "codigoUnidade": "925801",
+        "nomeUnidade": "EPA - SECRETARIA ESTADO DE SEGURANÇA PÚBLICA",
+        "codigoIbge": "1501402"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de preço para a eventual contratação de serviços técnicos, especializados, continuados de captura de imagem, voz e dados por meio de câmeras de segurança pública e trânsito, para uso em regime de missão crítica, 24 (vinte e quatro) horas por dia, 07 (sete) dias por semana, 365 (trezentos e sessenta e cinco) dias ao ano, de forma ininterrupta, contemplando a disponibilização de equipamentos, acessórios, materiais, softwares e rede lógica para transmissão, em regime de locação e incluindo os serviços de locação dos equipamentos, acessórios, softwares e redes de telecomunicações que compõe os Sistemas inteligentes a serem implantados para as vias públicas da região metropolitana de Belém, rodovias estaduais e rodovia BR-316 do quilometro 0 (zero) até quilometro 18 (dezoito) e outros municípios do Estado do Pará, de acordo com as condições e especificações constantes no Termo de Referência, Anexo I do Edital.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-15T16:14:06"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-15T16:14:05",
+    "dataAberturaProposta": "2026-09-16T08:00:00",
+    "dataEncerramentoProposta": "2026-10-07T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-15T16:14:05",
+    "dataAtualizacao": "2026-09-15T16:14:05",
+    "dataAtualizacaoGlobal": "2026-09-15T16:17:02",
+    "usuarioNome": "Compras.gov.br"
+}

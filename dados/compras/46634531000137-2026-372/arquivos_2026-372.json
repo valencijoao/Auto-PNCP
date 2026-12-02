@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46634531000137/compras/2026/372/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46634531000137/compras/2026/372/arquivos/1",
+        "cnpj": "46634531000137",
+        "anoCompra": 2026,
+        "sequencialCompra": 372,
+        "sequencialDocumento": 1,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-17T10:06:45",
+        "titulo": "ca4e057c78f647c1a827c3f600f7f039EDITAL MAQUINARIOS OBRAS1.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/80869621000145/compras/2026/69/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/80869621000145/compras/2026/69/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "80869621000145",
+        "anoCompra": 2026,
+        "sequencialCompra": 69,
+        "dataPublicacaoPncp": "2026-11-11T14:50:54",
+        "sequencialDocumento": 1,
+        "titulo": "Edital",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/80869621000145/compras/2026/69/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/80869621000145/compras/2026/69/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "80869621000145",
+        "anoCompra": 2026,
+        "sequencialCompra": 69,
+        "dataPublicacaoPncp": "2026-11-11T14:52:05",
+        "sequencialDocumento": 2,
+        "titulo": "Termo de Referencia",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/80869621000145/compras/2026/69/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/80869621000145/compras/2026/69/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "80869621000145",
+        "anoCompra": 2026,
+        "sequencialCompra": 69,
+        "dataPublicacaoPncp": "2026-11-11T14:52:05",
+        "sequencialDocumento": 3,
+        "titulo": "Estudo Tecnico Preliminar",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "tipoDocumentoId": 7
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/80869621000145/compras/2026/69/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/80869621000145/compras/2026/69/arquivos/4",
+        "statusAtivo": true,
+        "cnpj": "80869621000145",
+        "anoCompra": 2026,
+        "sequencialCompra": 69,
+        "dataPublicacaoPncp": "2026-11-11T14:52:06",
+        "sequencialDocumento": 4,
+        "titulo": "Matriz de Riscos",
+        "tipoDocumentoNome": "Mapa de Riscos",
+        "tipoDocumentoDescricao": "Mapa de Riscos",
+        "tipoDocumentoId": 9
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/80869621000145/compras/2026/69/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/80869621000145/compras/2026/69/arquivos/5",
+        "statusAtivo": true,
+        "cnpj": "80869621000145",
+        "anoCompra": 2026,
+        "sequencialCompra": 69,
+        "dataPublicacaoPncp": "2026-11-11T14:52:06",
+        "sequencialDocumento": 5,
+        "titulo": "Aviso de Licitacao",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

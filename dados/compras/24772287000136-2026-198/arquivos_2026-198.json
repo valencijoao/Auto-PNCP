@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br:16677/pncp-api/v1/orgaos/24772287000136/compras/2026/198/arquivos/1",
+        "url": "https://pncp.gov.br:16677/pncp-api/v1/orgaos/24772287000136/compras/2026/198/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "cnpj": "24772287000136",
+        "anoCompra": 2026,
+        "sequencialCompra": 198,
+        "dataPublicacaoPncp": "2026-10-28T08:10:58",
+        "sequencialDocumento": 1,
+        "titulo": "Edital_Pregao_Eletronico_RP_111__Veiculos__II",
+        "tipoDocumentoId": 2
+    }
+]

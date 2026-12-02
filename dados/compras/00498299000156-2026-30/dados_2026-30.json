@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 2177680.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00498299000156-1-000030/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92553505001442026",
+    "linkProcessoEletronico": "https://sei.rn.gov.br/sei/controlador.php?acao=arvore_visualizar&acao_origem=procedimento_visualizar&id_procedimento=38782001&infra_sistema=100000100&infra_unidade_atual=110000023&infra_hash=8605e89bf30c18cead5fc24cc94d7c17f13ed9e00711b752d8ff5c38e2f18586",
+    "anoCompra": 2026,
+    "sequencialCompra": 30,
+    "numeroCompra": "144",
+    "processo": "00510050.000018/2025-69",
+    "orgaoEntidade": {
+        "cnpj": "00498299000156",
+        "razaoSocial": "SECRETARIA DE ESTADO DA SEGURANCA PUBLICA E DA DEFESA SOCIAL",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Norte",
+        "ufSigla": "RN",
+        "municipioNome": "Natal",
+        "codigoUnidade": "925535",
+        "nomeUnidade": "ERN-SECRET.DA SEGURANÇA PUBL. E DEFESA SOCIAL",
+        "codigoIbge": "2408102"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "AQUISIÇÃO DE VIATURAS DESCARACTERIZADAS (MOTOCICLETAS E VEÍCULOS TIPO SEDAN) PARA MODERNIZAR A POLÍCIA CIVIL DO ESTADO DO RIO GRANDE DO NORTE.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-30T10:46:27"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-30T10:46:27",
+    "dataAberturaProposta": "2026-10-05T08:00:00",
+    "dataEncerramentoProposta": "2026-10-16T09:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-30T10:46:27",
+    "dataAtualizacao": "2026-10-02T12:12:17",
+    "dataAtualizacaoGlobal": "2026-10-02T12:12:17",
+    "usuarioNome": "Compras.gov.br"
+}

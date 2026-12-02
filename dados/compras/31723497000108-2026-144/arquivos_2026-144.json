@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br:59443/pncp-api/v1/orgaos/31723497000108/compras/2026/144/arquivos/1",
+        "url": "https://pncp.gov.br:59443/pncp-api/v1/orgaos/31723497000108/compras/2026/144/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "31723497000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 144,
+        "dataPublicacaoPncp": "2026-10-28T12:24:52",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_42_ASSINADO.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br:59443/pncp-api/v1/orgaos/31723497000108/compras/2026/144/arquivos/2",
+        "url": "https://pncp.gov.br:59443/pncp-api/v1/orgaos/31723497000108/compras/2026/144/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "31723497000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 144,
+        "dataPublicacaoPncp": "2026-10-28T12:25:06",
+        "sequencialDocumento": 2,
+        "titulo": "Relat_rio_de_Resultados_de_Compras___Anexo_I__.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br:59443/pncp-api/v1/orgaos/31723497000108/compras/2026/144/arquivos/3",
+        "url": "https://pncp.gov.br:59443/pncp-api/v1/orgaos/31723497000108/compras/2026/144/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "31723497000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 144,
+        "dataPublicacaoPncp": "2026-10-28T12:25:19",
+        "sequencialDocumento": 3,
+        "titulo": "PUBLICA__O_PE_42.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

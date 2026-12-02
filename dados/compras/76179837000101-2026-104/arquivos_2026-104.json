@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76179837000101/compras/2026/104/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76179837000101/compras/2026/104/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-17T10:37:37",
+        "cnpj": "76179837000101",
+        "anoCompra": 2026,
+        "sequencialCompra": 104,
+        "sequencialDocumento": 1,
+        "titulo": "Fornecimento de oxigênio medicinal",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

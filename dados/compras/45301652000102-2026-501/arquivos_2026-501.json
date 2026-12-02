@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/45301652000102/compras/2026/501/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45301652000102/compras/2026/501/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-17T15:38:22",
+        "cnpj": "45301652000102",
+        "anoCompra": 2026,
+        "sequencialCompra": 501,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_PREGAO_CPAP_PADRAO_PREFEITURA_COMPLETO__OK",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

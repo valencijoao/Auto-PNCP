@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 519700.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "18133439000158-1-000073/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98497505000232026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 73,
+    "numeroCompra": "23",
+    "processo": "085",
+    "orgaoEntidade": {
+        "cnpj": "18133439000158",
+        "razaoSocial": "MUNICIPIO DE PEDRA DO ANTA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Pedra do Anta",
+        "codigoUnidade": "984975",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE PEDRA DO ANTA - MG",
+        "codigoIbge": "3148806"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de veículos destinados ao transporte escolar, conforme Convênio de Saída n° 1261000256/2026/SEE, em atendimento às necessidades da Secretaria Municipal de Educação do Município de Pedra do Anta/MG.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-30T15:49:55"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-30T15:49:54",
+    "dataAberturaProposta": "2026-10-01T08:00:00",
+    "dataEncerramentoProposta": "2026-10-15T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-30T15:49:54",
+    "dataAtualizacao": "2026-09-30T15:49:54",
+    "dataAtualizacaoGlobal": "2026-09-30T15:50:55",
+    "usuarioNome": "Compras.gov.br"
+}

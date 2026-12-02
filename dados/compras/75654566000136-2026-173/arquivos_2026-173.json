@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/75654566000136/compras/2026/173/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/75654566000136/compras/2026/173/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "75654566000136",
+        "anoCompra": 2026,
+        "sequencialCompra": 173,
+        "dataPublicacaoPncp": "2026-11-19T07:57:34",
+        "sequencialDocumento": 1,
+        "titulo": "10Edital__Van_11_lugares_Educao__PE_0512026__Verso_final",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/75654566000136/compras/2026/173/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/75654566000136/compras/2026/173/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "75654566000136",
+        "anoCompra": 2026,
+        "sequencialCompra": 173,
+        "dataPublicacaoPncp": "2026-11-19T07:57:41",
+        "sequencialDocumento": 2,
+        "titulo": "02ETP",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/75654566000136/compras/2026/173/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/75654566000136/compras/2026/173/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "75654566000136",
+        "anoCompra": 2026,
+        "sequencialCompra": 173,
+        "dataPublicacaoPncp": "2026-11-19T07:57:48",
+        "sequencialDocumento": 3,
+        "titulo": "03TR",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/75654566000136/compras/2026/173/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/75654566000136/compras/2026/173/arquivos/4",
+        "statusAtivo": true,
+        "cnpj": "75654566000136",
+        "anoCompra": 2026,
+        "sequencialCompra": 173,
+        "dataPublicacaoPncp": "2026-11-19T07:57:55",
+        "sequencialDocumento": 4,
+        "titulo": "04DFPP",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/75654566000136/compras/2026/173/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/75654566000136/compras/2026/173/arquivos/5",
+        "statusAtivo": true,
+        "cnpj": "75654566000136",
+        "anoCompra": 2026,
+        "sequencialCompra": 173,
+        "dataPublicacaoPncp": "2026-11-19T07:58:06",
+        "sequencialDocumento": 5,
+        "titulo": "05PESQUISA_DE_PREOS",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

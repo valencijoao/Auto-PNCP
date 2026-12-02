@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 487939.44,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "02313673000127-1-000129/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=32303105000442026",
+    "linkProcessoEletronico": "https://www.gov.br/anp/pt-br/servicos/processo-eletronico-sei",
+    "anoCompra": 2026,
+    "sequencialCompra": 129,
+    "numeroCompra": "44",
+    "processo": "48610.221917/2026-31",
+    "orgaoEntidade": {
+        "cnpj": "02313673000127",
+        "razaoSocial": "AGENCIA NACIONAL DO PETROLEO, GAS NATURAL E BIOCOMBUSTIVEIS",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "codigoUnidade": "323031",
+        "codigoIbge": "3304557",
+        "nomeUnidade": "AGENCIA NACIONAL DO PETROLEO - ANP - RJ"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de vidraria de laboratório para suporte às ações de fiscalização da SFI -  ANP, conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-03T06:54:29"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-03T06:54:29",
+    "dataAberturaProposta": "2026-11-03T09:00:00",
+    "dataEncerramentoProposta": "2026-11-13T10:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-03T06:54:29",
+    "dataAtualizacao": "2026-11-03T06:54:29",
+    "dataAtualizacaoGlobal": "2026-11-03T06:55:28",
+    "usuarioNome": "Compras.gov.br"
+}

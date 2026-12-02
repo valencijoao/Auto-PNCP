@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 925211.14,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394429000100-1-002461/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=12006405000192026",
+    "linkProcessoEletronico": "https://apl1.sti.fab.mil.br/epags/",
+    "anoCompra": 2026,
+    "sequencialCompra": 2461,
+    "numeroCompra": "19",
+    "processo": "67540.005570/2026-05",
+    "orgaoEntidade": {
+        "cnpj": "00394429000100",
+        "razaoSocial": "COMANDO DA AERONAUTICA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Guaratinguetá",
+        "codigoIbge": "3518404",
+        "codigoUnidade": "120064",
+        "nomeUnidade": "ESCOLA DE ESPECIALISTAS DE AERONAUTICA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Aquisição de materiais permanentes de Vigilância Eletrônica para o Centro de Vigilância Eletrônica da Escola de Especialista de Aeronáutica",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-23T07:45:13"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-23T07:45:13",
+    "dataAberturaProposta": "2026-09-23T09:00:00",
+    "dataEncerramentoProposta": "2026-10-05T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-23T07:45:13",
+    "dataAtualizacao": "2026-09-23T07:45:13",
+    "dataAtualizacaoGlobal": "2026-09-23T07:46:37",
+    "usuarioNome": "Compras.gov.br"
+}

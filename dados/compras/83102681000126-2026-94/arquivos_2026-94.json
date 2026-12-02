@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83102681000126/compras/2026/94/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83102681000126/compras/2026/94/arquivos/1",
+        "titulo": "Capa-Licitacao",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-17T15:43:15",
+        "cnpj": "83102681000126",
+        "anoCompra": 2026,
+        "sequencialCompra": 94,
+        "sequencialDocumento": 1,
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83102681000126/compras/2026/94/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83102681000126/compras/2026/94/arquivos/2",
+        "titulo": "Publicado_63_2026_edital_combio_extrato.pdf",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-17T15:43:38",
+        "cnpj": "83102681000126",
+        "anoCompra": 2026,
+        "sequencialCompra": 94,
+        "sequencialDocumento": 2,
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83102681000126/compras/2026/94/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83102681000126/compras/2026/94/arquivos/3",
+        "titulo": "ETP.pdf",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-17T15:44:08",
+        "cnpj": "83102681000126",
+        "anoCompra": 2026,
+        "sequencialCompra": 94,
+        "sequencialDocumento": 3,
+        "tipoDocumentoId": 7,
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83102681000126/compras/2026/94/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83102681000126/compras/2026/94/arquivos/4",
+        "titulo": "TR.pdf",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-17T15:44:52",
+        "cnpj": "83102681000126",
+        "anoCompra": 2026,
+        "sequencialCompra": 94,
+        "sequencialDocumento": 4,
+        "tipoDocumentoId": 4,
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    }
+]

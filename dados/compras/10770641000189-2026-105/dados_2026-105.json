@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 93581.8,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "10770641000189-1-000105/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=24520905001242026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 105,
+    "numeroCompra": "124",
+    "processo": "012130010978202694",
+    "orgaoEntidade": {
+        "cnpj": "10770641000189",
+        "razaoSocial": "CENTRO NACIONAL DE TEC ELETRONICA AVANçADA SA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Sul",
+        "ufSigla": "RS",
+        "municipioNome": "Porto Alegre",
+        "nomeUnidade": "CENTRO NACIONAL DE TECNOL.ELETRONICA AVANÇADA",
+        "codigoIbge": "4314902",
+        "codigoUnidade": "245209"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;",
+        "codigo": 113
+    },
+    "objetoCompra": "Aquisição eventual de Gases Refrigerantes destinados à manutenção dos sistemas de climatização industrial e infraestrutura.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-19T14:21:41"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-19T14:21:41",
+    "dataAberturaProposta": "2026-10-20T08:00:00",
+    "dataEncerramentoProposta": "2026-10-29T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-19T14:21:41",
+    "dataAtualizacao": "2026-10-19T14:21:41",
+    "dataAtualizacaoGlobal": "2026-10-19T14:22:42",
+    "usuarioNome": "Compras.gov.br"
+}

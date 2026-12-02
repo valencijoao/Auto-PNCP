@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 54252.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "48031918000124-1-002184/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=10232505000322026",
+    "linkProcessoEletronico": "https://sistemas.unesp.br/sigad/pages/externo/comunicado-pe.xhtml?unidade=ict",
+    "anoCompra": 2026,
+    "sequencialCompra": 2184,
+    "numeroCompra": "32",
+    "processo": "280/2026",
+    "orgaoEntidade": {
+        "cnpj": "48031918000124",
+        "razaoSocial": "UNIVERSIDADE ESTADUAL PAULISTA JULIO DE MESQUITA FILHO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "102325",
+        "nomeUnidade": "ESP-UNESP-INST.CIEN.TECNOLOG.-C.S.J.CAMPOS",
+        "ufSigla": "SP",
+        "municipioNome": "São José dos Campos",
+        "codigoIbge": "3549904"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Nitrogênio Líquido\nAspecto Físico: Incolor, Inodoro, Altamente Refrigerado\nFórmula Química: N2 / Massa Molecular: 28,96 G/MOL\nGrau De Pureza: Teor Mínimo De 99,999%\nGrau Analítico\nCAS 7727-37-9\n",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-27T12:56:57"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-27T12:56:56",
+    "dataAberturaProposta": "2026-08-31T08:00:00",
+    "dataEncerramentoProposta": "2026-09-16T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-27T12:56:56",
+    "dataAtualizacao": "2026-08-27T12:56:56",
+    "dataAtualizacaoGlobal": "2026-08-27T12:58:44",
+    "usuarioNome": "Compras.gov.br"
+}

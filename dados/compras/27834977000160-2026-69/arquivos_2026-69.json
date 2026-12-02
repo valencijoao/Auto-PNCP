@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/27834977000160/compras/2026/69/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27834977000160/compras/2026/69/arquivos/1",
+        "cnpj": "27834977000160",
+        "anoCompra": 2026,
+        "sequencialCompra": 69,
+        "dataPublicacaoPncp": "2026-09-09T09:53:35",
+        "statusAtivo": true,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_PE_N__16.2026_-_SOLU__O_INTEGRADA_DE_GEST_O_P_BLICA_-_Assinado.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

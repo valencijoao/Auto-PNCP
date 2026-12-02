@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "05245375000135-1-000036/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92607905001042026",
+    "linkProcessoEletronico": "https://sei.prefeitura.sp.gov.br/sei/",
+    "anoCompra": 2026,
+    "sequencialCompra": 36,
+    "numeroCompra": "104",
+    "processo": "6029202600175284",
+    "orgaoEntidade": {
+        "cnpj": "05245375000135",
+        "razaoSocial": "SECRETARIA MUNICIPAL DE SEGURANCA URBANA - SMSU",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoUnidade": "926079",
+        "nomeUnidade": "PMSP - SECRETARIA MUNICIPAL SEGURANÇA URBANA",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Serviço especializado no fornecimento de kit lanche",
+    "informacaoComplementar": "SRP",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-21T14:09:34"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-21T14:09:33",
+    "dataAberturaProposta": "2026-10-23T08:00:00",
+    "dataEncerramentoProposta": "2026-11-10T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-21T14:09:33",
+    "dataAtualizacao": "2026-10-21T14:09:33",
+    "dataAtualizacaoGlobal": "2026-10-21T14:10:35",
+    "usuarioNome": "Compras.gov.br"
+}

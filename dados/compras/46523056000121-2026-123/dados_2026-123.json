@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 2455200.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46523056000121-1-000123/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98715105001472026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 123,
+    "numeroCompra": "147",
+    "processo": "9236/2026",
+    "orgaoEntidade": {
+        "cnpj": "46523056000121",
+        "razaoSocial": "MUNICIPIO DE SUZANO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "987151",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE SUZANO - SP",
+        "ufSigla": "SP",
+        "municipioNome": "Suzano",
+        "codigoIbge": "3552502"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de Tiras Reagentes para Glicemia",
+    "informacaoComplementar": "PREGÃO ELETRÔNICO 064/2026",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-14T14:46:36"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-14T14:46:36",
+    "dataAberturaProposta": "2026-09-15T08:00:00",
+    "dataEncerramentoProposta": "2026-09-25T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-14T14:46:36",
+    "dataAtualizacao": "2026-09-14T14:46:36",
+    "dataAtualizacaoGlobal": "2026-09-14T14:47:40",
+    "usuarioNome": "Compras.gov.br"
+}

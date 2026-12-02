@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 309361.51,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "01606606000138-1-000007/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92920105000022026",
+    "linkProcessoEletronico": "https://www.fapur.org.br/processos-de-compras",
+    "anoCompra": 2026,
+    "sequencialCompra": 7,
+    "numeroCompra": "2",
+    "processo": "18193/2025",
+    "orgaoEntidade": {
+        "cnpj": "01606606000138",
+        "poderId": "N",
+        "esferaId": "N",
+        "razaoSocial": "FUNDACAO DE APOIO A PESQ. CIENTIF. TECN. DA UFRRJ"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "codigoUnidade": "929201",
+        "nomeUnidade": "FUNDAÇAO A.A PESQ.CIEN.E TEC.DA UFRRJ",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "codigoIbge": "3304557"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Grupo gerador a diesel trifásico, carenado e silenciado, com potência mínima de 260 kVA em regime standby e 240 kVA em regime prime, incluindo fornecimento, entrega, instalação elétrica e mecânica, quadro de transferência automática (QTA), partida técnica, testes, treinamento operacional e garantia técnica.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-21T12:14:36"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-21T12:14:36",
+    "dataAberturaProposta": "2026-09-22T08:00:00",
+    "dataEncerramentoProposta": "2026-10-08T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-21T12:14:36",
+    "dataAtualizacao": "2026-09-21T12:14:36",
+    "dataAtualizacaoGlobal": "2026-09-21T12:15:54",
+    "usuarioNome": "Compras.gov.br"
+}

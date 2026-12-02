@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 771767.4,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "11797106000184-1-000013/2026",
+    "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]V_Sve0rLb7qO385FfWfgohNTHvAJVTsfDUXDLBnBM92gjFNrxJfXicNMvE4FUkS2zpqg8lHtCwUuqpDVboP7iB4n5gp7KoX5JLQmxQrrYXw=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 13,
+    "numeroCompra": "9.2026-023",
+    "processo": "20261002/05",
+    "orgaoEntidade": {
+        "cnpj": "11797106000184",
+        "poderId": "E",
+        "esferaId": "M",
+        "razaoSocial": "FUNDO MUNICIPAL DE SAUDE DE PONTA DE PEDRAS"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pará",
+        "ufSigla": "PA",
+        "municipioNome": "Ponta de Pedras",
+        "codigoUnidade": "10116",
+        "codigoIbge": "1505700",
+        "nomeUnidade": "FUNDO MUNICIPAL DE SAÚDE"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "REGISTRO DE PREÇOS PARA A FUTURA E EVENTUAL AQUISIÇÃO DE REAGENTES LABORATORIAIS, INSUMOS PARA ANALISADORES (QUÍMICA CLÍNICA COLORIMÉTRICA E ENZIMÁTICA, HEMATOLOGIA, IMUNOFLUORESCÊNCIA E ÍONS SELETIVOS), KITS DE POINT OF CARE, REAGENTES DE IMUNO-HEMATOLOGIA, TESTES RÁPIDOS, INSUMOS GERAIS DE LABORATÓRIO E EQUIPAMENTOS LABORATORIAIS, DESTINADOS AO ATENDIMENTO CONTÍNUO DAS DEMANDAS DIAGNÓSTICAS DO LABORATÓRIO MUNICIPAL DO FUNDO MUNICIPAL DE SAÚDE DE PONTA DE PEDRAS/PA, PELO PERÍODO DE 12 (MESES)",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-19T16:24:44"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-19T16:24:44",
+    "dataAberturaProposta": "2026-10-19T16:25:00",
+    "dataEncerramentoProposta": "2026-11-03T08:45:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-19T16:24:44",
+    "dataAtualizacao": "2026-10-19T16:24:44",
+    "dataAtualizacaoGlobal": "2026-10-19T16:24:44",
+    "usuarioNome": "Bolsa Nacional De Compras - BNC"
+}

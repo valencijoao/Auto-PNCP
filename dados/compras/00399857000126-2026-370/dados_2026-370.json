@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 85898223.55,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00399857000126-1-000370/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=19500605000892026",
+    "linkProcessoEletronico": "https://editais2026.codevasf.gov.br/licitacoes/sede-brasilia-df/pregao_eletronico/editais-publicados-em-2026",
+    "anoCompra": 2026,
+    "sequencialCompra": 370,
+    "numeroCompra": "89",
+    "processo": "59500.001953/2026-44-e",
+    "orgaoEntidade": {
+        "cnpj": "00399857000126",
+        "razaoSocial": "COMPANHIA DE DESENV. DO VALE DO SAO FRANCISCO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoUnidade": "195006",
+        "nomeUnidade": "CIA DE DESENV. DO VALE DO SAO FRANCISCO-DF",
+        "codigoIbge": "5300108"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;",
+        "codigo": 113
+    },
+    "objetoCompra": "Fornecimento, transporte, carga e descarga de Caminhões 3/4 Frigoríficos, Caminhões 3/4 Baú carga seca e Caminhões Munck com Carroceria Aberta, por sistema de registro de preços – SRP, destinados ao atendimento de diversos municípios na área de atuação da Codevasf nos Estados de Goiás, Tocantins, Amapá, Rio Grande do Norte, Paraíba, Ceará, Pernambuco (15ª/SR), Minas Gerais (16ª/SR), Pará e Distrito Federal distribuídos em 20 (vinte) itens.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-14T13:42:08"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-14T13:42:08",
+    "dataAberturaProposta": "2026-10-15T08:00:00",
+    "dataEncerramentoProposta": "2026-10-27T14:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-14T13:42:08",
+    "dataAtualizacao": "2026-10-14T13:42:08",
+    "dataAtualizacaoGlobal": "2026-10-14T13:43:30",
+    "usuarioNome": "Compras.gov.br"
+}

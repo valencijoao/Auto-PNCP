@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 7498256.99,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394452000103-1-024302/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16016305000432026",
+    "linkProcessoEletronico": "https://licitacoeseb.8rm.eb.mil.br",
+    "anoCompra": 2026,
+    "sequencialCompra": 24302,
+    "numeroCompra": "43",
+    "processo": "64319.001401/2026-23",
+    "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "razaoSocial": "COMANDO DO EXERCITO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pará",
+        "ufSigla": "PA",
+        "municipioNome": "Belém",
+        "codigoUnidade": "160163",
+        "nomeUnidade": "COMANDO DA 8. REGIAO MILITAR",
+        "codigoIbge": "1501402"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de equipamentos e suprimentos comuns e específicos de TIC para a 8ª RM",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-12T04:00:31"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-12T04:00:30",
+    "dataAberturaProposta": "2026-11-12T08:00:00",
+    "dataEncerramentoProposta": "2026-11-25T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-12T04:00:30",
+    "dataAtualizacao": "2026-11-12T04:00:30",
+    "dataAtualizacaoGlobal": "2026-11-12T04:05:26",
+    "usuarioNome": "Compras.gov.br"
+}

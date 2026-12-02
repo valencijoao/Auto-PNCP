@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 10579031.12,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "11806275000133-1-000065/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15865805001582026",
+    "linkProcessoEletronico": "https://sig.unila.edu.br/public/jsp/processos/processo_detalhado.jsf?id=77637",
+    "anoCompra": 2026,
+    "sequencialCompra": 65,
+    "numeroCompra": "158",
+    "processo": "23422.016109/2026-41",
+    "orgaoEntidade": {
+        "cnpj": "11806275000133",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DA INTEGRACAO LATINO-AMERICANA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Foz do Iguaçu",
+        "codigoUnidade": "158658",
+        "nomeUnidade": "UNIVERSIDADE FED. DA INTEGR. LATINO-AMERICANA",
+        "codigoIbge": "4108304"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de veículos automotores novos, de primeiro uso, zero quilômetro, devidamente licenciados e emplacados em nome da UNILA",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-05T04:00:35"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-05T04:00:34",
+    "dataAberturaProposta": "2026-10-05T08:00:00",
+    "dataEncerramentoProposta": "2026-10-19T09:01:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-05T04:00:34",
+    "dataAtualizacao": "2026-10-05T04:00:34",
+    "dataAtualizacaoGlobal": "2026-10-05T04:17:17",
+    "usuarioNome": "Compras.gov.br"
+}

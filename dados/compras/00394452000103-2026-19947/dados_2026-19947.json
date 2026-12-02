@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 758763.05,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394452000103-1-019947/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16007805000572026",
+    "linkProcessoEletronico": "http://www.compragov.gov.br",
+    "anoCompra": 2026,
+    "sequencialCompra": 19947,
+    "numeroCompra": "57",
+    "processo": "64251.005436/2026-63",
+    "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "razaoSocial": "COMANDO DO EXERCITO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Mato Grosso do Sul",
+        "municipioNome": "Campo Grande",
+        "ufSigla": "MS",
+        "codigoUnidade": "160078",
+        "nomeUnidade": "COLEGIO MILITAR DE CAMPO GRANDE",
+        "codigoIbge": "5002704"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "objetoCompra": "Eventual aquisição  de motor elétrico, bombas e material hidráulicos - GCALC",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-15T04:03:01"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-15T04:03:01",
+    "dataAberturaProposta": "2026-09-15T09:00:00",
+    "dataEncerramentoProposta": "2026-09-25T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-15T04:03:01",
+    "dataAtualizacao": "2026-09-15T04:03:01",
+    "dataAtualizacaoGlobal": "2026-09-15T04:11:04",
+    "usuarioNome": "Compras.gov.br"
+}

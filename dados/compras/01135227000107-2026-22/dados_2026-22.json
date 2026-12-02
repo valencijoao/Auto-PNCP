@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 541066.67,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "01135227000107-1-000022/2026",
+    "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]p6Eia/cDf7uzRgmQHZcbhbZSmQKqN88nc0cqMMy2iM9UPeTHgqP6UHam10VzGwYjHxfY2sZuvAzNy6klcqbWdAiS2pZdg2JgRAdOB_EMT/I=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 22,
+    "numeroCompra": "00000016",
+    "processo": "00006117/2026",
+    "orgaoEntidade": {
+        "cnpj": "01135227000107",
+        "razaoSocial": "MUNICIPIO DE MOZARLANDIA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Goiás",
+        "codigoUnidade": "1",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE MOZARLÂNDIA - GO",
+        "ufSigla": "GO",
+        "municipioNome": "Mozarlândia",
+        "codigoIbge": "5214002"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "AQUISIÇÃO DE 01 (UM) CAMINHÃO PIPA ZERO QUILÔMETRO, COM CAPACIDADE MÍNIMA DE 10.000 (DEZ MIL) LITROS, DESTINADO A ATENDER ÀS DEMANDAS DO MUNICÍPIO DE MOZARLÂNDIA GO",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-01T10:43:47"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-01T10:43:46",
+    "dataAberturaProposta": "2026-09-01T10:45:00",
+    "dataEncerramentoProposta": "2026-10-01T08:55:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-01T10:43:46",
+    "dataAtualizacao": "2026-09-01T10:43:46",
+    "dataAtualizacaoGlobal": "2026-09-01T10:43:47",
+    "usuarioNome": "BLL Compras"
+}

@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-14T14:55:35",
+        "categoriaLogManutencaoNome": "Contratação",
+        "usuarioNome": "Obara Informática Ltda",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "44723674000190",
+        "compraAno": 2026,
+        "compraSequencial": 780,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-14T14:55:37",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "usuarioNome": "Obara Informática Ltda",
+        "itemNumero": null,
+        "documentoTipo": "Outros Documentos",
+        "documentoTitulo": "Estudo Tecnico Preliminar e Termo de Referencia - Pregao Eletronico n 072-2026.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "44723674000190",
+        "compraAno": 2026,
+        "compraSequencial": 780,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

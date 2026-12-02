@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-11-05T08:09:23",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "JL Alves Gestão",
+        "categoriaLogManutencaoNome": "Contratação",
+        "compraOrgaoCnpj": "64037815000128",
+        "compraAno": 2026,
+        "compraSequencial": 369,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-11-05T08:09:24",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "d1a9078240e247a1bfc6071965a4d203EDITAL PE932026CJ.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "JL Alves Gestão",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "compraOrgaoCnpj": "64037815000128",
+        "compraAno": 2026,
+        "compraSequencial": 369,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

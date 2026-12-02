@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 960000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "04696490000163-1-000132/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92537305000902026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 132,
+    "numeroCompra": "90",
+    "processo": "0002.003078/2025-22",
+    "orgaoEntidade": {
+        "cnpj": "04696490000163",
+        "razaoSocial": "SUP. EST. DE LICITACAO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rondônia",
+        "ufSigla": "RO",
+        "municipioNome": "Porto Velho",
+        "codigoIbge": "1100205",
+        "codigoUnidade": "925373",
+        "nomeUnidade": "SUPERINTEND.ESTAD.DE COMPRAS E LICITAÇÕES-RO"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Aquisição de 01 (um) caminhão com baú refrigerado, equipado com plataforma elevatória, destinado a atender às necessidades operacionais da AGEVISA RO.  A aquisição será realizada por meio de Pregão Eletrônico, em conformidade com os termos da Lei n. 14.133/2021, devendo o veículo ser entregue em perfeitas condições de uso, com todos os acessórios obrigatórios e documentação necessária para registro e licenciamento, ",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-25T09:13:11"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-25T09:13:11",
+    "dataAberturaProposta": "2026-09-28T08:30:00",
+    "dataEncerramentoProposta": "2026-10-08T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-25T09:13:11",
+    "dataAtualizacao": "2026-09-25T09:13:11",
+    "dataAtualizacaoGlobal": "2026-09-25T09:14:12",
+    "usuarioNome": "Compras.gov.br"
+}

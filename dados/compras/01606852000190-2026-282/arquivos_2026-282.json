@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01606852000190/compras/2026/282/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01606852000190/compras/2026/282/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-04T09:45:52",
+        "cnpj": "01606852000190",
+        "anoCompra": 2026,
+        "sequencialCompra": 282,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL20261.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01606852000190/compras/2026/282/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01606852000190/compras/2026/282/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-04T09:45:59",
+        "cnpj": "01606852000190",
+        "anoCompra": 2026,
+        "sequencialCompra": 282,
+        "sequencialDocumento": 2,
+        "titulo": "TR_OXIG_NIO__1__Assinado.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01606852000190/compras/2026/282/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01606852000190/compras/2026/282/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-04T09:46:00",
+        "cnpj": "01606852000190",
+        "anoCompra": 2026,
+        "sequencialCompra": 282,
+        "sequencialDocumento": 3,
+        "titulo": "Planilha_OXIG_NIO.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

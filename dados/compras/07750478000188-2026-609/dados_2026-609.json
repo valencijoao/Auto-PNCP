@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1995067.89,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "07750478000188-1-000609/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92730105000082026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 609,
+    "numeroCompra": "8",
+    "processo": "611",
+    "orgaoEntidade": {
+        "cnpj": "07750478000188",
+        "razaoSocial": "SERVICO AUTONOMO DE AGUA, ESGOTO E MEIO AMBIENTE DE SERTAOZINHO - SAEMAS",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Sertãozinho",
+        "codigoIbge": "3551702",
+        "codigoUnidade": "927301",
+        "nomeUnidade": "SERVIÇO AUT DE AGUA ESGOTO MEIO AMBIENTE"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Contratação de empresa especializada de engenharia elétrica para execução de serviços de manutenção preventiva e corretiva dos sistemas elétricos de baixa e média tensão e de automação nas unidades operacionais do Saemas",
+    "informacaoComplementar": "Essa contratação tem a finalidade de propiciar ao Saemas uma melhor agilidade e eficiência na manutenção corretiva el´étrica dos sistemas de produção e abastecimento de água (poços e estações elevatórias de água), estações elevatórias de esgoto bruto e instalações elétricas dos próprios públicos",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-24T16:41:19"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-24T16:41:19",
+    "dataAberturaProposta": "2026-09-28T08:00:00",
+    "dataEncerramentoProposta": "2026-10-14T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-24T16:41:19",
+    "dataAtualizacao": "2026-09-24T16:41:19",
+    "dataAtualizacaoGlobal": "2026-09-24T16:42:20",
+    "usuarioNome": "Compras.gov.br"
+}

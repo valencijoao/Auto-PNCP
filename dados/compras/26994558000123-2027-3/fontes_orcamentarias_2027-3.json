@@ -1,0 +1,12 @@
+[
+    {
+        "numeroControlePNCPCompra": "26994558000123-1-000003/2027",
+        "fonteOrcamentaria": {
+            "id": 1,
+            "nome": "Não se aplica",
+            "descricao": "Opção destinada às modalidades Leilão (Presencial ou Eletrônico), Credenciamento, Manifestação de Interesse e Pré-qualificação.",
+            "statusAtivo": true
+        },
+        "dataInclusao": "2026-11-09T12:25:40"
+    }
+]

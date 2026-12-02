@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-02T14:28:13",
+        "categoriaLogManutencaoNome": "Contratação",
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "08680752000152",
+        "compraAno": 2026,
+        "compraSequencial": 3,
+        "itemResultadoNumero": null,
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-02T14:28:14",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "08680752000152",
+        "compraAno": 2026,
+        "compraSequencial": 3,
+        "itemResultadoNumero": null,
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "08__PE_0112026__OXIGNIO_PROCESSO_0532026___EDITAL_E_ANEXOS",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão"
+    }
+]

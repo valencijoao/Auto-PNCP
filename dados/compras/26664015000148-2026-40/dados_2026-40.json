@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 9428052.86,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "26664015000148-1-000040/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=37000305001162026",
+    "linkProcessoEletronico": "https://sei.cgu.gov.br/sei/controlador_externo.php?acao=usuario_externo_logar&id_orgao_acesso_externo=0",
+    "anoCompra": 2026,
+    "sequencialCompra": 40,
+    "numeroCompra": "116",
+    "processo": "00190.100726/2026-07",
+    "orgaoEntidade": {
+        "cnpj": "26664015000148",
+        "razaoSocial": "CONTROLADORIA-GERAL DA UNIAO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoIbge": "5300108",
+        "codigoUnidade": "370003",
+        "nomeUnidade": "COORD. GERAL, DE LIC. CONT. E DOC/DGI/SE/CGU"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preços para aquisição de veículos automotores novos (zero quilômetro), destinados à renovação e à ampliação da frota oficial da Controladoria-Geral da União – CGU, sede e regionais, conforme as condições e exigências estabelecidas no Termo de Referência.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-16T04:00:13"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-16T04:00:13",
+    "dataAberturaProposta": "2026-10-16T08:00:00",
+    "dataEncerramentoProposta": "2026-10-29T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-16T04:00:13",
+    "dataAtualizacao": "2026-10-16T04:00:13",
+    "dataAtualizacaoGlobal": "2026-10-16T04:08:26",
+    "usuarioNome": "Compras.gov.br"
+}

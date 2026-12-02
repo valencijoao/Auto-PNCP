@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "08334385000135-1-000085/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92577705000502026",
+    "linkProcessoEletronico": "https://transparencia.caern.com.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 85,
+    "numeroCompra": "50",
+    "processo": "03210327.000682/2025-93",
+    "orgaoEntidade": {
+        "cnpj": "08334385000135",
+        "razaoSocial": "COMPANHIA DE AGUAS E ESGOTOS DO RIO GRANDE DO NORTE",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Norte",
+        "ufSigla": "RN",
+        "municipioNome": "Natal",
+        "codigoUnidade": "925777",
+        "nomeUnidade": "ERN - COMPANHIA DE ÁGUAS E ESGOTOS DO RN",
+        "codigoIbge": "2408102"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;",
+        "codigo": 113
+    },
+    "objetoCompra": "Aquisição de Conjuntos Motobombas Centrífugas Aplicação Água e Bomba Pressurizadora, via Sistema de Registro de Preços.",
+    "informacaoComplementar": "Caso haja alguma divergência na especificação do(s) serviço(s) entre o código do serviço cadastrado do sistema Compras.gov.br e o Termo de Referência/Projeto Básico, prevalecerá a do Termo de Referência/Projeto Básico anexa ao Edital. ",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-01T17:25:08"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-01T17:25:08",
+    "dataAberturaProposta": "2026-10-02T08:00:00",
+    "dataEncerramentoProposta": "2026-10-15T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-01T17:25:08",
+    "dataAtualizacao": "2026-10-01T17:25:08",
+    "dataAtualizacaoGlobal": "2026-10-01T17:26:14",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-01T10:14:44",
+        "categoriaLogManutencaoNome": "Contratação",
+        "usuarioNome": "Megasoft Informática",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "11113201000111",
+        "compraAno": 2026,
+        "compraSequencial": 47,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-01T10:14:44",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "usuarioNome": "Megasoft Informática",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "EDITAL_assinado",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "11113201000111",
+        "compraAno": 2026,
+        "compraSequencial": 47,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

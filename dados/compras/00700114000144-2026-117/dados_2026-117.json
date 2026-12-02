@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1747304.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00700114000144-1-000117/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92947205000742026",
+    "linkProcessoEletronico": "https://cpb.org.br/licitacoes/",
+    "anoCompra": 2026,
+    "sequencialCompra": 117,
+    "numeroCompra": "74",
+    "processo": "0799/2026",
+    "orgaoEntidade": {
+        "cnpj": "00700114000144",
+        "razaoSocial": "COMITE PARAOLIMPICO BRASILEIRO",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "929472",
+        "nomeUnidade": "COMITE PARALIMPICO BRASILEIRO/SP",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Prestação de serviço de plano odontológico, para atender às necessidades do Comitê Paralímpico Brasileiro.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-28T11:56:07"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-28T11:56:07",
+    "dataAberturaProposta": "2026-08-31T08:00:00",
+    "dataEncerramentoProposta": "2026-09-15T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-28T11:56:07",
+    "dataAtualizacao": "2026-08-28T11:56:07",
+    "dataAtualizacaoGlobal": "2026-08-28T11:57:08",
+    "usuarioNome": "Compras.gov.br"
+}

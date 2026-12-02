@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 942304.56,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "33781055000135-1-001422/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=25442305001412026",
+    "linkProcessoEletronico": "https://fiocruz.br/sistema-eletronico-de-informacao",
+    "anoCompra": 2026,
+    "sequencialCompra": 1422,
+    "numeroCompra": "141",
+    "processo": "25381.000027/2026-33",
+    "orgaoEntidade": {
+        "cnpj": "33781055000135",
+        "razaoSocial": "FUNDACAO OSWALDO CRUZ",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "codigoUnidade": "254423",
+        "nomeUnidade": "CENTRO DE PESQUISAS RENE RACHAU",
+        "ufSigla": "MG",
+        "municipioNome": "Belo Horizonte",
+        "codigoIbge": "3106200"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição, por registro de preço, de gases especiais.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-21T04:00:15"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-21T04:00:14",
+    "dataAberturaProposta": "2026-08-21T08:00:00",
+    "dataEncerramentoProposta": "2026-09-02T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-21T04:00:14",
+    "dataAtualizacao": "2026-08-21T04:00:14",
+    "dataAtualizacaoGlobal": "2026-08-21T04:01:52",
+    "usuarioNome": "Compras.gov.br"
+}

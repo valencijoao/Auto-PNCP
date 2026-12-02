@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-28T16:27:14",
+        "documentoSequencial": null,
+        "documentoTitulo": null,
+        "compraOrgaoCnpj": "29138294000102",
+        "compraAno": 2026,
+        "compraSequencial": 811,
+        "itemResultadoNumero": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemResultadoSequencial": null,
+        "usuarioNome": "BLL Compras",
+        "documentoTipo": null,
+        "itemNumero": null,
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-28T16:27:14",
+        "documentoSequencial": 1,
+        "documentoTitulo": "EDITAL_019.2026__PROC._4604.26__LEGALIZAO_FUNDIRIA",
+        "compraOrgaoCnpj": "29138294000102",
+        "compraAno": 2026,
+        "compraSequencial": 811,
+        "itemResultadoNumero": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemResultadoSequencial": null,
+        "usuarioNome": "BLL Compras",
+        "documentoTipo": "Edital",
+        "itemNumero": null,
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76282698000147/compras/2026/82/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76282698000147/compras/2026/82/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "76282698000147",
+        "anoCompra": 2026,
+        "sequencialCompra": 82,
+        "dataPublicacaoPncp": "2026-11-18T17:04:27",
+        "sequencialDocumento": 1,
+        "titulo": "EDITALDEPREGAOELETRONICON 31-2026.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

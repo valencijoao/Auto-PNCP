@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 4752.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394452000103-1-020233/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16006006000192026",
+    "linkProcessoEletronico": "https://sped.bpeb.eb.mil.br/#/manter-processo/gerenciar/798",
+    "anoCompra": 2026,
+    "sequencialCompra": 20233,
+    "numeroCompra": "19",
+    "processo": "64147.004916/2026-02",
+    "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "razaoSocial": "COMANDO DO EXERCITO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "codigoUnidade": "160060",
+        "nomeUnidade": "BATALHAO DE POLÍCIA DO EXÉRCITO DE BRASÍLIA",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoIbge": "5300108"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "codigo": 19
+    },
+    "objetoCompra": "Aquisição de oxigênio medicinal gasoso comprimido, por meio de recarga em cilindros, destinado ao atendimento médico-veterinário da Seção de Cães de Guerra do BPEB",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-17T15:32:36"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-17T15:32:35",
+    "dataAberturaProposta": "2026-09-21T08:00:00",
+    "dataEncerramentoProposta": "2026-09-24T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-17T15:32:35",
+    "dataAtualizacao": "2026-09-17T15:32:35",
+    "dataAtualizacaoGlobal": "2026-09-17T15:40:42",
+    "usuarioNome": "Compras.gov.br"
+}

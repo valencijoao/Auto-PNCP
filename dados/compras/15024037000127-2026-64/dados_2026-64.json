@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 602910.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "15024037000127-1-000064/2026",
+    "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]Vu7YP/hEMeXulAofwEW6MMexDzi1Ji/SvXGzDIc7XhOnaSjGfNIGrKMGjCOLFgQrOHAU1LDL4eJj4i0RtI4qccKwDOhgRW0QCHhdgdpmNNs=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 64,
+    "numeroCompra": "023",
+    "processo": "037/2026",
+    "orgaoEntidade": {
+        "cnpj": "15024037000127",
+        "razaoSocial": "MUNICIPIO DE SAO JOSE DO RIO CLARO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Mato Grosso",
+        "ufSigla": "MT",
+        "municipioNome": "São José do Rio Claro",
+        "codigoIbge": "5107305",
+        "codigoUnidade": "3351",
+        "nomeUnidade": "MUNICÍPIO DE SÃO JOSÉ DO RIO CLARO/MT"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO DE UM VEICULO TIPO CAMINHÃO PIPA, ZERO QUILOMETRO, CONFORME INDICAÇÃO DA EMENDA PARLAMENTAR Nº202523760005, VISANDO ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE AGRICULTURA E MEIO AMBIENTE DO MUNICIPIO DE SÃO JOSÉ DO RIO CLARO – MT.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-15T15:49:59"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-15T15:49:59"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-15T15:49:58",
+    "dataAberturaProposta": "2026-10-16T08:00:00",
+    "dataEncerramentoProposta": "2026-10-28T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-15T15:49:58",
+    "dataAtualizacao": "2026-10-15T15:49:58",
+    "dataAtualizacaoGlobal": "2026-10-15T15:49:59",
+    "usuarioNome": "BLL Compras"
+}

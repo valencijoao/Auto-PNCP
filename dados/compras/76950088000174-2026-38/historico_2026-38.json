@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-28T13:44:19",
+        "categoriaLogManutencaoNome": "Contratação",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "Elotech Gestão Pública Ltda",
+        "compraAno": 2026,
+        "compraOrgaoCnpj": "76950088000174",
+        "compraSequencial": 38,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-28T13:44:19",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "EDITAL DE LICITAC?AO - Pregao Eletronico n 023-2026.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "usuarioNome": "Elotech Gestão Pública Ltda",
+        "compraAno": 2026,
+        "compraOrgaoCnpj": "76950088000174",
+        "compraSequencial": 38,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

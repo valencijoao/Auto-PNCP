@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-17T14:45:04",
+        "usuarioNome": "BLL Compras",
+        "categoriaLogManutencaoNome": "Contratação",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "46634580000170",
+        "compraSequencial": 77,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "compraAno": 2026
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-17T14:45:04",
+        "usuarioNome": "BLL Compras",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "PE_23_2026__AQUISIO_DE_VECULOS",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "46634580000170",
+        "compraSequencial": 77,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "compraAno": 2026
+    }
+]

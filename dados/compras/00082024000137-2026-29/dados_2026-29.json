@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "00082024000137-1-000029/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=97420005000022026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 29,
+    "numeroCompra": "2",
+    "processo": "00092-00011104/2026-40",
+    "orgaoEntidade": {
+        "cnpj": "00082024000137",
+        "razaoSocial": "COMPANHIA DE SANEAMENTO AMBIENTAL DO DISTRITO FEDERAL",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "codigoUnidade": "974200",
+        "nomeUnidade": "COMPANHIA DE SANEAMENTO AMBIENTAL DO DF CAESB",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoIbge": "5300108"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de conjuntos motobomba do tipo submersível para elevatórias de esgoto bruto e misturadores.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 5,
+            "nome": "Organismo Internacional",
+            "descricao": "Recurso proveniente de empréstimo ou doação oriundos de agência oficial de cooperação estrangeira ou de organismo financeiro do qual o Brasil seja parte, conforme os incisos I e II do § 3º do artigo 1º da Lei nº 14.133/2021.",
+            "dataInclusao": "2026-09-01T13:58:47"
+        },
+        {
+            "codigo": 6,
+            "nome": "Distrital",
+            "descricao": "Recurso orçamentário distrital disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-01T13:58:47"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-01T13:58:47",
+    "dataAberturaProposta": "2026-09-02T09:00:00",
+    "dataEncerramentoProposta": "2026-09-16T08:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-01T13:58:47",
+    "dataAtualizacao": "2026-09-01T13:58:47",
+    "dataAtualizacaoGlobal": "2026-09-01T14:07:39",
+    "usuarioNome": "Compras.gov.br"
+}

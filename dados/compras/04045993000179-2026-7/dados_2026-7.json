@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 702944.25,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "04045993000179-1-000007/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98015705000022026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 7,
+    "numeroCompra": "2",
+    "processo": "034/2026",
+    "orgaoEntidade": {
+        "cnpj": "04045993000179",
+        "razaoSocial": "MUNICIPIO DE ASSIS BRASIL",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Acre",
+        "ufSigla": "AC",
+        "municipioNome": "Assis Brasil",
+        "codigoUnidade": "980157",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE ASSIS BRASIL - AC",
+        "codigoIbge": "1200054"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Caminhão coletor e compactador de resíduos sólidos urbanos (lixo)",
+    "informacaoComplementar": "O veículo  devera atender às especificações técnicas, condições de fornecimento, garantia e demais exigências estabelecidas no Termo de Referência e Edital.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-21T11:08:02"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-21T11:08:02",
+    "dataAberturaProposta": "2026-09-22T10:00:00",
+    "dataEncerramentoProposta": "2026-10-07T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-21T11:08:02",
+    "dataAtualizacao": "2026-09-21T11:08:02",
+    "dataAtualizacaoGlobal": "2026-09-21T11:09:03",
+    "usuarioNome": "Compras.gov.br"
+}

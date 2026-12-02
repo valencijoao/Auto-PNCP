@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/05986427000124/compras/2026/11/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05986427000124/compras/2026/11/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-15T11:47:13",
+        "cnpj": "05986427000124",
+        "anoCompra": 2026,
+        "sequencialCompra": 11,
+        "sequencialDocumento": 1,
+        "titulo": "200230_editais_1788371684.zip",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/05986427000124/compras/2026/11/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05986427000124/compras/2026/11/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-15T11:47:37",
+        "cnpj": "05986427000124",
+        "anoCompra": 2026,
+        "sequencialCompra": 11,
+        "sequencialDocumento": 2,
+        "titulo": "200230_editais_1788372222.zip",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/05986427000124/compras/2026/11/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05986427000124/compras/2026/11/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-15T11:47:39",
+        "cnpj": "05986427000124",
+        "anoCompra": 2026,
+        "sequencialCompra": 11,
+        "sequencialDocumento": 3,
+        "titulo": "200230_editais_1789483620.zip",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

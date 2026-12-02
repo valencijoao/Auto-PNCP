@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 31257073.5,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "10724903000179-1-000213/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15812905000842026",
+    "linkProcessoEletronico": "https://suap.ifbaiano.edu.br/processo_eletronico/visualizar_processo/f92fb59d-ed6e-4610-953f-59e35ef153d6/",
+    "anoCompra": 2026,
+    "sequencialCompra": 213,
+    "numeroCompra": "84",
+    "processo": "23327.252420.2026-30",
+    "orgaoEntidade": {
+        "cnpj": "10724903000179",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA BAIANO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Bahia",
+        "ufSigla": "BA",
+        "municipioNome": "Salvador",
+        "codigoUnidade": "158129",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. BAIANO",
+        "codigoIbge": "2927408"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de veículos elétricos e híbridos para atender à frota dos Campi e da Reitoria do IF Baiano.",
+    "informacaoComplementar": "Havendo divergência entre o código CATMAT e/ou a descrição do material do sistema Compras Governamentais, com o apresentado no Termo de Referência e seus anexos, prevalecerá o último. ",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-06T04:00:22"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-06T04:00:21",
+    "dataAberturaProposta": "2026-10-20T08:00:00",
+    "dataEncerramentoProposta": "2026-11-03T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-06T04:00:21",
+    "dataAtualizacao": "2026-10-20T04:04:04",
+    "dataAtualizacaoGlobal": "2026-10-20T04:04:04",
+    "usuarioNome": "Compras.gov.br"
+}

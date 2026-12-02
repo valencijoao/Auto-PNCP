@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1439331.33,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "14105183000114-1-000133/2026",
+    "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]duUnaGfHjPYeXWuHKXHDypdg4_3JEmCvUz6YrvQVDEOgSLlioyK0kGd/LYPi/sjaEnnS1V0cLA3ZQzmO8tBTkogNSEeUcNVeC222hO5xg0Q=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 133,
+    "numeroCompra": "042",
+    "processo": "222/2026",
+    "orgaoEntidade": {
+        "cnpj": "14105183000114",
+        "razaoSocial": "MUNICIPIO DE BOM JESUS DA LAPA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Bahia",
+        "codigoUnidade": "1556",
+        "nomeUnidade": "Prefeitura Municipal de Bom Jesus da Lapa",
+        "ufSigla": "BA",
+        "municipioNome": "Bom Jesus da Lapa",
+        "codigoIbge": "2903904"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "aquisição de 02 (dois) caminhões-pipa, novos, zero\r\nquilômetro, sendo 01 (um) com capacidade mínima de 15.000 (quinze mil) litros e 01 (um) com\r\ncapacidade mínima de 10.000 (dez mil) litros de água potável, destinados ao abastecimento das escolas rurais do Município de Bom Jesus da Lapa/BA",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-11T08:39:25"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-11T08:39:25",
+    "dataAberturaProposta": "2026-09-10T10:00:00",
+    "dataEncerramentoProposta": "2026-09-22T07:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-11T08:39:25",
+    "dataAtualizacao": "2026-09-11T08:39:25",
+    "dataAtualizacaoGlobal": "2026-09-11T08:39:36",
+    "usuarioNome": "Bolsa Nacional De Compras - BNC"
+}

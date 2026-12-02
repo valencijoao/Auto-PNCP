@@ -1,0 +1,75 @@
+{
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "anoCompra": 2026,
+    "dataAberturaProposta": "2026-11-25T08:00:00",
+    "dataAtualizacao": "2026-11-24T10:56:29",
+    "dataAtualizacaoGlobal": "2026-11-24T10:58:26",
+    "dataEncerramentoProposta": "2026-12-07T08:30:00",
+    "dataInclusao": "2026-11-24T10:56:29",
+    "dataPublicacaoPncp": "2026-11-24T10:56:29",
+    "emendaParlamentar": null,
+    "existeResultado": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-24T10:56:31"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-24T10:56:31"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-24T10:56:31"
+        }
+    ],
+    "informacaoComplementar": "Considerando a ausência de código especifico para cada item no Portal de Compras do Governo, solicitamos que para a formulação da proposta, o Licitante baseie-se EXCLUSIVAMENTE nas informações do Edital, especialmente nas especificações do Anexo I e do Termo de Referência.",
+    "justificativaPresencial": null,
+    "linkProcessoEletronico": null,
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98663705000452026",
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "numeroCompra": "45",
+    "numeroControlePNCP": "46200846000176-1-011617/2026",
+    "objetoCompra": "Aquisição de 01 (um) veículo tipo Van, na cor branca  transformada para 15 passageiros + motorista, para transporte de passageiros para uso da Secretaria de Saúde.",
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "orgaoEntidade": {
+        "cnpj": "46200846000176",
+        "esferaId": "M",
+        "poderId": "N",
+        "razaoSocial": "MUNICIPIO DE LENCOIS PAULISTA"
+    },
+    "orgaoSubRogado": null,
+    "processo": "150/2026",
+    "sequencialCompra": 11617,
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "srp": false,
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "unidadeOrgao": {
+        "codigoIbge": "3526803",
+        "codigoUnidade": "986637",
+        "municipioNome": "Lençóis Paulista",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE LENÇÓIS PAULISTA - SP",
+        "ufNome": "São Paulo",
+        "ufSigla": "SP"
+    },
+    "unidadeSubRogada": null,
+    "usuarioNome": "Compras.gov.br",
+    "valorTotalEstimado": 448733.33,
+    "valorTotalHomologado": null
+}

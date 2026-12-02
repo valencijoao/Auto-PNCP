@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 199551.5,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "76282656000106-1-000739/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98769105003862026",
+    "linkProcessoEletronico": "https://sei.maringa.pr.gov.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?S_9j_Fe3RwhnXx3BsfO5jwZvyItlFhqIdlyuzlwm6WBZ8bPRsQOiQ3RH9d1bBJzxCGdCwVtqRVJvjU3zaUL3f-cCbq7fZAsit0VIhscOMgytPOT7yu8CD3WSjdWVwKuz",
+    "anoCompra": 2026,
+    "sequencialCompra": 739,
+    "numeroCompra": "386",
+    "processo": "179/2026",
+    "orgaoEntidade": {
+        "cnpj": "76282656000106",
+        "razaoSocial": "MUNICIPIO DE MARINGA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoIbge": "4115200",
+        "codigoUnidade": "987691",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE MARINGA - PR",
+        "ufSigla": "PR",
+        "municipioNome": "Maringá"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa para Prestação de serviços veterinários em Unidade Móvel (CASTRAMOVEL), compreendendo os serviços de Esterilização cirúrgica (ovariohisterectomia e orquiectomia) de cães e gatos, machos e fêmeas - Microchipagem e Medicação pós-operatória, visando fortalecer as ações de identificação animal, bem-estar animal e saúde pública no Município de Maringá.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-10T08:51:24"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-10T08:51:23",
+    "dataAberturaProposta": "2026-09-11T08:00:00",
+    "dataEncerramentoProposta": "2026-09-29T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-10T08:51:23",
+    "dataAtualizacao": "2026-09-10T08:51:23",
+    "dataAtualizacaoGlobal": "2026-09-10T08:52:24",
+    "usuarioNome": "Compras.gov.br"
+}

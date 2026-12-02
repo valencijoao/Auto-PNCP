@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/16958425000148/compras/2026/443/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/16958425000148/compras/2026/443/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "16958425000148",
+        "anoCompra": 2026,
+        "sequencialCompra": 443,
+        "dataPublicacaoPncp": "2026-10-16T11:44:48",
+        "sequencialDocumento": 1,
+        "titulo": "PREGAO ELETRONICO SRP N 152 2026 SEJUSP - AQUISICAO DE MATERIAL PERMANENTE.zip",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1301724.12,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "07587975000107-1-000126/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98138505000922026",
+    "linkProcessoEletronico": "https://www.comprasnet.gov.br",
+    "anoCompra": 2026,
+    "sequencialCompra": 126,
+    "numeroCompra": "92",
+    "processo": "2026.06.15.1",
+    "orgaoEntidade": {
+        "cnpj": "07587975000107",
+        "razaoSocial": "MUNICIPIO DE CRATO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Ceará",
+        "codigoUnidade": "981385",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE CRATO - CE",
+        "ufSigla": "CE",
+        "municipioNome": "Crato",
+        "codigoIbge": "2304202"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM FORNECIMENTO DE GASES MEDICINAIS DE RESPONSABILIDADE DA SECRETARIA DE SAÚDE DO MUNICIPIO DO CRATO-CE",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-18T11:32:22"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-18T11:32:22",
+    "dataAberturaProposta": "2026-08-19T10:00:00",
+    "dataEncerramentoProposta": "2026-09-02T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-18T11:32:22",
+    "dataAtualizacao": "2026-08-18T11:32:22",
+    "dataAtualizacaoGlobal": "2026-08-18T11:33:24",
+    "usuarioNome": "Compras.gov.br"
+}

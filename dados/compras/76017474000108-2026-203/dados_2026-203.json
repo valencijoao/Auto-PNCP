@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1337634.32,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "76017474000108-1-000203/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98758705000242026",
+    "linkProcessoEletronico": "https://guaratuba.oxy.elotech.com.br/portaltransparencia/1/licitacoes",
+    "anoCompra": 2026,
+    "sequencialCompra": 203,
+    "numeroCompra": "24",
+    "processo": "917779/2026",
+    "orgaoEntidade": {
+        "cnpj": "76017474000108",
+        "razaoSocial": "MUNICIPIO DE GUARATUBA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Guaratuba",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE GUARATUBA - PR",
+        "codigoUnidade": "987587",
+        "codigoIbge": "4109609"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de veículos automotores, para atender a demanda das Secretarias Municipais de Assistência Social (SMAS) e Secretaria Municipal da Saúde.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-09T16:09:57"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-09T16:09:56",
+    "dataAberturaProposta": "2026-11-10T08:00:00",
+    "dataEncerramentoProposta": "2026-11-26T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-09T16:09:56",
+    "dataAtualizacao": "2026-11-09T16:09:56",
+    "dataAtualizacaoGlobal": "2026-11-09T16:11:02",
+    "usuarioNome": "Compras.gov.br"
+}

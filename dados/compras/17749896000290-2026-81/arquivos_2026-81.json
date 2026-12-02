@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/17749896000290/compras/2026/81/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17749896000290/compras/2026/81/arquivos/1",
+        "cnpj": "17749896000290",
+        "anoCompra": 2026,
+        "sequencialCompra": 81,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-03T14:20:06",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/17749896000290/compras/2026/81/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17749896000290/compras/2026/81/arquivos/2",
+        "cnpj": "17749896000290",
+        "anoCompra": 2026,
+        "sequencialCompra": 81,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-03T14:20:09",
+        "sequencialDocumento": 2,
+        "titulo": "MODELO%20DE%20DECLARACOES.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/17749896000290/compras/2026/81/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17749896000290/compras/2026/81/arquivos/3",
+        "cnpj": "17749896000290",
+        "anoCompra": 2026,
+        "sequencialCompra": 81,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-03T14:20:09",
+        "sequencialDocumento": 3,
+        "titulo": "MODELO%20DE%20PROPOSTA%20COMERCIAL.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/17749896000290/compras/2026/81/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17749896000290/compras/2026/81/arquivos/4",
+        "cnpj": "17749896000290",
+        "anoCompra": 2026,
+        "sequencialCompra": 81,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-03T14:20:10",
+        "sequencialDocumento": 4,
+        "titulo": "TERMO%20DE%20REFERENCIA.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/17749896000290/compras/2026/81/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17749896000290/compras/2026/81/arquivos/5",
+        "cnpj": "17749896000290",
+        "anoCompra": 2026,
+        "sequencialCompra": 81,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-03T14:20:11",
+        "sequencialDocumento": 5,
+        "titulo": "MINUTA%20ATA%20DE%20REGISTRO.pdf",
+        "tipoDocumentoNome": "Minuta de Ata de Registro de Preços",
+        "tipoDocumentoDescricao": "Minuta de Ata de Registro de Preços",
+        "tipoDocumentoId": 19
+    }
+]

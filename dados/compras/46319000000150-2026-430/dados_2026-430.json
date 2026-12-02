@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 3683364.33,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46319000000150-1-000430/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98647705004442026",
+    "linkProcessoEletronico": "https://sei.guarulhos.sp.gov.br/sei/web/modulos/pesquisa/md_pesq_processo_exibir.php?WMm-NAEkLkZMXTUd-kGXVV6fUdqJlQTLzn08QvMr1aDxZl8u9o3bsMlVu4hy2BPeMWU4SkMs7Os2RweRZ0slbDy1t62z_XjMKLoE-G7zkYBTti_bbB-PNYMQg0THBA3X",
+    "anoCompra": 2026,
+    "sequencialCompra": 430,
+    "numeroCompra": "444",
+    "processo": "1116.2026/0001790-0",
+    "orgaoEntidade": {
+        "cnpj": "46319000000150",
+        "razaoSocial": "MUNICIPIO DE GUARULHOS",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Guarulhos",
+        "codigoUnidade": "986477",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE GUARULHOS - SP",
+        "codigoIbge": "3518800"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de veículos para o Projeto Fiscaliza da Secretaria de Desenvolvimento Urbano",
+    "informacaoComplementar": "DEMAIS ESPECIFICAÇÕES CONFORME EDITAL.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-06T14:49:44"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-06T14:49:43",
+    "dataAberturaProposta": "2026-11-06T17:00:00",
+    "dataEncerramentoProposta": "2026-11-19T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-06T14:49:43",
+    "dataAtualizacao": "2026-11-06T14:49:43",
+    "dataAtualizacaoGlobal": "2026-11-06T14:50:45",
+    "usuarioNome": "Compras.gov.br"
+}

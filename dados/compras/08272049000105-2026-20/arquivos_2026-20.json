@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08272049000105/compras/2026/20/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08272049000105/compras/2026/20/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-26T14:50:30",
+        "cnpj": "08272049000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 20,
+        "sequencialDocumento": 3,
+        "titulo": "SEI_43733400_Minuta_de_Contrato.pdf",
+        "tipoDocumentoNome": "Minuta do Contrato",
+        "tipoDocumentoDescricao": "Minuta do Contrato",
+        "tipoDocumentoId": 3
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08272049000105/compras/2026/20/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08272049000105/compras/2026/20/arquivos/5",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T14:44:48",
+        "cnpj": "08272049000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 20,
+        "sequencialDocumento": 5,
+        "titulo": "Edital_90009_2026 AJUSTADO.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08272049000105/compras/2026/20/arquivos/6",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08272049000105/compras/2026/20/arquivos/6",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T14:44:49",
+        "cnpj": "08272049000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 20,
+        "sequencialDocumento": 6,
+        "titulo": "TERMO DE REFERENCIA AJUSTADO.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08272049000105/compras/2026/20/arquivos/7",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08272049000105/compras/2026/20/arquivos/7",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T14:45:03",
+        "cnpj": "08272049000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 20,
+        "sequencialDocumento": 7,
+        "titulo": "Estudo_Tecnico_Prelimina AJUSTADO.pdf",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "tipoDocumentoId": 7
+    }
+]

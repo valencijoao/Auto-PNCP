@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 11854188.24,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "05853163000130-1-000360/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92964805000632026",
+    "linkProcessoEletronico": "https://www.governotransparente.com.br/4466490",
+    "anoCompra": 2026,
+    "sequencialCompra": 360,
+    "numeroCompra": "63",
+    "processo": "050707140.000230/2026-14",
+    "orgaoEntidade": {
+        "cnpj": "05853163000130",
+        "razaoSocial": "MUNICIPIO DE MARABA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pará",
+        "codigoIbge": "1504208",
+        "codigoUnidade": "929648",
+        "nomeUnidade": "SERVIÇO DE SANEAMENTO AMBIENTAL DE MARABA-PA",
+        "ufSigla": "PA",
+        "municipioNome": "Marabá"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "REGISTRO DE PREÇOS PARA EVENTUAL AQUISIÇÃO DE CAMINHÃO 4x2 EQUIPADO COM MÓDULO DE VARRIÇÃO MECANIZADA ACOPLÁVEL COMPATÍVEL COM CAPINADEIRA/ROÇADEIRA FRONTAL, PARA ATENDER AS NECESSIDADES DO SERVIÇO DE SANEAMENTO AMBIENTAL DE MARABÁ – SSAM.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-11T14:24:51"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-11T14:24:50",
+    "dataAberturaProposta": "2026-09-14T08:00:00",
+    "dataEncerramentoProposta": "2026-09-25T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-11T14:24:50",
+    "dataAtualizacao": "2026-09-11T16:20:32",
+    "dataAtualizacaoGlobal": "2026-09-11T16:20:32",
+    "usuarioNome": "Compras.gov.br"
+}

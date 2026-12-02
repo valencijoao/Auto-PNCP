@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/27174093000127/compras/2026/353/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27174093000127/compras/2026/353/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-10T15:23:02",
+        "cnpj": "27174093000127",
+        "anoCompra": 2026,
+        "sequencialCompra": 353,
+        "sequencialDocumento": 1,
+        "titulo": "CP01226 Edital Restauro Matriz e Praca Serra Sede",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/27174093000127/compras/2026/353/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27174093000127/compras/2026/353/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-14T14:11:06",
+        "cnpj": "27174093000127",
+        "anoCompra": 2026,
+        "sequencialCompra": 353,
+        "sequencialDocumento": 2,
+        "titulo": "CP01226 Termo de Referencia",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/27174093000127/compras/2026/353/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27174093000127/compras/2026/353/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-14T14:11:11",
+        "cnpj": "27174093000127",
+        "anoCompra": 2026,
+        "sequencialCompra": 353,
+        "sequencialDocumento": 3,
+        "titulo": "CP01226 Orcamento ADM",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 851791.65,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "10572022000180-1-000557/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92615005001172026",
+    "linkProcessoEletronico": "https://sei.pe.gov.br/sei/modulos/pesquisa/md_pesq_processo_pesquisar.php?acao_externa=protocolo_pesquisar&acao_origem_externa=protocolo_pesquisar&id_orgao_acesso_externo=0",
+    "anoCompra": 2026,
+    "sequencialCompra": 557,
+    "numeroCompra": "117",
+    "processo": "0625.2026.AC -97.PE.0395.SAD",
+    "orgaoEntidade": {
+        "cnpj": "10572022000180",
+        "razaoSocial": "SECRETARIA DE ADMINISTRACAO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pernambuco",
+        "codigoUnidade": "926150",
+        "nomeUnidade": "EPE-SECRETARIA DE ADMINISTRAÇÃO DO GOVERNO",
+        "ufSigla": "PE",
+        "municipioNome": "Recife",
+        "codigoIbge": "2611606"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Formação de Ata de Registro de Preços Unificada para o fornecimento eventual de reagentes químicos e kits diagnósticos, destinada a atender às necessidades dos hospitais e estabelecimentos vinculados à Secretaria Estadual de Saúde de Pernambuco.",
+    "informacaoComplementar": "Especificações e quantitativos constam previstos no Termo de Referência (Anexo I ao Edital), ",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-28T09:58:11"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-28T09:58:11",
+    "dataAberturaProposta": "2026-08-31T08:00:00",
+    "dataEncerramentoProposta": "2026-09-15T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-28T09:58:11",
+    "dataAtualizacao": "2026-08-28T09:58:11",
+    "dataAtualizacaoGlobal": "2026-08-28T09:59:14",
+    "usuarioNome": "Compras.gov.br"
+}

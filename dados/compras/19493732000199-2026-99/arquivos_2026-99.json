@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/19493732000199/compras/2026/99/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/19493732000199/compras/2026/99/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-24T17:26:05",
+        "cnpj": "19493732000199",
+        "anoCompra": 2026,
+        "sequencialCompra": 99,
+        "sequencialDocumento": 1,
+        "titulo": "202710_editais_1790264513.zip",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

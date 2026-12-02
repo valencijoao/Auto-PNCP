@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/03788239000166/compras/2026/252/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03788239000166/compras/2026/252/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "03788239000166",
+        "anoCompra": 2026,
+        "sequencialCompra": 252,
+        "dataPublicacaoPncp": "2026-10-15T10:45:28",
+        "sequencialDocumento": 1,
+        "titulo": "0_pe_0722026_rp_aquisicao_de_oxigenio_medicinal_1792069001.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 21038710.86,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394452000103-1-019931/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16017105001322026",
+    "linkProcessoEletronico": "https://www.gov.br/compras/pt-br",
+    "anoCompra": 2026,
+    "sequencialCompra": 19931,
+    "numeroCompra": "132",
+    "processo": "64046.005052/2026-76",
+    "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "razaoSocial": "COMANDO DO EXERCITO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pará",
+        "ufSigla": "PA",
+        "municipioNome": "Santarém",
+        "codigoUnidade": "160171",
+        "nomeUnidade": "8 BATALHAO DE ENGENHARIA DE CONSTRUCAO",
+        "codigoIbge": "1506807"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "objetoCompra": "A aquisição do conjunto composto por Equipamento e viatura são de suma importância para a frota, pois atende à exigência legal e técnica de\ncontrole erosivo, bioengenharia e recuperação ambiental das áreas degradadas e taludes resultantes da terraplenagem na região",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-15T04:00:08"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-15T04:00:08",
+    "dataAberturaProposta": "2026-09-15T09:30:00",
+    "dataEncerramentoProposta": "2026-09-29T09:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-15T04:00:08",
+    "dataAtualizacao": "2026-09-15T04:00:08",
+    "dataAtualizacaoGlobal": "2026-09-15T04:01:25",
+    "usuarioNome": "Compras.gov.br"
+}

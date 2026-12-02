@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11800731000138/compras/2026/194/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11800731000138/compras/2026/194/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-09T13:21:08",
+        "cnpj": "11800731000138",
+        "anoCompra": 2026,
+        "sequencialCompra": 194,
+        "sequencialDocumento": 1,
+        "titulo": "MIN_RSD020116.006318.2026__PESRPAquisio_de_reagentes__FMS_assinado",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

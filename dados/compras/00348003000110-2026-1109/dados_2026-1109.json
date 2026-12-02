@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "00348003000110-1-001109/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=13502805000472026",
+    "linkProcessoEletronico": "https://embrapa.br/florestas/licitacoes",
+    "anoCompra": 2026,
+    "sequencialCompra": 1109,
+    "numeroCompra": "47",
+    "processo": "21175.001701/2026-81",
+    "orgaoEntidade": {
+        "cnpj": "00348003000110",
+        "razaoSocial": "EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Colombo",
+        "nomeUnidade": "EMBRAPA FLORESTAS/COLOMBO/PR",
+        "codigoUnidade": "135028",
+        "codigoIbge": "4105805"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de 01 (um) micro-ônibus urbano zero-quilômetro, com acessibilidade (DPM/elevador) e ar-condicionado",
+    "informacaoComplementar": "Em caso de divergência nas informações entre o sistema de compras e o Termo de Referência, prevalece o disposto no Termo de Referência anexo ao Edital",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-30T08:22:57"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-30T08:22:56",
+    "dataAberturaProposta": "2026-10-29T08:00:00",
+    "dataEncerramentoProposta": "2026-11-13T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-30T08:22:56",
+    "dataAtualizacao": "2026-10-27T13:47:57",
+    "dataAtualizacaoGlobal": "2026-10-27T13:47:57",
+    "usuarioNome": "Compras.gov.br"
+}

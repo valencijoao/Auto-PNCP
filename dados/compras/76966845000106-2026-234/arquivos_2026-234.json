@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76966845000106/compras/2026/234/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76966845000106/compras/2026/234/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "76966845000106",
+        "anoCompra": 2026,
+        "sequencialCompra": 234,
+        "dataPublicacaoPncp": "2026-11-09T16:30:03",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL PREGAO ELETRONICO 102-2026.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

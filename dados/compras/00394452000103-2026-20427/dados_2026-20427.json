@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 381436.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394452000103-1-020427/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16016005000622026",
+    "linkProcessoEletronico": "http://51bissalc01@gmail.com",
+    "anoCompra": 2026,
+    "sequencialCompra": 20427,
+    "numeroCompra": "62",
+    "processo": "64119.006829/2026-19",
+    "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "razaoSocial": "COMANDO DO EXERCITO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pará",
+        "ufSigla": "PA",
+        "municipioNome": "Altamira",
+        "codigoUnidade": "160160",
+        "nomeUnidade": "51 BATALHAO DE INFANTARIA DE SELVA",
+        "codigoIbge": "1500602"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Aquisição de Van Monobloco",
+    "informacaoComplementar": "vide Termo de Referência",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-21T04:11:45"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-21T04:11:44",
+    "dataAberturaProposta": "2026-09-22T10:00:00",
+    "dataEncerramentoProposta": "2026-10-02T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-21T04:11:44",
+    "dataAtualizacao": "2026-09-21T04:11:44",
+    "dataAtualizacaoGlobal": "2026-09-21T04:13:29",
+    "usuarioNome": "Compras.gov.br"
+}

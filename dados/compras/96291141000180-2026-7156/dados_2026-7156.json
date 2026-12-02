@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "96291141000180-1-007156/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=38012105000552026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_gerar&acao_retorno=procedimento_escolher_tipo&id_procedimento=144682755&atualizar_arvore=1&infra_sistema=100000100&infra_unidade_atual=110002766&infra_hash=20d89e3de9fa81fcc0da0b8d86b7b6a895c5d1163211a8a6b7ef3b64d18c021c#ID-144682755",
+    "anoCompra": 2026,
+    "sequencialCompra": 7156,
+    "numeroCompra": "55",
+    "processo": "006.00458314/2026-86",
+    "orgaoEntidade": {
+        "cnpj": "96291141000180",
+        "esferaId": "E",
+        "razaoSocial": "SAO PAULO SECRETARIA DA ADMINISTRACAO PENITENCIARIA",
+        "poderId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Mongaguá",
+        "codigoIbge": "3531100",
+        "codigoUnidade": "380121",
+        "nomeUnidade": "ESP-CTO.PROGR.PENIT.DR. RUBENS A.SENDIN-MONGA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de Bombas Submersíveis",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-20T14:40:55"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-20T14:40:55",
+    "dataAberturaProposta": "2026-10-21T08:00:00",
+    "dataEncerramentoProposta": "2026-11-04T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-20T14:40:55",
+    "dataAtualizacao": "2026-10-20T14:40:55",
+    "dataAtualizacaoGlobal": "2026-10-20T14:55:58",
+    "usuarioNome": "Compras.gov.br"
+}

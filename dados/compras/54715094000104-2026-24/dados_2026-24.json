@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 488336.58,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "54715094000104-1-000024/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=93139605000212026",
+    "linkProcessoEletronico": "https://e-docs.es.gov.br/Processo/Protocolo/2026-927FD",
+    "anoCompra": 2026,
+    "sequencialCompra": 24,
+    "numeroCompra": "21",
+    "processo": "2026-927FD",
+    "orgaoEntidade": {
+        "cnpj": "54715094000104",
+        "razaoSocial": "FUNDACAO CARMELIA MARIA DE SOUZA DE CULTURA E COMUNICACAO PUBLICA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Espírito Santo",
+        "codigoUnidade": "931396",
+        "nomeUnidade": "CES-FUNDAÇÃO C M S CULT E COMUNICAÇÃO PÚBLICA",
+        "ufSigla": "ES",
+        "municipioNome": "Vitória",
+        "codigoIbge": "3205309"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "objetoCompra": "AQUISIÇÃO de Sistemas de Alimentação Ininterrupta de Energia (Nobreaks/UPS), de diferentes capacidades, destinados à proteção e continuidade do fornecimento de energia para equipamentos de Tecnologia da Informação, ativos de rede, ilhas de edição, equipamentos de radiodifusão e demais sistemas críticos da Fundação Carmélia.",
+    "informacaoComplementar": "Trata-se de AQUISIÇÃO. Deverá ser prevista garantia do fabricante e assistência técnica durante o período estabelecido neste Termo de Referência, assegurando suporte para manutenção corretiva, substituição de componentes defeituosos e fornecimento de atualizações de firmware, quando aplicáveis.\nOs nobreaks deverão possuir capacidade compatível com as cargas elétricas dos equipamentos a serem protegidos, assegurando operação contínua, confiável e eficiente, sem comprometimento do desempenho dos sistemas alimentados.\nOs equipamentos deverão oferecer proteção contra subtensão, sobretensão, surtos, ruídos elétricos, sobrecarga, curto-circuito e demais distúrbios da rede elétrica, preservando a integridade dos equipamentos conectados.\n A solução deverá contemplar equipamentos de diferentes capacidades nominais, permitindo sua utilização em computadores, servidores, ativos de rede, ilhas de edição, equipamentos de transmissão e demais cargas críticas existentes na infraestrutura da Fundação.\n Os nobreaks deverão ser compatíveis com a infraestrutura elétrica existente e com os grupos geradores já instalados, garantindo a transição segura entre as diferentes fontes de alimentação, sem interrupção do funcionamento dos equipamentos essenciais.\n Os equipamentos deverão apresentar elevado índice de eficiência energética, baixa necessidade de manutenção e componentes de alta durabilidade, proporcionando maior vida útil e redução dos custos operacionais.\n A solução foi dimensionada para um ciclo de vida útil estimado em, no mínimo, 60 (sessenta) meses, considerando equipamentos de uso profissional, destinados à operação contínua em ambientes corporativos e de missão crítica.\n\n",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-11T11:27:05"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-11T11:27:04",
+    "dataAberturaProposta": "2026-09-14T09:00:00",
+    "dataEncerramentoProposta": "2026-09-25T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-11T11:27:04",
+    "dataAtualizacao": "2026-09-11T11:27:04",
+    "dataAtualizacaoGlobal": "2026-09-11T11:28:10",
+    "usuarioNome": "Compras.gov.br"
+}

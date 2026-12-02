@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "46374500000194-1-007169/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09011605001982026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 7169,
+    "numeroCompra": "198",
+    "processo": "024.00099642/2026-18",
+    "orgaoEntidade": {
+        "cnpj": "46374500000194",
+        "razaoSocial": "SECRETARIA DE ESTADO DA SAUDE",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Marília",
+        "codigoUnidade": "090116",
+        "nomeUnidade": "ESP-DEPTO.REG.SAUDE - DRS-IX MARILIA",
+        "codigoIbge": "3529005"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "objetoCompra": "Contratação de Serviço de Locação de Ventilador Pulmonar tipo BIPAP",
+    "informacaoComplementar": "PE 91084/2026",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-28T15:08:25"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-28T15:08:25",
+    "dataAberturaProposta": "2026-08-31T09:00:00",
+    "dataEncerramentoProposta": "2026-09-15T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-28T15:08:25",
+    "dataAtualizacao": "2026-08-28T15:08:25",
+    "dataAtualizacaoGlobal": "2026-08-28T15:09:25",
+    "usuarioNome": "Compras.gov.br"
+}

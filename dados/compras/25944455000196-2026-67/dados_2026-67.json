@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 7065846.07,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "25944455000196-1-000067/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15405105001402026",
+    "linkProcessoEletronico": "https://sei.ufv.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?iI3OtHvPArITY997V09rhsSkbDKbaYSycOHqqF2xsM0IaDkkEyJpus7kCPb435VNEAb16AAxmJKUdrsNWVIqQ8PZiID2mZYbpErH6UPIY72mnALXJKbtJsbxL4pegf1W",
+    "anoCompra": 2026,
+    "sequencialCompra": 67,
+    "numeroCompra": "140",
+    "processo": "23114.901287/2026-52",
+    "orgaoEntidade": {
+        "cnpj": "25944455000196",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DE VICOSA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Viçosa",
+        "codigoIbge": "3171303",
+        "codigoUnidade": "154051",
+        "nomeUnidade": "UNIVERSIDADE FEDERAL DE VICOSA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Nobreaks e Baterias, Armazenamento, Componentes e Kits de Upgrade, Periféricos, Imagem e Impressão, Cabos e Insumos de Manutenção.",
+    "informacaoComplementar": "",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-12T04:00:17"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-08-12T04:00:17",
+    "dataAberturaProposta": "2026-10-02T08:00:00",
+    "dataEncerramentoProposta": "2026-10-15T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-12T04:00:17",
+    "dataAtualizacao": "2026-10-01T11:43:43",
+    "dataAtualizacaoGlobal": "2026-10-01T11:43:43",
+    "usuarioNome": "Compras.gov.br"
+}

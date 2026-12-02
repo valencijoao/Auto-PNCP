@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 570697.25,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "12359535000132-1-000046/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98125105000742026",
+    "linkProcessoEletronico": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet",
+    "anoCompra": 2026,
+    "sequencialCompra": 46,
+    "numeroCompra": "74",
+    "processo": "06.002/2026 - SRP",
+    "orgaoEntidade": {
+        "cnpj": "12359535000132",
+        "razaoSocial": "MUNICIPIO DE GUAIUBA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Ceará",
+        "ufSigla": "CE",
+        "municipioNome": "Guaiúba",
+        "codigoUnidade": "981251",
+        "codigoIbge": "2304954",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE GUAIUBA - CE"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "SELEÇÃO DE EMPRESA PARA REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE OXIGÊNIO MEDICINAL COM CILINDROS EM COMODATO E ITENS ACESSÓRIOS PARA ATENDER AS NECESSIDADES DA SECRETARIA DE SAÚDE DO MUNICÍPIO DE GUAIÚBA-CE.",
+    "informacaoComplementar": "Havendo discrepância entre os textos constantes do edital e seus ANEXOS, inclusive quanto a especificação dos produtos, unidades e demais detalhamentos ante aqueles constantes da plataforma Compras Gov prevalecerão as informações constantes do edital e seus ANEXOS.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-13T09:34:36"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-13T09:34:36",
+    "dataAberturaProposta": "2026-11-16T08:00:00",
+    "dataEncerramentoProposta": "2026-12-01T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-13T09:34:36",
+    "dataAtualizacao": "2026-11-13T09:34:36",
+    "dataAtualizacaoGlobal": "2026-11-13T09:35:38",
+    "usuarioNome": "Compras.gov.br"
+}

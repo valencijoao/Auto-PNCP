@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/53/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/53/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "25043571000134",
+        "anoCompra": 2026,
+        "sequencialCompra": 53,
+        "dataPublicacaoPncp": "2026-11-10T13:31:23",
+        "sequencialDocumento": 1,
+        "titulo": "4_EDITAL_-_PE_011-2026_-_REPUBLICA__O.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/53/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/53/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "25043571000134",
+        "anoCompra": 2026,
+        "sequencialCompra": 53,
+        "dataPublicacaoPncp": "2026-11-10T13:31:25",
+        "sequencialDocumento": 2,
+        "titulo": "13735-2026_-_TERMO_DE_REFER_NCIA_LICITA__O.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/53/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/53/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "25043571000134",
+        "anoCompra": 2026,
+        "sequencialCompra": 53,
+        "dataPublicacaoPncp": "2026-11-10T13:31:26",
+        "sequencialDocumento": 3,
+        "titulo": "13735-2026_-_DFD_LICITA__O_UNIDADE_MOVEL.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/53/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/53/arquivos/4",
+        "statusAtivo": true,
+        "cnpj": "25043571000134",
+        "anoCompra": 2026,
+        "sequencialCompra": 53,
+        "dataPublicacaoPncp": "2026-11-10T13:31:26",
+        "sequencialDocumento": 4,
+        "titulo": "13735-2026_-_ETP_LICITA__O_UNIDADE_MOVEL.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/53/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25043571000134/compras/2026/53/arquivos/5",
+        "statusAtivo": true,
+        "cnpj": "25043571000134",
+        "anoCompra": 2026,
+        "sequencialCompra": 53,
+        "dataPublicacaoPncp": "2026-11-10T13:31:29",
+        "sequencialDocumento": 5,
+        "titulo": "Montividiu_-_Parecer_Inicial_-_Preg_o_Eletr._-_proc_13735-2026_-_unidade_m_vel.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "07226794000155-1-000143/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92637705000552026",
+    "linkProcessoEletronico": "https://www.aguasdejoinville.com.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 143,
+    "numeroCompra": "55",
+    "processo": "926377",
+    "orgaoEntidade": {
+        "cnpj": "07226794000155",
+        "razaoSocial": "COMPANHIA AGUAS DE JOINVILLE",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Santa Catarina",
+        "ufSigla": "SC",
+        "municipioNome": "Joinville",
+        "codigoUnidade": "926377",
+        "nomeUnidade": "COMPANHIA AGUAS DE JOINVILE - SC",
+        "codigoIbge": "4209102"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "AQUISIÇÃO DE NOBREAKS (UPS) TRIFÁSICOS DE 20KVA E 30KVA, INCLUINDO FORNECIMENTO, INSTALAÇÃO, ATIVAÇÃO, GARANTIA E MANUTENÇÃO PREVENTIVA",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-24T15:23:04"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-24T15:23:04",
+    "dataAberturaProposta": "2026-09-25T08:00:00",
+    "dataEncerramentoProposta": "2026-10-08T14:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-24T15:23:04",
+    "dataAtualizacao": "2026-09-24T15:23:04",
+    "dataAtualizacaoGlobal": "2026-09-24T15:24:20",
+    "usuarioNome": "Compras.gov.br"
+}

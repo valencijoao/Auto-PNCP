@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 2936031.24,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "15417520000171-1-000021/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=38908605000422026",
+    "linkProcessoEletronico": "https://ecrea.creams.org.br/ConsultaPublica/ProcessoPublicoExterno",
+    "anoCompra": 2026,
+    "sequencialCompra": 21,
+    "numeroCompra": "42",
+    "processo": "P2026/037879-2",
+    "orgaoEntidade": {
+        "cnpj": "15417520000171",
+        "razaoSocial": "CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DE MATO GROSSO DO SUL",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Mato Grosso do Sul",
+        "ufSigla": "MS",
+        "municipioNome": "Campo Grande",
+        "nomeUnidade": "CONSELHO REG. DE ENGENHARIA E AGRONOMIA - MS",
+        "codigoIbge": "5002704",
+        "codigoUnidade": "389086"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Sistema de Registro de Preços (SRP) para a futura e eventual aquisição de veículos automotores novos, de primeiro uso, em atendimento às demandas logísticas e operacionais do Conselho Regional de Engenharia e Agronomia de Mato Grosso do Sul (Crea-MS).",
+    "informacaoComplementar": "",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-23T13:27:38"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-23T13:27:37",
+    "dataAberturaProposta": "2026-09-25T08:00:00",
+    "dataEncerramentoProposta": "2026-10-07T08:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-23T13:27:37",
+    "dataAtualizacao": "2026-09-23T13:27:37",
+    "dataAtualizacaoGlobal": "2026-09-23T13:28:39",
+    "usuarioNome": "Compras.gov.br"
+}

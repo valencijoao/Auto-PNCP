@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46374500000194/compras/2026/7875/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46374500000194/compras/2026/7875/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-23T11:59:55",
+        "cnpj": "46374500000194",
+        "anoCompra": 2026,
+        "sequencialCompra": 7875,
+        "sequencialDocumento": 1,
+        "titulo": "Pregao 90098.2026 - PROCESSO 024.001103825.2026-49 - AQUISICAO DE INSUMOS DE LABORATORIO (KITS PARA DIAGNOSTICO DE HEMATOLOGIA E RETICULOCITOS), COM CONCESSAO.docx",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

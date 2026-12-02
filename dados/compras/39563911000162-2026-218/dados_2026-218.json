@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 82900.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "39563911000162-1-000218/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92685005001492026",
+    "linkProcessoEletronico": "https://voltaredonda.sei.rj.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=2447064&infra_sistema=100000100&infra_unidade_atual=110001521&infra_hash=1b7d438bc52bda96870c3c98aa0222b3d338831cb9bfeba87d081fd2833d8cd1",
+    "anoCompra": 2026,
+    "sequencialCompra": 218,
+    "numeroCompra": "149",
+    "processo": "12.060-00024032/2026",
+    "orgaoEntidade": {
+        "cnpj": "39563911000162",
+        "razaoSocial": "FUNDO MUNICIPAL DE SAUDE PMVR SMS",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Volta Redonda",
+        "nomeUnidade": "FUNDO MUNICIPAL DE SAÚDE DE VOLTA REDONDA-RJ",
+        "codigoIbge": "3306305",
+        "codigoUnidade": "926850"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de preços para futura e eventual locação de equipamento CPAP.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-13T08:53:04"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-13T08:53:04",
+    "dataAberturaProposta": "2026-10-13T16:00:00",
+    "dataEncerramentoProposta": "2026-10-29T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-13T08:53:04",
+    "dataAtualizacao": "2026-10-13T08:53:04",
+    "dataAtualizacaoGlobal": "2026-10-13T08:54:05",
+    "usuarioNome": "Compras.gov.br"
+}

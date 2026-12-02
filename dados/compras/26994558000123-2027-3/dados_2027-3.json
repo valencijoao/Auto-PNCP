@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 126337.97,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "26994558000123-1-000003/2027",
+    "linkSistemaOrigem": null,
+    "linkProcessoEletronico": "https://supersapiens.agu.gov.br/",
+    "anoCompra": 2027,
+    "sequencialCompra": 3,
+    "numeroCompra": "22",
+    "processo": "00404.003833/2024-65",
+    "orgaoEntidade": {
+        "cnpj": "26994558000123",
+        "razaoSocial": "ADVOCACIA GERAL DA UNIAO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoUnidade": "110792",
+        "nomeUnidade": "DIRETORIA DE LOGISTICA E GESTÃO DOCUMENTAL",
+        "codigoIbge": "5300108"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 12,
+    "modalidadeNome": "Credenciamento",
+    "justificativaPresencial": null,
+    "modoDisputaId": 5,
+    "modoDisputaNome": "Não se aplica",
+    "tipoInstrumentoConvocatorioCodigo": 4,
+    "tipoInstrumentoConvocatorioNome": "Edital de Chamamento Público",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 79, I",
+        "descricao": "Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
+        "codigo": 140
+    },
+    "objetoCompra": "Prestação de serviços de tradução de textos do português para línguas estrangeiras, e destas para o português, assim como desses idiomas estrangeiros para outros idiomas estrangeiros, nas modalidades simples e juramentada, sob demanda.",
+    "informacaoComplementar": "Credenciar pessoas físicas e jurídicas para a prestação de serviços de tradução de textos do português para linguas estrangeiras, e destas para o português, assim como desses idiomas estrangeiros para outros idiomas estrangeiros, nas modalidades simples e juramentada.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 1,
+            "nome": "Não se aplica",
+            "descricao": "Opção destinada às modalidades Leilão (Presencial ou Eletrônico), Credenciamento, Manifestação de Interesse e Pré-qualificação.",
+            "dataInclusao": "2026-11-09T12:25:40"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-09T12:25:40",
+    "dataAberturaProposta": "2026-11-09T14:00:00",
+    "dataEncerramentoProposta": "2027-11-09T18:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-09T12:25:40",
+    "dataAtualizacao": "2026-11-09T12:25:40",
+    "dataAtualizacaoGlobal": "2026-11-09T12:25:43",
+    "usuarioNome": "Compras.gov.br"
+}

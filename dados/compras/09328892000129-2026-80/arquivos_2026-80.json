@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/09328892000129/compras/2026/80/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/09328892000129/compras/2026/80/arquivos/1",
+        "cnpj": "09328892000129",
+        "anoCompra": 2026,
+        "sequencialCompra": 80,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-16T08:37:51",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_PREGAO_OXIGENIO",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/47173729000123/compras/2026/22/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/47173729000123/compras/2026/22/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-14T12:10:31",
+        "cnpj": "47173729000123",
+        "anoCompra": 2026,
+        "sequencialCompra": 22,
+        "sequencialDocumento": 1,
+        "titulo": "aviso_de_contratacao_direta_lei_14-133_ESP_08_04_26 -Extintores.pdf",
+        "tipoDocumentoNome": "Aviso de Contratação Direta",
+        "tipoDocumentoId": 1,
+        "tipoDocumentoDescricao": "Aviso de Contratação Direta"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/47173729000123/compras/2026/22/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/47173729000123/compras/2026/22/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-14T12:10:32",
+        "cnpj": "47173729000123",
+        "anoCompra": 2026,
+        "sequencialCompra": 22,
+        "sequencialDocumento": 2,
+        "titulo": "ATO QUE AUTORIZA A CONTRATACAO.pdf",
+        "tipoDocumentoNome": "Ato que autoriza a Contratação Direta",
+        "tipoDocumentoId": 20,
+        "tipoDocumentoDescricao": "Ato que autoriza a Contratação Direta"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/47173729000123/compras/2026/22/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/47173729000123/compras/2026/22/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-14T12:10:33",
+        "cnpj": "47173729000123",
+        "anoCompra": 2026,
+        "sequencialCompra": 22,
+        "sequencialDocumento": 3,
+        "titulo": "7/2026.pdf",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoId": 7,
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/47173729000123/compras/2026/22/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/47173729000123/compras/2026/22/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-14T12:17:33",
+        "cnpj": "47173729000123",
+        "anoCompra": 2026,
+        "sequencialCompra": 22,
+        "sequencialDocumento": 4,
+        "titulo": "20/2026.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoId": 4,
+        "tipoDocumentoDescricao": "Termo de Referência"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/47173729000123/compras/2026/22/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/47173729000123/compras/2026/22/arquivos/5",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-14T12:24:33",
+        "cnpj": "47173729000123",
+        "anoCompra": 2026,
+        "sequencialCompra": 22,
+        "sequencialDocumento": 5,
+        "titulo": "31/2026.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]

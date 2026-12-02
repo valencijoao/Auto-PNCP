@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 730044.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "34870576000121-1-000091/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92530605003172026",
+    "linkProcessoEletronico": "https://sei.tjap.jus.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=188233&infra_sistema=100000100&infra_unidade_atual=110000386&infra_hash=4fd09478467eccdd89340214f685f2ca164e06fdb5d8a04964950ba23280efb6",
+    "anoCompra": 2026,
+    "sequencialCompra": 91,
+    "numeroCompra": "317",
+    "processo": "0015637-72.2025.8.03.0901",
+    "orgaoEntidade": {
+        "cnpj": "34870576000121",
+        "razaoSocial": "TRIBUNAL DE JUSTICA DO ESTADO DO AMAPA",
+        "poderId": "J",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Amapá",
+        "ufSigla": "AP",
+        "municipioNome": "Macapá",
+        "nomeUnidade": "TRIBUNAL DE JUSTIÇA DO ESTADO DO AMAPÁ",
+        "codigoUnidade": "925306",
+        "codigoIbge": "1600303"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de 02 (duas) unidades de veículos automotores tipo VAN, com capacidade mínima para 15 ocupantes (14 passageiros + 01 motorista), destinadas ao Juizado da Infância e Juventude –\nÁrea de Políticas Públicas e Execução de Medidas Socioeducativas da Comarca de Macapá/AP",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-19T13:22:27"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-19T13:22:27",
+    "dataAberturaProposta": "2026-10-27T14:30:00",
+    "dataEncerramentoProposta": "2026-11-13T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-19T13:22:27",
+    "dataAtualizacao": "2026-10-27T14:15:19",
+    "dataAtualizacaoGlobal": "2026-10-27T14:15:19",
+    "usuarioNome": "Compras.gov.br"
+}

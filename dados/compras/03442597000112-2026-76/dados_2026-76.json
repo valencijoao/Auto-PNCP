@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 259249.88,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "03442597000112-1-000076/2026",
+    "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]lbO952TbF2ZwyfMvW9Co71wPBveucqB4oFuDuZwza4JEIyK7abOImj4dOXlCCxE77nWy7N2gG5vbg5gAn2gPNfkIlzlUDneLn5YRRjMvYB0=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 76,
+    "numeroCompra": "022",
+    "processo": "00004907/2026",
+    "orgaoEntidade": {
+        "cnpj": "03442597000112",
+        "poderId": "N",
+        "razaoSocial": "MUNICIPIO DE MARACAJU",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Mato Grosso do Sul",
+        "ufSigla": "MS",
+        "municipioNome": "Maracaju",
+        "codigoIbge": "5005400",
+        "codigoUnidade": "989107",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE MARACAJU - MS"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de materiais e reagentes laboratoriais destinados ao Laboratório Central, para atender a demanda da Secretaria Municipal de Saúde.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-16T10:09:32"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-16T10:09:31",
+    "dataAberturaProposta": "2026-10-19T08:00:00",
+    "dataEncerramentoProposta": "2026-10-29T08:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-16T10:09:31",
+    "dataAtualizacao": "2026-10-16T10:09:31",
+    "dataAtualizacaoGlobal": "2026-10-16T10:09:31",
+    "usuarioNome": "BLL Compras"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 37409.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "47173729000123-1-000022/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=41010106000232026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=126056017",
+    "anoCompra": 2026,
+    "sequencialCompra": 22,
+    "numeroCompra": "23",
+    "processo": "016.00004064/2026-21",
+    "orgaoEntidade": {
+        "cnpj": "47173729000123",
+        "razaoSocial": "SECRETARIA DE ESPORTES",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "410101",
+        "nomeUnidade": "ESP-GABINETE DO SECRETARIO SEC. ESPORTES",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "codigo": 19
+    },
+    "objetoCompra": "Contratação de empresa especializada na prestação de serviços de manutenção em extintores de incêndio de\nsegundo e terceiro nível e manutenção em mangueiras de incêndio, contemplando recarga, testes hidrostáticos, mão\nde obra, transporte, retirada e recolocação, pintura, substituição de peças e acessórios e demais serviços destinados\nao seu perfeito funcionamento, incluindo fornecimento de extintores e mangueiras reservas.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-14T12:10:31"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-14T12:10:31",
+    "dataAberturaProposta": "2026-08-17T09:00:00",
+    "dataEncerramentoProposta": "2026-08-20T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-14T12:10:31",
+    "dataAtualizacao": "2026-08-14T12:10:31",
+    "dataAtualizacaoGlobal": "2026-08-14T12:24:33",
+    "usuarioNome": "Compras.gov.br"
+}

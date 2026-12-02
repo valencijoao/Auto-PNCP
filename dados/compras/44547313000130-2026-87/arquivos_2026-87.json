@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44547313000130/compras/2026/87/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44547313000130/compras/2026/87/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-01T16:36:24",
+        "cnpj": "44547313000130",
+        "anoCompra": 2026,
+        "sequencialCompra": 87,
+        "sequencialDocumento": 1,
+        "titulo": "TR_3349_-_Licitacao_recarga_de_oxigenio_P.S._assin.pdf",
+        "tipoDocumentoId": 4,
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44547313000130/compras/2026/87/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44547313000130/compras/2026/87/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-01T16:36:31",
+        "cnpj": "44547313000130",
+        "anoCompra": 2026,
+        "sequencialCompra": 87,
+        "sequencialDocumento": 2,
+        "titulo": "EDITAL_-_PE_034-26_-_oxigenio.pdf.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44547313000130/compras/2026/87/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44547313000130/compras/2026/87/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-01T16:36:33",
+        "cnpj": "44547313000130",
+        "anoCompra": 2026,
+        "sequencialCompra": 87,
+        "sequencialDocumento": 3,
+        "titulo": "Parecer_049-2026_-_PL_058-2026_-_Pregao_Eletronico.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]

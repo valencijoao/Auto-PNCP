@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/55356653000108/compras/2026/248/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/55356653000108/compras/2026/248/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T14:19:49",
+        "cnpj": "55356653000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 248,
+        "sequencialDocumento": 1,
+        "titulo": "Edital_432026.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/55356653000108/compras/2026/248/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/55356653000108/compras/2026/248/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T14:20:44",
+        "cnpj": "55356653000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 248,
+        "sequencialDocumento": 2,
+        "titulo": "TR_ETP_PE43_2026_assinado_versaoImpressao.pdf",
+        "tipoDocumentoId": 4,
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/55356653000108/compras/2026/248/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/55356653000108/compras/2026/248/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T14:20:51",
+        "cnpj": "55356653000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 248,
+        "sequencialDocumento": 3,
+        "titulo": "licitacaoformulario_1.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/55356653000108/compras/2026/248/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/55356653000108/compras/2026/248/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T14:21:04",
+        "cnpj": "55356653000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 248,
+        "sequencialDocumento": 4,
+        "titulo": "Minuta_da_ata_1.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]

@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 162941.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "11800731000138-1-000194/2026",
+    "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]XcQ_FC9ZHxxVjRVnk5i5V8/ATy6byYmKEXSsvG/1eCPl0qqpCms8aEezdjbsoGeIp7t/kgo8hANpyxXQ7dxi0NQrCNb8zsjOGTXN7V62ZjA=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 194,
+    "numeroCompra": "PE 343",
+    "processo": "RSD-020116/006318/2026",
+    "orgaoEntidade": {
+        "cnpj": "11800731000138",
+        "razaoSocial": "FUNDO MUNICIPAL DE SAUDE/SUS DO MUNICIPIO DE RESENDE",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "codigoUnidade": "1405",
+        "nomeUnidade": "FUNDO MUNICIPAL DE SAÚDE DE RESENDE - SUS",
+        "ufSigla": "RJ",
+        "municipioNome": "Resende",
+        "codigoIbge": "3304201"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "RSD-020116/006318/2026 - REGISTRO DE PREÇOS PARA AQUISIÇÃO DE REAGENTES PARA ATENDER AS NECESSIDADES DO NÚCLEO DE HEMOTERAPIA DE RESENDE, ATRAVÉS DA SECRETARIA MUNICIPAL DE SAÚDE.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-09T13:21:08"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-09T13:21:08"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-09T13:21:08",
+    "dataAberturaProposta": "2026-09-10T08:00:00",
+    "dataEncerramentoProposta": "2026-09-22T12:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-09T13:21:08",
+    "dataAtualizacao": "2026-09-09T13:21:08",
+    "dataAtualizacaoGlobal": "2026-09-09T13:21:08",
+    "usuarioNome": "Bolsa Nacional De Compras - BNC"
+}

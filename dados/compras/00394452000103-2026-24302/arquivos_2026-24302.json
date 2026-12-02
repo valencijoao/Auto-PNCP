@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/24302/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/24302/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "00394452000103",
+        "anoCompra": 2026,
+        "sequencialCompra": 24302,
+        "dataPublicacaoPncp": "2026-11-12T04:00:31",
+        "sequencialDocumento": 1,
+        "titulo": "Edital_-_TIC_-_atualizado_assinado.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

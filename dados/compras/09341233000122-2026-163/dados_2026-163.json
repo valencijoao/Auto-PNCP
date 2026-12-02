@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 2584088.69,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "09341233000122-1-000163/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15435905001892026",
+    "linkProcessoEletronico": "https://sei.unipampa.edu.br/sei/modulos/pesquisa/md_pesq_processo_pesquisar.php?acao_externa=protocolo_pesquisar&acao_origem_externa=protocolo_pesquisar&id_orgao_acesso_externo=0",
+    "anoCompra": 2026,
+    "sequencialCompra": 163,
+    "numeroCompra": "189",
+    "processo": "23100.016515/2026-46",
+    "orgaoEntidade": {
+        "cnpj": "09341233000122",
+        "esferaId": "F",
+        "razaoSocial": "FUNDACAO UNIVERSIDADE FEDERAL DO PAMPA - UNIPAMPA",
+        "poderId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Sul",
+        "ufSigla": "RS",
+        "municipioNome": "Bagé",
+        "codigoUnidade": "154359",
+        "nomeUnidade": "FUNDACAO UNIVERSIDADE FEDERAL DO PAMPA",
+        "codigoIbge": "4301602"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Solução de Infraestrutura de Rede Local (LAN) - Switch e Transceiver, destinada à UNIPAMPA, Diretoria de Tecnologia da Informação e Comunicação - DTIC.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-13T04:00:05"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-13T04:00:05",
+    "dataAberturaProposta": "2026-11-13T08:00:00",
+    "dataEncerramentoProposta": "2026-11-27T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-13T04:00:05",
+    "dataAtualizacao": "2026-11-13T04:00:05",
+    "dataAtualizacaoGlobal": "2026-11-13T04:01:24",
+    "usuarioNome": "Compras.gov.br"
+}

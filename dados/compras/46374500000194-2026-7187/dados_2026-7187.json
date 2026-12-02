@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 544950.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46374500000194-1-007187/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09015705004202026",
+    "linkProcessoEletronico": "https://www.comprasnet.gov.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 7187,
+    "numeroCompra": "420",
+    "processo": "02400087828/2026-24",
+    "orgaoEntidade": {
+        "cnpj": "46374500000194",
+        "razaoSocial": "SECRETARIA DE ESTADO DA SAUDE",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "090157",
+        "nomeUnidade": "ESP-HOSP. REGIONAL SUL",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para o fornecimento ininterrupto de gases medicinais liquefeitos e comprimidos armazenados em cilindros - Oxigênio medicinal comprimido",
+    "informacaoComplementar": "Valor total da licitação: R$ 544.950,00 (quinhentos e quarenta e quatro mil novecentos e cinquenta reais) - (O LANCE INCIDIRÁ SOBRE O VALOR PARA 30 MESES)",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-31T11:01:40"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-31T11:01:40",
+    "dataAberturaProposta": "2026-09-02T09:00:00",
+    "dataEncerramentoProposta": "2026-09-18T15:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-31T11:01:40",
+    "dataAtualizacao": "2026-08-31T11:01:40",
+    "dataAtualizacaoGlobal": "2026-08-31T11:05:15",
+    "usuarioNome": "Compras.gov.br"
+}

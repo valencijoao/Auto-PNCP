@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "08334385000135-1-000060/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92577705000092026",
+    "linkProcessoEletronico": "https://transparencia.caern.com.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 60,
+    "numeroCompra": "9",
+    "processo": "03210353.000013/2026-85",
+    "orgaoEntidade": {
+        "cnpj": "08334385000135",
+        "razaoSocial": "COMPANHIA DE AGUAS E ESGOTOS DO RIO GRANDE DO NORTE",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Norte",
+        "codigoUnidade": "925777",
+        "nomeUnidade": "ERN - COMPANHIA DE ÁGUAS E ESGOTOS DO RN",
+        "ufSigla": "RN",
+        "municipioNome": "Natal",
+        "codigoIbge": "2408102"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;",
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "codigo": 113
+    },
+    "objetoCompra": "AQUISIÇÃO DE CONJUNTOS MOTOBOMBAS SUBMERSO PARA POÇOS. ",
+    "informacaoComplementar": "Caso haja alguma divergência na especificação do produto entre a relação de itens do sistema Compras.gov e a tabela de especificações do Termo de Referência, prevalecerá a do Termo de Referência anexo ao Edital.\n",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-07-28T09:36:12"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-07-28T09:36:12",
+    "dataAberturaProposta": "2026-08-13T08:00:00",
+    "dataEncerramentoProposta": "2026-08-26T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-07-28T09:36:12",
+    "dataAtualizacao": "2026-08-12T10:40:22",
+    "dataAtualizacaoGlobal": "2026-08-12T10:40:22",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,30 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18094870000132/compras/2026/73/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18094870000132/compras/2026/73/arquivos/1",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-17T10:18:53",
+        "cnpj": "18094870000132",
+        "anoCompra": 2026,
+        "sequencialCompra": 73,
+        "sequencialDocumento": 1,
+        "titulo": "Edital%20-%20Pregao%20Eletronico%20-%20modo%20disputa%20aberto%20-%20oxigenio.pdf",
+        "tipoDocumentoNome": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18094870000132/compras/2026/73/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18094870000132/compras/2026/73/arquivos/2",
+        "tipoDocumentoId": 3,
+        "tipoDocumentoDescricao": "Minuta do Contrato",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-17T10:18:57",
+        "cnpj": "18094870000132",
+        "anoCompra": 2026,
+        "sequencialCompra": 73,
+        "sequencialDocumento": 2,
+        "titulo": "MINUTA.pdf",
+        "tipoDocumentoNome": "Minuta do Contrato"
+    }
+]

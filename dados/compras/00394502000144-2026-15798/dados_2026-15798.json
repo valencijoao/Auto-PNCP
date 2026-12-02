@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 408900.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394502000144-1-015798/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=78331005000342026",
+    "linkProcessoEletronico": "https://pncp.gov.br/app/pca/00394502000144/2026/46",
+    "anoCompra": 2026,
+    "sequencialCompra": 15798,
+    "numeroCompra": "34",
+    "processo": "63034.002050/2026-00",
+    "orgaoEntidade": {
+        "cnpj": "00394502000144",
+        "poderId": "E",
+        "esferaId": "F",
+        "razaoSocial": "COMANDO DA MARINHA"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Alagoas",
+        "ufSigla": "AL",
+        "municipioNome": "Maceió",
+        "nomeUnidade": "CAPITANIA DOS PORTOS DO ESTADO DA ALAGOAS",
+        "codigoUnidade": "783310",
+        "codigoIbge": "2704302"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de viatura tipo VAN. ",
+    "informacaoComplementar": "De acordo com autos do processo.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-10T06:30:16"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-10T06:30:16",
+    "dataAberturaProposta": "2026-11-10T09:00:00",
+    "dataEncerramentoProposta": "2026-11-24T08:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-10T06:30:16",
+    "dataAtualizacao": "2026-11-10T06:30:16",
+    "dataAtualizacaoGlobal": "2026-11-10T06:31:03",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "33781055000135-1-001863/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=25445005000482026",
+    "linkProcessoEletronico": "https://sei.fiocruz.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=6636965&infra_sistema=100000100&infra_unidade_atual=110000825&infra_hash=07568f7e11f821936c9985084076e1185252be160615957511cb466b2429a021",
+    "anoCompra": 2026,
+    "sequencialCompra": 1863,
+    "numeroCompra": "48",
+    "processo": "25388.000853/2026-12",
+    "orgaoEntidade": {
+        "cnpj": "33781055000135",
+        "razaoSocial": "FUNDACAO OSWALDO CRUZ",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "codigoUnidade": "254450",
+        "codigoIbge": "3304557",
+        "nomeUnidade": "ESCOLA NAC. DE SAÚDE PÚBLICA SÉRGIO AROUCA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de gases especiais, laboratoriais e medicinais, com cessão de cilindros em comodato, conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.\n",
+    "informacaoComplementar": "A especificação completa dos itens, incluindo condições, quantidades e exigências, consta do Edital e seus anexos, em especial no Termo de Referência.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-29T04:00:39"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-29T04:00:37",
+    "dataAberturaProposta": "2026-10-29T09:00:00",
+    "dataEncerramentoProposta": "2026-11-12T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-29T04:00:37",
+    "dataAtualizacao": "2026-10-29T04:00:37",
+    "dataAtualizacaoGlobal": "2026-10-29T04:01:33",
+    "usuarioNome": "Compras.gov.br"
+}

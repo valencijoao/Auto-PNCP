@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "46377800000127-1-003526/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=18019505001002026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=116234452&infra_sistema=100000100&infra_unidade_atual=110030643&infra_hash=f0882dcd122a4f781081262b8b72953744e1bad4a04288a57252786d8ff633b5",
+    "anoCompra": 2026,
+    "sequencialCompra": 3526,
+    "numeroCompra": "100",
+    "processo": "057.00094674/2026-31",
+    "orgaoEntidade": {
+        "cnpj": "46377800000127",
+        "razaoSocial": "SAO PAULO SECRETARIA DA SEGURANCA PUBLICA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "180195",
+        "nomeUnidade": "ESP-CENTRO DE MOTOMECANIZACAO - CMM",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": ": Sistema de registro de preços para contratação futura de 600 viaturas, SUV, para as modalidades de policiamento de Força Tática, Comandante de Batalhão, Comando de Força Patrulha e Policiamento de Choque BAEP. ",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-19T15:16:26"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-19T15:16:26",
+    "dataAberturaProposta": "2026-08-25T08:00:00",
+    "dataEncerramentoProposta": "2026-09-08T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-19T15:16:26",
+    "dataAtualizacao": "2026-08-24T07:55:46",
+    "dataAtualizacaoGlobal": "2026-08-24T07:55:46",
+    "usuarioNome": "Compras.gov.br"
+}

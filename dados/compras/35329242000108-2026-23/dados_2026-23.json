@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 139311.37,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "35329242000108-1-000023/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92711305000012026",
+    "linkProcessoEletronico": "https://sei.pe.gov.br/sei/modulos/pesquisa/md_pesq_processo_pesquisar.php?acao_externa=protocolo_pesquisar&acao_origem_externa=protocolo_pesquisar&id_orgao_acesso_externo=0",
+    "anoCompra": 2026,
+    "sequencialCompra": 23,
+    "numeroCompra": "1",
+    "processo": "0017.2026.CPL.PE.0002.PGEPE",
+    "orgaoEntidade": {
+        "cnpj": "35329242000108",
+        "razaoSocial": "PROCURADORIA GERAL DO ESTADO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pernambuco",
+        "ufSigla": "PE",
+        "municipioNome": "Recife",
+        "codigoUnidade": "927113",
+        "nomeUnidade": "EPE-PROCURADORIA GERAL ESTADO DE PERNAMBUCO",
+        "codigoIbge": "2611606"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa de engenharia para fornecimento de grupo gerador com potência mínima de 40 kVA, com serviço de instalação, para atendimento ao data center da Procuradoria Geral do Estado de Pernambuco (PGE/PE), localizado à Rua Siqueira Campos nº 368 – Bairro Santo Antônio – Recife/PE.",
+    "informacaoComplementar": "Fornecimento de bem com instalação que exige qualificação técnica de profissional Engenheiro Eletricista registrado no CREA.(subitem 8.2.1 do Termo de Referência)",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-05T14:48:59"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-05T14:48:59",
+    "dataAberturaProposta": "2026-10-06T10:00:00",
+    "dataEncerramentoProposta": "2026-11-05T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-05T14:48:59",
+    "dataAtualizacao": "2026-10-05T14:48:59",
+    "dataAtualizacaoGlobal": "2026-10-05T14:50:01",
+    "usuarioNome": "Compras.gov.br"
+}

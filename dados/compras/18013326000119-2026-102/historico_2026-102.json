@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-04T08:38:54",
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação",
+        "compraOrgaoCnpj": "18013326000119",
+        "compraAno": 2026,
+        "compraSequencial": 102,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-04T08:38:54",
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "PREGAO_ELETRONICO_432026__VEICULOS_EDUCACAO.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "compraOrgaoCnpj": "18013326000119",
+        "compraAno": 2026,
+        "compraSequencial": 102,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

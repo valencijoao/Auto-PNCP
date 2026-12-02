@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 166540.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00038166000105-1-000728/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=17908705006792026",
+    "linkProcessoEletronico": "https://www.gov.br/compras/pt-br",
+    "anoCompra": 2026,
+    "sequencialCompra": 728,
+    "numeroCompra": "679",
+    "processo": "304825",
+    "orgaoEntidade": {
+        "cnpj": "00038166000105",
+        "razaoSocial": "BANCO CENTRAL DO BRASIL",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoUnidade": "179087",
+        "codigoIbge": "5300108",
+        "nomeUnidade": "BANCO CENTRAL DO BRASIL - BRASÍLIA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para prestação de serviços de tradução juramentada, para atender às demandas das unidades do Banco Central, e cumprimento legal em tratar a documentação no idioma português.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-03T06:54:06"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-03T06:54:05",
+    "dataAberturaProposta": "2026-11-03T08:00:00",
+    "dataEncerramentoProposta": "2026-11-17T14:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-03T06:54:05",
+    "dataAtualizacao": "2026-11-03T06:54:05",
+    "dataAtualizacaoGlobal": "2026-11-03T06:55:24",
+    "usuarioNome": "Compras.gov.br"
+}

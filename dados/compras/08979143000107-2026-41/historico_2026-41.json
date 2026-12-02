@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-15T08:54:22",
+        "usuarioNome": "Licitanet Licitações Eletrônicas LTDA",
+        "categoriaLogManutencaoNome": "Contratação",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "08979143000107",
+        "compraAno": 2026,
+        "compraSequencial": 41,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-15T08:54:22",
+        "usuarioNome": "Licitanet Licitações Eletrônicas LTDA",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "201457_editais_1789472914.zip",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "08979143000107",
+        "compraAno": 2026,
+        "compraSequencial": 41,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

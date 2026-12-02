@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46068425000133-1-002102/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45016106024332026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 2102,
+    "numeroCompra": "2433",
+    "processo": "01-P-25655/2026 (d)",
+    "orgaoEntidade": {
+        "cnpj": "46068425000133",
+        "razaoSocial": "UNIVERSIDADE ESTADUAL DE CAMPINAS",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Campinas",
+        "codigoUnidade": "450161",
+        "nomeUnidade": "ESP-UNIVERSIDADE ESTADUAL DE CAMPINAS",
+        "codigoIbge": "3509502"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "codigo": 19
+    },
+    "objetoCompra": "AQUISIÇÃO DE INVERSOR FREQUENCIA e VARIADOR DE VOLTAGEM ",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-15T11:26:34"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-15T11:26:33",
+    "dataAberturaProposta": "2026-10-16T08:00:00",
+    "dataEncerramentoProposta": "2026-10-22T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-15T11:26:33",
+    "dataAtualizacao": "2026-10-15T11:26:33",
+    "dataAtualizacaoGlobal": "2026-10-15T11:27:35",
+    "usuarioNome": "Compras.gov.br"
+}

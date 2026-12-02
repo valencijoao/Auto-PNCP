@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "18348722000105-1-000046/2026",
+    "linkSistemaOrigem": "",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 46,
+    "numeroCompra": "39 Pregão eletrônico nº 9",
+    "processo": "39",
+    "orgaoEntidade": {
+        "cnpj": "18348722000105",
+        "razaoSocial": "MUNICIPIO DE CORONEL MURTA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "codigoUnidade": "002",
+        "nomeUnidade": "Departamento de Infra-Estrutura",
+        "ufSigla": "MG",
+        "municipioNome": "Coronel Murta",
+        "codigoIbge": "3119500"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": "",
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE OXIGÊNIO MEDICINAL, INDUSTRIAL, ACETILENO, ÓXIDO NITROSO E VACUÔMETRO PARA A MANUTENÇÃO DOS SERVIÇOS DE SAÚDE NO MUNICÍPIO DE CORONEL MURTA/MG.",
+    "informacaoComplementar": "",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-18T16:11:47"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-18T16:11:47"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-18T16:11:47",
+    "dataAberturaProposta": "2026-09-03T08:00:00",
+    "dataEncerramentoProposta": "2026-09-03T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-18T16:11:47",
+    "dataAtualizacao": "2026-08-18T16:11:47",
+    "dataAtualizacaoGlobal": "2026-08-18T16:11:47",
+    "usuarioNome": "CONCEITO TECNOLOGIA E ASSESSORIA LTDA"
+}

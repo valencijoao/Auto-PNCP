@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18366966000102/compras/2026/9/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18366966000102/compras/2026/9/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "18366966000102",
+        "anoCompra": 2026,
+        "sequencialCompra": 9,
+        "dataPublicacaoPncp": "2026-10-13T15:43:36",
+        "sequencialDocumento": 1,
+        "titulo": "0._Edital_de_licitao_publica_005.2026_assinado",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

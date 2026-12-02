@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "18239038000187-1-000052/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45977605000122026",
+    "linkProcessoEletronico": "https://prefeitura.pbh.gov.br/transparencia/licitacoes",
+    "anoCompra": 2026,
+    "sequencialCompra": 52,
+    "numeroCompra": "12",
+    "processo": "3100724071202685",
+    "orgaoEntidade": {
+        "cnpj": "18239038000187",
+        "razaoSocial": "EMPRESA DE INFORMATICA E INFORMACAO DO MUN.BHTE S/",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Belo Horizonte",
+        "nomeUnidade": "CMG-EMPRESA DE INFORMATICA E INFORMAÇÃO",
+        "codigoIbge": "3106200",
+        "codigoUnidade": "459776"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Promover registro de preços, pelo prazo de 12 (doze) meses, prorrogável por igual período, para aquisição de solução de evolução semafórica, conforme definições e especificações contidas no termo de referência e anexos do edital. ",
+    "informacaoComplementar": "O edital e seus anexos também estão disponíveis no site www.pbh.gov.br. Alerta-se aos licitantes que as especificações técnicas dos itens constantes no cadastro do sistema COMPRAS.GOV.BR são meramente aproximadas em relação às previstas no edital, devendo prevalecer, para todos os fins, a descrição constante do Anexo I do edital – Termo de Referência.  ",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-02T17:34:51"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-02T17:34:50",
+    "dataAberturaProposta": "2026-11-11T08:00:00",
+    "dataEncerramentoProposta": "2026-11-27T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-02T17:34:50",
+    "dataAtualizacao": "2026-11-10T19:46:24",
+    "dataAtualizacaoGlobal": "2026-11-10T19:46:24",
+    "usuarioNome": "Compras.gov.br"
+}

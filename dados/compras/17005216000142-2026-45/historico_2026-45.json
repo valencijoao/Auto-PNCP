@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-30T16:06:31",
+        "tipoLogManutencaoNome": "Inclusão",
+        "documentoSequencial": null,
+        "documentoTitulo": null,
+        "documentoTipo": null,
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "itemNumero": null,
+        "categoriaLogManutencaoNome": "Contratação",
+        "compraOrgaoCnpj": "17005216000142",
+        "compraAno": 2026,
+        "compraSequencial": 45,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-30T16:06:32",
+        "tipoLogManutencaoNome": "Inclusão",
+        "documentoSequencial": 1,
+        "documentoTitulo": "09__EDITAL_PE_372026__VEICULO_ESCOLAR_TIPO_VAN_ONIBUS.pdf",
+        "documentoTipo": "Edital",
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "itemNumero": null,
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "compraOrgaoCnpj": "17005216000142",
+        "compraAno": 2026,
+        "compraSequencial": 45,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

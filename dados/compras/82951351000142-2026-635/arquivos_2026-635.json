@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/635/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/635/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-01T11:00:37",
+        "cnpj": "82951351000142",
+        "anoCompra": 2026,
+        "sequencialCompra": 635,
+        "sequencialDocumento": 1,
+        "titulo": "Edital 0670 2026 e TR assinado.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/635/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/635/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-01T11:00:39",
+        "cnpj": "82951351000142",
+        "anoCompra": 2026,
+        "sequencialCompra": 635,
+        "sequencialDocumento": 2,
+        "titulo": "TR.pdf",
+        "tipoDocumentoId": 4,
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/635/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/635/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-01T11:00:42",
+        "cnpj": "82951351000142",
+        "anoCompra": 2026,
+        "sequencialCompra": 635,
+        "sequencialDocumento": 3,
+        "titulo": "ETP.pdf",
+        "tipoDocumentoId": 7,
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/635/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/635/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-01T11:00:43",
+        "cnpj": "82951351000142",
+        "anoCompra": 2026,
+        "sequencialCompra": 635,
+        "sequencialDocumento": 4,
+        "titulo": "MINUTA CT.pdf",
+        "tipoDocumentoId": 3,
+        "tipoDocumentoNome": "Minuta do Contrato",
+        "tipoDocumentoDescricao": "Minuta do Contrato"
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 78271885.4,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00399857000126-1-000425/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=19501505000302026",
+    "linkProcessoEletronico": "https://ecodevasf.codevasf.gov.br/?a=processoEletronico&f=folhear&idprocesso=166939",
+    "anoCompra": 2026,
+    "sequencialCompra": 425,
+    "numeroCompra": "30",
+    "processo": "59580.000723/2026-15-e",
+    "orgaoEntidade": {
+        "cnpj": "00399857000126",
+        "razaoSocial": "COMPANHIA DE DESENV. DO VALE DO SAO FRANCISCO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Maranhão",
+        "ufSigla": "MA",
+        "municipioNome": "São Luís",
+        "nomeUnidade": "CIA DE DESENV.DOS VALES DO S.FRANC.E PARNAIBA",
+        "codigoUnidade": "195015",
+        "codigoIbge": "2111300"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;",
+        "codigo": 113
+    },
+    "objetoCompra": "Fornecimento, por Sistema de Registro de Preços – SRP, de caminhões especializados destinados ao atendimento de municípios e entidades sem fins econômicos localizados na área de atuação da 8ª Superintendência Regional da Codevasf, no estado do Maranhão, distribuídos em 06 (seis) itens.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-29T12:10:52"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-29T12:10:50",
+    "dataAberturaProposta": "2026-11-03T08:00:00",
+    "dataEncerramentoProposta": "2026-11-13T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-29T12:10:50",
+    "dataAtualizacao": "2026-10-29T12:10:50",
+    "dataAtualizacaoGlobal": "2026-10-29T12:11:57",
+    "usuarioNome": "Compras.gov.br"
+}

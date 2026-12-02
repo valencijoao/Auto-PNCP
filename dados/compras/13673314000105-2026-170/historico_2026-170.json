@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-20T15:24:51",
+        "usuarioNome": "Instituto Municipal de Administração Pública - IMAP",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação",
+        "compraAno": 2026,
+        "compraOrgaoCnpj": "13673314000105",
+        "compraSequencial": 170,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-20T15:24:51",
+        "usuarioNome": "Instituto Municipal de Administração Pública - IMAP",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "EDITAL PE 18 - 2026.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "compraAno": 2026,
+        "compraOrgaoCnpj": "13673314000105",
+        "compraSequencial": 170,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

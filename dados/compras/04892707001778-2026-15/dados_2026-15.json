@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 442450.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "04892707001778-1-000015/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=39302505000132026",
+    "linkProcessoEletronico": "https://sei.dnit.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=23112151",
+    "anoCompra": 2026,
+    "sequencialCompra": 15,
+    "numeroCompra": "13",
+    "processo": "50608.000845/2025-09",
+    "orgaoEntidade": {
+        "cnpj": "04892707001778",
+        "esferaId": "F",
+        "razaoSocial": "DNIT-DEPARTAMENTO NACIONAL DE INFRAEST DE TRANSPORTES",
+        "poderId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoIbge": "3550308",
+        "codigoUnidade": "393025",
+        "nomeUnidade": "SUPERINTENDÊNCIA REGIONAL DO DNIT - SP"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Aquisição de veículo automotor tipo van zero quilômetro, com capacidade mínima de 17 (dezessete) e máxima de 20 (vinte) passageiros (excluído o motorista), dotado de tecnologia embarcada, central multimídia com tela digital, conectividade com dispositivos móveis, sistemas eletrônicos de segurança e auxílio à condução, na cor branca, destinado ao transporte de pessoal da Superintendência Regional do DNIT no Estado de São Paulo. A aquisição prevê a utilização da estratégia de entrega de veículos oficiais usados como pagamento parcial, utilizando viaturas integrantes da frota do DNIT-SP como parte do valor da nova aquisição, visando à redução do desembolso direto de recursos orçamentários, conforme condições e exigências estabelecidas neste Edital e seus anexos.",
+    "informacaoComplementar": "Os interessados poderão acessar o Edital e demais documentos no site eletrônico do DNIT, realizando a busca pelo número 0326/2026-08 do Edital, no campo de pesquisa.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-31T04:00:07"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-08-31T04:00:06",
+    "dataAberturaProposta": "2026-09-15T08:00:00",
+    "dataEncerramentoProposta": "2026-10-05T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-31T04:00:06",
+    "dataAtualizacao": "2026-09-15T04:04:08",
+    "dataAtualizacaoGlobal": "2026-09-15T04:04:08",
+    "usuarioNome": "Compras.gov.br"
+}

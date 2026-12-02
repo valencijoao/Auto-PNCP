@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 750951.99,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "25769548000121-1-000169/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92628705001322026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 169,
+    "numeroCompra": "132",
+    "processo": "422/2026",
+    "orgaoEntidade": {
+        "cnpj": "25769548000121",
+        "razaoSocial": "DEPARTAMENTO MUNICIPAL DE AGUA E ESGOTO",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "codigoUnidade": "926287",
+        "nomeUnidade": "DEPARTAMENTO MUN.DE ÁGUA ESGOTO DE UBERLÂNDIA",
+        "ufSigla": "MG",
+        "municipioNome": "Uberlândia",
+        "codigoIbge": "3170206"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa para aquisição de inversores e soft starter, em atendimento à Diretoria-Geral Adjunta, conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.\n",
+    "informacaoComplementar": "PREVALÊNCIA DO TERMO DE REFERÊNCIA: A descrição detalhada do objeto consta no Termo de Referência (Anexo 02) que deve ser analisada cuidadosamente pelas participantes da licitação, sendo que, em caso de divergência, com a especificação divulgada pelo site\nhttps://www.gov.br/compras/pt-br, prevalecerá a descrição do Termo de Referência para efetivação da contratação.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-25T14:56:45"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-25T14:56:45",
+    "dataAberturaProposta": "2026-08-26T08:00:00",
+    "dataEncerramentoProposta": "2026-09-15T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-25T14:56:45",
+    "dataAtualizacao": "2026-08-25T14:56:45",
+    "dataAtualizacaoGlobal": "2026-08-25T14:57:53",
+    "usuarioNome": "Compras.gov.br"
+}

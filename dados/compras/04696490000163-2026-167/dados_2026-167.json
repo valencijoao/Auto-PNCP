@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 85928130.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "04696490000163-1-000167/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92537305003002026",
+    "linkProcessoEletronico": "https://rondonia.ro.gov.br/supel/",
+    "anoCompra": 2026,
+    "sequencialCompra": 167,
+    "numeroCompra": "300",
+    "processo": "0025.002609/2025-00",
+    "orgaoEntidade": {
+        "cnpj": "04696490000163",
+        "razaoSocial": "SUP. EST. DE LICITACAO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rondônia",
+        "ufSigla": "RO",
+        "municipioNome": "Porto Velho",
+        "nomeUnidade": "SUPERINTEND.ESTAD.DE COMPRAS E LICITAÇÕES-RO",
+        "codigoIbge": "1100205",
+        "codigoUnidade": "925373"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preços para Aquisição de Implementos e Equipamentos Agrícolas, conforme condições, quantidades e exigências estabelecidas nesta solicitação de compras.",
+    "informacaoComplementar": "A contratação visa à aquisição de implementos e equipamentos agrícolas destinados ao fortalecimento das atividades agropecuárias em Rondônia, contemplando equipamentos para preparo do solo, plantio, colheita, transporte e secagem de café. Os bens serão distribuídos aos municípios e beneficiários contemplados pela SEAGRI, ampliando a capacidade produtiva, modernizando as atividades rurais e promovendo melhores condições de trabalho, produtividade e desenvolvimento econômico no setor agropecuário estadual.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-12T16:12:53"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-12T16:12:53",
+    "dataAberturaProposta": "2026-11-16T08:00:00",
+    "dataEncerramentoProposta": "2026-11-30T09:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-12T16:12:53",
+    "dataAtualizacao": "2026-11-12T16:12:53",
+    "dataAtualizacaoGlobal": "2026-11-12T16:14:05",
+    "usuarioNome": "Compras.gov.br"
+}

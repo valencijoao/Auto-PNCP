@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08361788000173/compras/2026/21/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08361788000173/compras/2026/21/arquivos/1",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-07-08T10:04:19",
+        "cnpj": "08361788000173",
+        "anoCompra": 2026,
+        "sequencialCompra": 21,
+        "sequencialDocumento": 1,
+        "titulo": "Edital",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08361788000173/compras/2026/21/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08361788000173/compras/2026/21/arquivos/2",
+        "tipoDocumentoId": 4,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-07-08T10:04:22",
+        "cnpj": "08361788000173",
+        "anoCompra": 2026,
+        "sequencialCompra": 21,
+        "sequencialDocumento": 2,
+        "titulo": "Termo de Referencia",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08361788000173/compras/2026/21/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08361788000173/compras/2026/21/arquivos/3",
+        "tipoDocumentoId": 7,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-07-08T10:04:26",
+        "cnpj": "08361788000173",
+        "anoCompra": 2026,
+        "sequencialCompra": 21,
+        "sequencialDocumento": 3,
+        "titulo": "Estudo Tecncico Preliminar",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08361788000173/compras/2026/21/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08361788000173/compras/2026/21/arquivos/4",
+        "tipoDocumentoId": 3,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-07-08T10:04:26",
+        "cnpj": "08361788000173",
+        "anoCompra": 2026,
+        "sequencialCompra": 21,
+        "sequencialDocumento": 4,
+        "titulo": "Texto de Contrato ou aditivo ao contrato",
+        "tipoDocumentoNome": "Minuta do Contrato",
+        "tipoDocumentoDescricao": "Minuta do Contrato"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08361788000173/compras/2026/21/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08361788000173/compras/2026/21/arquivos/5",
+        "tipoDocumentoId": 16,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-07-08T10:04:26",
+        "cnpj": "08361788000173",
+        "anoCompra": 2026,
+        "sequencialCompra": 21,
+        "sequencialDocumento": 5,
+        "titulo": "Orcamento estimado",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]

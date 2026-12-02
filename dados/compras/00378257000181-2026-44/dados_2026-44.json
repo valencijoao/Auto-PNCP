@@ -1,0 +1,81 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "00378257000181-1-000044/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15317305001252026",
+    "linkProcessoEletronico": "https://www.fnde.gov.br/sei/controlador_externo.php?acao=usuario_externo_logar&id_orgao_acesso_externo=0",
+    "anoCompra": 2026,
+    "sequencialCompra": 44,
+    "numeroCompra": "125",
+    "processo": "23034.002662/2025-99",
+    "orgaoEntidade": {
+        "cnpj": "00378257000181",
+        "poderId": "E",
+        "esferaId": "F",
+        "razaoSocial": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCACAO"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoIbge": "5300108",
+        "codigoUnidade": "153173",
+        "nomeUnidade": "FNDE-MEC-FUNDO NAC.DE DESENV.DA EDUACACAO/DF"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preços Nacional para futura e eventual aquisição de veículos institucionais, para fins educacionais, pelos Estados, pelo Distrito Federal e pelos Municípios, destinados ao acompanhamento e gestão de atividades pedagógicas.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-22T04:00:42"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-22T04:00:42"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-22T04:00:42"
+        },
+        {
+            "codigo": 6,
+            "nome": "Distrital",
+            "descricao": "Recurso orçamentário distrital disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-22T04:00:42"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-22T04:00:41",
+    "dataAberturaProposta": "2026-10-22T10:00:00",
+    "dataEncerramentoProposta": "2026-11-06T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-22T04:00:41",
+    "dataAtualizacao": "2026-10-22T04:00:41",
+    "dataAtualizacaoGlobal": "2026-10-22T04:02:05",
+    "usuarioNome": "Compras.gov.br"
+}

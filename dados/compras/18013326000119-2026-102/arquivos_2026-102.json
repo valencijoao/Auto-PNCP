@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18013326000119/compras/2026/102/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18013326000119/compras/2026/102/arquivos/1",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-04T08:38:54",
+        "cnpj": "18013326000119",
+        "anoCompra": 2026,
+        "sequencialCompra": 102,
+        "sequencialDocumento": 1,
+        "titulo": "PREGAO_ELETRONICO_432026__VEICULOS_EDUCACAO.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

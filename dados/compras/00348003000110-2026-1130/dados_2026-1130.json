@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "00348003000110-1-001130/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=13504005000112026",
+    "linkProcessoEletronico": "https://sei.sede.embrapa.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=15341807&infra_sistema=100000100&infra_unidade_atual=110001588&infra_hash=d7afdab442761f2a87b5897b3943627d84d2044ebcf61d030ce3d389c2547650",
+    "anoCompra": 2026,
+    "sequencialCompra": 1130,
+    "numeroCompra": "11",
+    "processo": "21182.001012/2026-88",
+    "orgaoEntidade": {
+        "cnpj": "00348003000110",
+        "razaoSocial": "EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoIbge": "5300108",
+        "codigoUnidade": "135040",
+        "nomeUnidade": "EMBRAPA HORTALICAS/BRASILIA/DF"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 113,
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;"
+    },
+    "objetoCompra": "Aquisição de 01 (um) veículo automotor novo (zero quilômetro), tipo Van para transporte de passageiros (capacidade mínima 20+1 lugares), para atender às necessidades operacionais e institucionais da Embrapa Hortaliças (UG 135040 / CNPH), acompanhado dos serviços de primeiro registro, emplacamento e licenciamento no Distrito Federal, aplicação de película térmica automotiva de proteção solar nos vidros e adesivo oficial de acordo com o Manual da Marca Embrapa.",
+    "informacaoComplementar": "Verificar Termo de Referência e seus anexos.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-01T09:59:04"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-01T09:59:03",
+    "dataAberturaProposta": "2026-10-02T08:00:00",
+    "dataEncerramentoProposta": "2026-10-15T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-01T09:59:03",
+    "dataAtualizacao": "2026-10-01T09:59:03",
+    "dataAtualizacaoGlobal": "2026-10-01T10:00:04",
+    "usuarioNome": "Compras.gov.br"
+}

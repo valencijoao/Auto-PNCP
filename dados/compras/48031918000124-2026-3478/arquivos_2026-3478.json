@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/48031918000124/compras/2026/3478/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/48031918000124/compras/2026/3478/arquivos/1",
+        "cnpj": "48031918000124",
+        "anoCompra": 2026,
+        "sequencialCompra": 3478,
+        "sequencialDocumento": 1,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-19T15:08:04",
+        "titulo": "Aviso-de-contratacao-direta-90021.26 completo.pdf",
+        "tipoDocumentoId": 1,
+        "tipoDocumentoNome": "Aviso de Contratação Direta",
+        "tipoDocumentoDescricao": "Aviso de Contratação Direta"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/48031918000124/compras/2026/3478/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/48031918000124/compras/2026/3478/arquivos/2",
+        "cnpj": "48031918000124",
+        "anoCompra": 2026,
+        "sequencialCompra": 3478,
+        "sequencialDocumento": 2,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-19T15:09:05",
+        "titulo": "Ato_autorizacao_Dispensa_assinado.pdf",
+        "tipoDocumentoId": 20,
+        "tipoDocumentoNome": "Ato que autoriza a Contratação Direta",
+        "tipoDocumentoDescricao": "Ato que autoriza a Contratação Direta"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/48031918000124/compras/2026/3478/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/48031918000124/compras/2026/3478/arquivos/3",
+        "cnpj": "48031918000124",
+        "anoCompra": 2026,
+        "sequencialCompra": 3478,
+        "sequencialDocumento": 3,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-19T15:09:05",
+        "titulo": "cotacao-resumido-88-2026.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/48031918000124/compras/2026/3478/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/48031918000124/compras/2026/3478/arquivos/4",
+        "cnpj": "48031918000124",
+        "anoCompra": 2026,
+        "sequencialCompra": 3478,
+        "sequencialDocumento": 4,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-19T15:09:05",
+        "titulo": "ETP102336_000020_2026.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/48031918000124/compras/2026/3478/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/48031918000124/compras/2026/3478/arquivos/5",
+        "cnpj": "48031918000124",
+        "anoCompra": 2026,
+        "sequencialCompra": 3478,
+        "sequencialDocumento": 5,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-19T15:09:07",
+        "titulo": "130/2026.pdf",
+        "tipoDocumentoId": 4,
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    }
+]

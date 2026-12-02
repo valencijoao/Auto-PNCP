@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 411394.7,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "57712473000139-1-000017/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92785605000072026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 17,
+    "numeroCompra": "7",
+    "processo": "15/2026",
+    "orgaoEntidade": {
+        "cnpj": "57712473000139",
+        "razaoSocial": "SERVICO AUTONOMO MUNICIPAL DE SAUDE-SAMS",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Ibitinga",
+        "codigoUnidade": "927856",
+        "nomeUnidade": "SERVICO AUTONOMO MUNICIPAL DE SAUDE IBITINGA",
+        "codigoIbge": "3519600"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de 1 (um) veículo, 0km, tipo passeio (5 lugares) e 1 (um) veículo automotor novo (zero quilômetro), tipo Van/Minibus, com capacidade mínima de 15 lugares (14 passageiros + 1 motorista), destinado ao transporte de pacientes, para atendimento das necessidades do Serviço Autônomo Municipal de Saúde – SAMS, conforme especificações contidas no Anexo I do Edital.",
+    "informacaoComplementar": "Em caso de discordância existente entre as especificações deste objeto descritas no Catálogo de Materiais – CATMAT do Compras Governamentais e as especificações constantes neste Edital, prevalecerão estas últimas.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-09T15:45:05"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-09T15:45:05"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-09T15:45:05",
+    "dataAberturaProposta": "2026-11-11T08:00:00",
+    "dataEncerramentoProposta": "2026-11-24T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-09T15:45:05",
+    "dataAtualizacao": "2026-11-09T15:45:05",
+    "dataAtualizacaoGlobal": "2026-11-09T15:46:06",
+    "usuarioNome": "Compras.gov.br"
+}

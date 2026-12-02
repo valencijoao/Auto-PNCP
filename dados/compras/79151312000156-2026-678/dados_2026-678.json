@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 115407.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "79151312000156-1-000678/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92676405002072026",
+    "linkProcessoEletronico": "https://www.eprotocolo.pr.gov.br",
+    "anoCompra": 2026,
+    "sequencialCompra": 678,
+    "numeroCompra": "207",
+    "processo": "25.923.576-6",
+    "orgaoEntidade": {
+        "cnpj": "79151312000156",
+        "razaoSocial": "UNIVERSIDADE ESTADUAL DE MARINGA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "926764",
+        "nomeUnidade": "UNIVERSIDADE ESTADUAL DE MARINGA - PR",
+        "ufSigla": "PR",
+        "municipioNome": "Maringá",
+        "codigoIbge": "4115200"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de POSTOS DE PAREDE PARA REDE DE GASES MEDICINAIS (entrega única) para atender a demanda do Hospital Universitário Regional de Maringá. Conforme descrição detalhada no Termo de Referência.",
+    "informacaoComplementar": "Conforme Edital de Pregão Eletrônico 207/2026-HUM e Termo de Referência.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-22T13:34:54"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-22T13:34:54",
+    "dataAberturaProposta": "2026-09-23T08:00:00",
+    "dataEncerramentoProposta": "2026-10-07T08:29:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-22T13:34:54",
+    "dataAtualizacao": "2026-09-22T13:34:54",
+    "dataAtualizacaoGlobal": "2026-09-22T13:35:55",
+    "usuarioNome": "Compras.gov.br"
+}

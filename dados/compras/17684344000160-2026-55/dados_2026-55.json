@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 87674790.06,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "17684344000160-1-000055/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45352805000052026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 55,
+    "numeroCompra": "5",
+    "processo": "2026/38960/000662",
+    "orgaoEntidade": {
+        "cnpj": "17684344000160",
+        "razaoSocial": "AGENCIA TOCANTINENSE  DE TRANSPORTES E OBRAS - AGETO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Tocantins",
+        "ufSigla": "TO",
+        "municipioNome": "Palmas",
+        "codigoUnidade": "453528",
+        "nomeUnidade": "AGÊNCIA TOCANTINENSE DE TRANSPORTES E OBRAS",
+        "codigoIbge": "1721000"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para execução dos serviços de sinalização rodoviária e dos dispositivos de segurança e contenção na malha viária do Estado do Tocantins",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-05T11:52:08"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-05T11:52:07",
+    "dataAberturaProposta": "2026-10-06T08:00:00",
+    "dataEncerramentoProposta": "2026-10-27T09:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-05T11:52:07",
+    "dataAtualizacao": "2026-10-05T11:52:07",
+    "dataAtualizacaoGlobal": "2026-10-05T11:53:18",
+    "usuarioNome": "Compras.gov.br"
+}

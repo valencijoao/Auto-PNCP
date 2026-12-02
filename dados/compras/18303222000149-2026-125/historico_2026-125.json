@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-05T10:47:52",
+        "compraOrgaoCnpj": "18303222000149",
+        "compraAno": 2026,
+        "compraSequencial": 125,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "documentoTitulo": null,
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-05T10:47:52",
+        "compraOrgaoCnpj": "18303222000149",
+        "compraAno": 2026,
+        "compraSequencial": 125,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "documentoTitulo": "edital__PL_0088_2026_PE_0036_2026__CONCENTRADORES_DE_OXIGENIO_114649.pdf",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

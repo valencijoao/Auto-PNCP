@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46068425000133/compras/2026/1923/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46068425000133/compras/2026/1923/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-14T15:56:39",
+        "cnpj": "46068425000133",
+        "anoCompra": 2026,
+        "sequencialCompra": 1923,
+        "sequencialDocumento": 1,
+        "titulo": "0. Edital PE DGA 2220-2026-assinado.pdf",
+        "tipoDocumentoId": 2
+    }
+]

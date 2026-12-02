@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01179647000195/compras/2026/341/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01179647000195/compras/2026/341/arquivos/1",
+        "titulo": "EDITAL",
+        "statusAtivo": true,
+        "cnpj": "01179647000195",
+        "anoCompra": 2026,
+        "sequencialCompra": 341,
+        "dataPublicacaoPncp": "2026-09-11T13:43:54",
+        "sequencialDocumento": 1,
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01179647000195/compras/2026/341/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01179647000195/compras/2026/341/arquivos/2",
+        "titulo": "EDITAL EM WORD",
+        "statusAtivo": true,
+        "cnpj": "01179647000195",
+        "anoCompra": 2026,
+        "sequencialCompra": 341,
+        "dataPublicacaoPncp": "2026-09-11T13:43:57",
+        "sequencialDocumento": 2,
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01179647000195/compras/2026/341/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01179647000195/compras/2026/341/arquivos/3",
+        "titulo": "PARECER JURIDICO INICIAL",
+        "statusAtivo": true,
+        "cnpj": "01179647000195",
+        "anoCompra": 2026,
+        "sequencialCompra": 341,
+        "dataPublicacaoPncp": "2026-09-11T13:44:08",
+        "sequencialDocumento": 3,
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01179647000195/compras/2026/341/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01179647000195/compras/2026/341/arquivos/4",
+        "titulo": "PARECER CONTROLADORIA INICIAL",
+        "statusAtivo": true,
+        "cnpj": "01179647000195",
+        "anoCompra": 2026,
+        "sequencialCompra": 341,
+        "dataPublicacaoPncp": "2026-09-11T13:44:25",
+        "sequencialDocumento": 4,
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01179647000195/compras/2026/341/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01179647000195/compras/2026/341/arquivos/5",
+        "titulo": "PUBLICACAO DO EDITAL",
+        "statusAtivo": true,
+        "cnpj": "01179647000195",
+        "anoCompra": 2026,
+        "sequencialCompra": 341,
+        "dataPublicacaoPncp": "2026-09-14T16:50:18",
+        "sequencialDocumento": 5,
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]

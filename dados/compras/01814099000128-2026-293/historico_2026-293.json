@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-11-06T16:00:05",
+        "categoriaLogManutencaoNome": "Contratação",
+        "usuarioNome": "Prodata Informática",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "01814099000128",
+        "compraAno": 2026,
+        "compraSequencial": 293,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-11-06T16:00:07",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "usuarioNome": "Prodata Informática",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Edital",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "01814099000128",
+        "compraAno": 2026,
+        "compraSequencial": 293,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

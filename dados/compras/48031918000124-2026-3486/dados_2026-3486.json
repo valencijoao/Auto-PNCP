@@ -1,0 +1,63 @@
+{
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "anoCompra": 2026,
+    "dataAberturaProposta": "2026-11-23T08:00:00",
+    "dataAtualizacao": "2026-11-19T17:23:04",
+    "dataAtualizacaoGlobal": "2026-11-19T17:24:05",
+    "dataEncerramentoProposta": "2026-12-04T09:00:00",
+    "dataInclusao": "2026-11-19T17:23:04",
+    "dataPublicacaoPncp": "2026-11-19T17:23:04",
+    "emendaParlamentar": null,
+    "existeResultado": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-19T17:23:05"
+        }
+    ],
+    "informacaoComplementar": null,
+    "justificativaPresencial": null,
+    "linkProcessoEletronico": "https://sistemas.unesp.br/sigad/pages/externo/comunicado-pe.xhtml?unidade=fmb",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=10231305002552026",
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "numeroCompra": "255",
+    "numeroControlePNCP": "48031918000124-1-003486/2026",
+    "objetoCompra": "Registro de Preços para Aquisição 01 (um) veículo automotor novo, zero quilômetro, tipo van, com capacidade mínima para 16 (dezesseis) ocupantes, sendo 15 (quinze) passageiros e 01 (um) motorista, pertencente ao grupo “S-2”, categoria “II”, conforme classificação da portaria dcti nº 01/2022, destinado ao atendimento das atividades administrativas e operacionais da faculdade de medicina de Botucatu – Unesp.",
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "orgaoEntidade": {
+        "cnpj": "48031918000124",
+        "esferaId": "E",
+        "poderId": "E",
+        "razaoSocial": "UNIVERSIDADE ESTADUAL PAULISTA JULIO DE MESQUITA FILHO"
+    },
+    "orgaoSubRogado": null,
+    "processo": "255/2026",
+    "sequencialCompra": 3486,
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "srp": true,
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "unidadeOrgao": {
+        "codigoIbge": "3507506",
+        "codigoUnidade": "102313",
+        "municipioNome": "Botucatu",
+        "nomeUnidade": "ESP-UNESP-FACULDADE MEDICINA-C. BOTUCATU",
+        "ufNome": "São Paulo",
+        "ufSigla": "SP"
+    },
+    "unidadeSubRogada": null,
+    "usuarioNome": "Compras.gov.br",
+    "valorTotalEstimado": 426427.0,
+    "valorTotalHomologado": null
+}

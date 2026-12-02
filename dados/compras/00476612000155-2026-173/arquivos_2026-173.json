@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00476612000155/compras/2026/173/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00476612000155/compras/2026/173/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-24T08:07:55",
+        "cnpj": "00476612000155",
+        "anoCompra": 2026,
+        "sequencialCompra": 173,
+        "sequencialDocumento": 1,
+        "titulo": "ORCAMENTO CILINDRO.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00476612000155/compras/2026/173/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00476612000155/compras/2026/173/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-24T08:08:11",
+        "cnpj": "00476612000155",
+        "anoCompra": 2026,
+        "sequencialCompra": 173,
+        "sequencialDocumento": 2,
+        "titulo": "EDITAL E ANEXOS.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00476612000155/compras/2026/173/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00476612000155/compras/2026/173/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-24T08:08:16",
+        "cnpj": "00476612000155",
+        "anoCompra": 2026,
+        "sequencialCompra": 173,
+        "sequencialDocumento": 3,
+        "titulo": "231.2026 - PARECER JURIDICO. PRELIMINAR. PREGAO 038.2026. CILINDROS DE GAS.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 562854.02,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "15465016000147-1-000044/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98980105000062026",
+    "linkProcessoEletronico": "https://comprasnet.gov.br/seguro/loginportal.asp",
+    "anoCompra": 2026,
+    "sequencialCompra": 44,
+    "numeroCompra": "6",
+    "processo": "115",
+    "orgaoEntidade": {
+        "cnpj": "15465016000147",
+        "razaoSocial": "MUNICIPIO DE BODOQUENA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Mato Grosso do Sul",
+        "codigoUnidade": "989801",
+        "nomeUnidade": "MMS-PREFEITURA MUNICIPAL DE BODOQUENA",
+        "ufSigla": "MS",
+        "municipioNome": "Bodoquena",
+        "codigoIbge": "5002159"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada no fornecimento veículos, visando atender as demandas da Secretaria Municipal de Obras e Infraestrutura do Município de Bodoquena-MS. Esta aquisição está vinculada à execução de ações de manutenção de estradas vicinais e vias públicas, em atendimento e observância à Proposta TransfereGov.: 024552/2025 e às diretrizes e metas estabelecidas pelo Programa 2317 (SUDECO).",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-07-24T10:47:53"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-07-24T10:47:53",
+    "dataAberturaProposta": "2026-09-10T08:00:00",
+    "dataEncerramentoProposta": "2026-09-23T08:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-07-24T10:47:53",
+    "dataAtualizacao": "2026-09-09T10:25:54",
+    "dataAtualizacaoGlobal": "2026-09-09T10:25:54",
+    "usuarioNome": "Compras.gov.br"
+}

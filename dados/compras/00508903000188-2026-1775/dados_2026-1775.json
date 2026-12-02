@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 4281000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00508903000188-1-001775/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09001905000302026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 1775,
+    "numeroCompra": "30",
+    "processo": "0001168-30.2026.4.04.8002",
+    "orgaoEntidade": {
+        "cnpj": "00508903000188",
+        "razaoSocial": "JUSTICA FEDERAL DE PRIMEIRA INSTANCIA",
+        "poderId": "J",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Santa Catarina",
+        "ufSigla": "SC",
+        "municipioNome": "Florianópolis",
+        "codigoUnidade": "090019",
+        "codigoIbge": "4205407",
+        "nomeUnidade": "JUSTICA FEDERAL DE 1A. INSTANCIA - SC"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "REGISTRO DE PREÇOS para aquisição de veículos oficiais para a frota da Seção Judiciária de Santa Catarina, sendo: ITEM 01 – 14 (quatorze) veículos do Grupo “B”, do tipo Sport Utility Vehicle – SUV; ITEM 02 – 02 (dois) veículos do Grupo “C”, do tipo Sport Utility Vehicle – SUV; e ITEM 03 – 01 (um) veículo do Grupo “E”, do tipo de transporte CARGA “FURGÃO”, conforme especificações técnicas e quantidades estimadas, constantes dos anexos I e II do edital.",
+    "informacaoComplementar": "Demais informações conforme Termo de Referência, anexo I do edital.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-15T04:00:14"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-15T04:00:13",
+    "dataAberturaProposta": "2026-11-03T08:00:00",
+    "dataEncerramentoProposta": "2026-11-25T14:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-15T04:00:13",
+    "dataAtualizacao": "2026-11-03T06:58:52",
+    "dataAtualizacaoGlobal": "2026-11-03T06:58:52",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "anoCompra": 2026,
+    "dataAberturaProposta": "2026-11-23T08:00:00",
+    "dataAtualizacao": "2026-11-23T04:00:05",
+    "dataAtualizacaoGlobal": "2026-11-23T04:15:17",
+    "dataEncerramentoProposta": "2026-12-03T10:00:00",
+    "dataInclusao": "2026-11-23T04:00:05",
+    "dataPublicacaoPncp": "2026-11-23T04:00:05",
+    "emendaParlamentar": null,
+    "existeResultado": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-23T04:00:05"
+        }
+    ],
+    "informacaoComplementar": null,
+    "justificativaPresencial": null,
+    "linkProcessoEletronico": "https://suap.ifms.edu.br/processo_eletronico/visualizar_processo/00c915c9-e8db-4aa4-b386-a65691fdcde1/",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15813205002192026",
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "numeroCompra": "219",
+    "numeroControlePNCP": "10673078000120-1-000120/2026",
+    "objetoCompra": "Aquisição de veículos do tipo van, destinados ao atendimento das necessidades de transporte institucional do Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso do Sul, visando apoiar atividades administrativas, acadêmicas e de extensão. A presente demanda visa suprir a necessidade de fortalecimento da infraestrutura logística de transporte de servidores, estudantes e colaboradores em atividades institucionais.",
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "orgaoEntidade": {
+        "cnpj": "10673078000120",
+        "esferaId": "F",
+        "poderId": "E",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE MATO GROSSO DO SUL"
+    },
+    "orgaoSubRogado": null,
+    "processo": "23347.001892.2026-98",
+    "sequencialCompra": 120,
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "srp": true,
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "unidadeOrgao": {
+        "codigoIbge": "5002704",
+        "codigoUnidade": "158132",
+        "municipioNome": "Campo Grande",
+        "nomeUnidade": "INST.FED.DE EDUC.,CIENC.E TEC DO MAT.G.DO SUL",
+        "ufNome": "Mato Grosso do Sul",
+        "ufSigla": "MS"
+    },
+    "unidadeSubRogada": null,
+    "usuarioNome": "Compras.gov.br",
+    "valorTotalEstimado": 6180900.74,
+    "valorTotalHomologado": null
+}

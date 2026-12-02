@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/45786159000111/compras/2026/380/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45786159000111/compras/2026/380/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "45786159000111",
+        "anoCompra": 2026,
+        "sequencialCompra": 380,
+        "dataPublicacaoPncp": "2026-11-06T09:01:25",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL__CONCENTRADOR_DE_OXIGENIO_E_BIPAP",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/45786159000111/compras/2026/380/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45786159000111/compras/2026/380/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "45786159000111",
+        "anoCompra": 2026,
+        "sequencialCompra": 380,
+        "dataPublicacaoPncp": "2026-11-12T10:23:51",
+        "sequencialDocumento": 2,
+        "titulo": "Esclarecimento_35820448021303",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/45786159000111/compras/2026/380/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45786159000111/compras/2026/380/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "45786159000111",
+        "anoCompra": 2026,
+        "sequencialCompra": 380,
+        "dataPublicacaoPncp": "2026-11-13T10:45:11",
+        "sequencialDocumento": 3,
+        "titulo": "ESCLARECIMENTO_VIVISOL__PE_412026",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/45786159000111/compras/2026/380/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45786159000111/compras/2026/380/arquivos/4",
+        "statusAtivo": true,
+        "cnpj": "45786159000111",
+        "anoCompra": 2026,
+        "sequencialCompra": 380,
+        "dataPublicacaoPncp": "2026-11-17T08:18:24",
+        "sequencialDocumento": 4,
+        "titulo": "Esclarecimento_35820448021303_Resposta_2",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/45786159000111/compras/2026/380/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/45786159000111/compras/2026/380/arquivos/5",
+        "statusAtivo": true,
+        "cnpj": "45786159000111",
+        "anoCompra": 2026,
+        "sequencialCompra": 380,
+        "dataPublicacaoPncp": "2026-11-17T12:11:27",
+        "sequencialDocumento": 5,
+        "titulo": "Impugnacao_00331788006230",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

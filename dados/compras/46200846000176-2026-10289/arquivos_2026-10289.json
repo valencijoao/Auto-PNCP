@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br:16773/pncp-api/v1/orgaos/46200846000176/compras/2026/10289/arquivos/2",
+        "url": "https://pncp.gov.br:16773/pncp-api/v1/orgaos/46200846000176/compras/2026/10289/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "46200846000176",
+        "anoCompra": 2026,
+        "sequencialCompra": 10289,
+        "dataPublicacaoPncp": "2026-10-27T08:36:26",
+        "sequencialDocumento": 2,
+        "titulo": "Pregao Eletronico 90064-2026 - Aquisicao de caminhoes cabine auxiliar - Edital - Retificado.zip",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

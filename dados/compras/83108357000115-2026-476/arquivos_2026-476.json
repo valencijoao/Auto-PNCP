@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83108357000115/compras/2026/476/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83108357000115/compras/2026/476/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-08T15:15:11",
+        "cnpj": "83108357000115",
+        "anoCompra": 2026,
+        "sequencialCompra": 476,
+        "sequencialDocumento": 1,
+        "titulo": "Capa-Licitacao",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83108357000115/compras/2026/476/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83108357000115/compras/2026/476/arquivos/2",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-08T15:15:37",
+        "cnpj": "83108357000115",
+        "anoCompra": 2026,
+        "sequencialCompra": 476,
+        "sequencialDocumento": 2,
+        "titulo": "ETP_Atualizado_Agosto26.pdf",
+        "tipoDocumentoId": 7
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83108357000115/compras/2026/476/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83108357000115/compras/2026/476/arquivos/3",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-08T15:16:02",
+        "cnpj": "83108357000115",
+        "anoCompra": 2026,
+        "sequencialCompra": 476,
+        "sequencialDocumento": 3,
+        "titulo": "TR_atualizado_agos26.pdf",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83108357000115/compras/2026/476/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83108357000115/compras/2026/476/arquivos/4",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-08T15:16:37",
+        "cnpj": "83108357000115",
+        "anoCompra": 2026,
+        "sequencialCompra": 476,
+        "sequencialDocumento": 4,
+        "titulo": "Edital.pdf",
+        "tipoDocumentoId": 2
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1592091.84,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "76020452000105-1-000210/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98765705000432026",
+    "linkProcessoEletronico": "https://lapa.atende.net/cidadao",
+    "anoCompra": 2026,
+    "sequencialCompra": 210,
+    "numeroCompra": "43",
+    "processo": "043",
+    "orgaoEntidade": {
+        "cnpj": "76020452000105",
+        "razaoSocial": "MUNICIPIO DA LAPA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "987657",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DA LAPA - PR",
+        "ufSigla": "PR",
+        "municipioNome": "Lapa",
+        "codigoIbge": "4113205"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para prestação de serviços de manutenção de equipamentos da secretaria de saúde (EQUIPAMENTOS ODONTOLÓGICOS, EQUIPAMENTOS MÉDICO HOSPITALARES E LABORATORIAIS, GERADORES, RAIO X e REDE DE GASES).",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-10T16:59:49"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-10T16:59:49",
+    "dataAberturaProposta": "2026-08-14T09:00:00",
+    "dataEncerramentoProposta": "2026-08-31T09:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-10T16:59:49",
+    "dataAtualizacao": "2026-08-12T14:47:03",
+    "dataAtualizacaoGlobal": "2026-08-12T14:47:03",
+    "usuarioNome": "Compras.gov.br"
+}

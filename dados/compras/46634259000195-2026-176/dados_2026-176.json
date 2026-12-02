@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 102673.6,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46634259000195-1-000176/2026",
+    "linkSistemaOrigem": "",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 176,
+    "numeroCompra": "76",
+    "processo": "12697/2026",
+    "orgaoEntidade": {
+        "cnpj": "46634259000195",
+        "razaoSocial": "MUNICIPIO DE CAPAO BONITO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "9.2026",
+        "nomeUnidade": "SEC. MUN. DE AGROPEC. OBRAS E MEIO AMBIENTE",
+        "ufSigla": "SP",
+        "municipioNome": "Capão Bonito",
+        "codigoIbge": "3510203"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": "",
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "SISTEMA REGISTRO DE PREÇOS - Fornecimento de Gases Oxigênio (Industrial e Medicinal) e Gás Acetileno, para a Secretaria Municipal de Agropecuária, Obras e Meio Ambiente, deste Município, conforme especificações constantes dos Anexos.",
+    "informacaoComplementar": "",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-18T15:28:32"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-18T15:28:31",
+    "dataAberturaProposta": "2026-08-19T08:00:00",
+    "dataEncerramentoProposta": "2026-09-02T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-18T15:28:31",
+    "dataAtualizacao": "2026-08-18T15:28:31",
+    "dataAtualizacaoGlobal": "2026-08-18T15:28:32",
+    "usuarioNome": "JL Alves Gestão"
+}

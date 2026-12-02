@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46200853000178/compras/2026/70/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46200853000178/compras/2026/70/arquivos/1",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-01T14:49:50",
+        "cnpj": "46200853000178",
+        "anoCompra": 2026,
+        "sequencialCompra": 70,
+        "sequencialDocumento": 1,
+        "titulo": "edital_PE_044-2026_-_Motobomba.pdf.pdf",
+        "tipoDocumentoId": 16
+    }
+]

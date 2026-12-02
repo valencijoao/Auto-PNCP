@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 447450.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "87572079000103-1-000400/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98867505000382026",
+    "linkProcessoEletronico": "https://www.comprasnet.gov.br/seguro/loginPortalFornecedor.asp",
+    "anoCompra": 2026,
+    "sequencialCompra": 400,
+    "numeroCompra": "38",
+    "processo": "340/2026",
+    "orgaoEntidade": {
+        "cnpj": "87572079000103",
+        "razaoSocial": "MUNICIPIO DE SAO VICENTE DO SUL",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Sul",
+        "ufSigla": "RS",
+        "municipioNome": "São Vicente do Sul",
+        "codigoUnidade": "988675",
+        "codigoIbge": "4319802",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE SÃO VICENTE DO SUL"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de preços para futura aquisição parcelada de cargas de gás oxigênio medicinal para atender a demanda da Secretaria Municipal de Saúde e Hospital São Vicente Ferrer no município de São Vicente do Sul/RS",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-13T13:06:15"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-13T13:06:14",
+    "dataAberturaProposta": "2026-11-16T09:00:00",
+    "dataEncerramentoProposta": "2026-11-30T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-13T13:06:14",
+    "dataAtualizacao": "2026-11-13T13:06:14",
+    "dataAtualizacaoGlobal": "2026-11-13T13:07:19",
+    "usuarioNome": "Compras.gov.br"
+}

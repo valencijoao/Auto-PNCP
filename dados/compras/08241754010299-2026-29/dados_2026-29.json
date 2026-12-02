@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "08241754010299-1-000029/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92608605000522026",
+    "linkProcessoEletronico": "https://sei.rn.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=39260960",
+    "anoCompra": 2026,
+    "sequencialCompra": 29,
+    "numeroCompra": "52",
+    "processo": "00610277.000102/2025-72",
+    "orgaoEntidade": {
+        "cnpj": "08241754010299",
+        "razaoSocial": "RIO GRANDE DO NORTE SECRETARIA DA SAUDE PUBLICA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Norte",
+        "codigoUnidade": "926086",
+        "nomeUnidade": "HOSPITAL MONSENHOR WALFREDO GURGEL - RN",
+        "ufSigla": "RN",
+        "municipioNome": "Natal",
+        "codigoIbge": "2408102"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": " Material respiratório: Máscara ventilatória tipo venturi para traqueostomia,Kit micronebulizador tipo ar comprimido,Kit micronebulizador tipo oxigênio, Frasco para aspiração de secreção para uso em rede canalizada de ar comprimido,Máscara facial para anestesia em silicone, etc.",
+    "informacaoComplementar": "Havendo qualquer discordância entre as especificações do objeto descritas no Termo de Referência e as constantes no comprasnet, prevalecerão as especificações do Termo de Referência.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-19T15:30:39"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-19T15:30:38",
+    "dataAberturaProposta": "2026-09-04T08:00:00",
+    "dataEncerramentoProposta": "2026-09-17T08:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-19T15:30:38",
+    "dataAtualizacao": "2026-09-03T12:30:30",
+    "dataAtualizacaoGlobal": "2026-09-03T12:30:30",
+    "usuarioNome": "Compras.gov.br"
+}

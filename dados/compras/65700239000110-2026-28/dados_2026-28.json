@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 3401500.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "65700239000110-1-000028/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92665605000242026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 28,
+    "numeroCompra": "24",
+    "processo": "22",
+    "orgaoEntidade": {
+        "cnpj": "65700239000110",
+        "razaoSocial": "FIEB FUNDACAO INSTITUTO DE EDUCACAO DE BARUERI",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Barueri",
+        "codigoIbge": "3505708",
+        "codigoUnidade": "926656",
+        "nomeUnidade": "FUNDAÇÃO INSTITUTO DE EDUCAÇÃO DE BARUERI-SP"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para fornecimento de kits lanche e água mineral natural sem gás, sob demanda, visando atender às necessidades institucionais, administrativas, pedagógicas, eventos, reuniões, capacitações e demais atividades promovidas pela Fundação Instituto de Educação de Barueri – FIEB, nos termos da tabela abaixo, conforme condições, quantidades e exigências estabelecidas no Termo de Referência 39/2026.",
+    "informacaoComplementar": "",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-03T12:39:53"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-03T12:39:53",
+    "dataAberturaProposta": "2026-11-09T08:00:00",
+    "dataEncerramentoProposta": "2026-11-24T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-03T12:39:53",
+    "dataAtualizacao": "2026-11-03T12:39:53",
+    "dataAtualizacaoGlobal": "2026-11-03T12:40:58",
+    "usuarioNome": "Compras.gov.br"
+}

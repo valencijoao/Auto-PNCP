@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/04034583000122/compras/2026/170/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04034583000122/compras/2026/170/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-22T10:57:22",
+        "cnpj": "04034583000122",
+        "anoCompra": 2026,
+        "sequencialCompra": 170,
+        "sequencialDocumento": 1,
+        "titulo": "SEI_1686037_Edital_064_2026.pdf",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/04034583000122/compras/2026/170/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04034583000122/compras/2026/170/arquivos/2",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-22T10:58:24",
+        "cnpj": "04034583000122",
+        "anoCompra": 2026,
+        "sequencialCompra": 170,
+        "sequencialDocumento": 2,
+        "titulo": "SEI_0968407_Estudo_Tecnico_Preliminar___ETP_11.pdf",
+        "tipoDocumentoId": 7
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/04034583000122/compras/2026/170/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04034583000122/compras/2026/170/arquivos/3",
+        "tipoDocumentoNome": "Minuta de Ata de Registro de Preços",
+        "tipoDocumentoDescricao": "Minuta de Ata de Registro de Preços",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-22T10:58:24",
+        "cnpj": "04034583000122",
+        "anoCompra": 2026,
+        "sequencialCompra": 170,
+        "sequencialDocumento": 3,
+        "titulo": "SEI_1495772_Minuta_de_Ata_de_Registro_de_Preco.pdf",
+        "tipoDocumentoId": 19
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/04034583000122/compras/2026/170/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04034583000122/compras/2026/170/arquivos/4",
+        "tipoDocumentoNome": "Minuta do Contrato",
+        "tipoDocumentoDescricao": "Minuta do Contrato",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-22T10:58:25",
+        "cnpj": "04034583000122",
+        "anoCompra": 2026,
+        "sequencialCompra": 170,
+        "sequencialDocumento": 4,
+        "titulo": "SEI_1442858_Minuta_de_Contrato.pdf",
+        "tipoDocumentoId": 3
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/04034583000122/compras/2026/170/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04034583000122/compras/2026/170/arquivos/5",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-22T10:58:26",
+        "cnpj": "04034583000122",
+        "anoCompra": 2026,
+        "sequencialCompra": 170,
+        "sequencialDocumento": 5,
+        "titulo": "SEI_1495769_Termo_de_Referencia___TR_40.pdf",
+        "tipoDocumentoId": 4
+    }
+]

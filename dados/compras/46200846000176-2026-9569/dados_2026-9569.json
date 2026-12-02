@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 548777.55,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46200846000176-1-009569/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98663705000232026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 9569,
+    "numeroCompra": "23",
+    "processo": "118/2026",
+    "orgaoEntidade": {
+        "cnpj": "46200846000176",
+        "razaoSocial": "MUNICIPIO DE LENCOIS PAULISTA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Lençóis Paulista",
+        "codigoIbge": "3526803",
+        "codigoUnidade": "986637",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE LENÇÓIS PAULISTA - SP"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Pregão eletrônico 90059-2026 -  Contratação de empresa especializada para prestação de serviços técnicos de implantação, locação, instalação, operação e manutenção de equipamentos de fiscalização eletrônica de trânsito, tipo radar fixo.",
+    "informacaoComplementar": "Considerando a ausência de código especifico para o serviço no Portal de Compras do Governo, solicitamos que para a formulação da proposta, o Licitante baseie-se EXCLUSIVAMENTE nas informações do Edital  e seus anexos.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-29T08:22:49"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-29T08:22:48",
+    "dataAberturaProposta": "2026-09-30T08:30:00",
+    "dataEncerramentoProposta": "2026-10-15T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-29T08:22:48",
+    "dataAtualizacao": "2026-09-29T08:22:48",
+    "dataAtualizacaoGlobal": "2026-09-29T08:23:55",
+    "usuarioNome": "Compras.gov.br"
+}

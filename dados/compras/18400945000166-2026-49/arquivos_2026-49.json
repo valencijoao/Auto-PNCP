@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18400945000166/compras/2026/49/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18400945000166/compras/2026/49/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-10T07:20:52",
+        "cnpj": "18400945000166",
+        "anoCompra": 2026,
+        "sequencialCompra": 49,
+        "sequencialDocumento": 1,
+        "titulo": "041_Equipamentos_de_Refrigeracao_Climatizacao_e_Eletronicos.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

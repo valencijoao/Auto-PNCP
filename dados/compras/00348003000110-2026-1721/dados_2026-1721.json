@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 30672.62,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00348003000110-1-001721/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=13502006000212026",
+    "linkProcessoEletronico": "https://www.comprasnet.gov.br",
+    "anoCompra": 2026,
+    "sequencialCompra": 1721,
+    "numeroCompra": "21",
+    "processo": "21152.000935/2026-70",
+    "orgaoEntidade": {
+        "cnpj": "00348003000110",
+        "razaoSocial": "EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "codigoUnidade": "135020",
+        "codigoIbge": "3304557",
+        "nomeUnidade": "EMBRAPA AGROINDUSTRIA DE ALIMENTOS/ RJ"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "codigo": 19,
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras"
+    },
+    "objetoCompra": "Aquisição de padrões analíticos, soluções padrão monoelementares (Materiais de Referência Certificados), kits e reagentes de referência, nas marcas exigidas neste Termo, para a Embrapa Agroindústria de Alimentos, conforme especificações",
+    "informacaoComplementar": "Em atendimento ao art. 29, Caput, da Lei nº 13.303, de 30 de junho de 2016 e ao art. 98, inciso I, do Regulamento de Licitações, Contratos e Convênios da Embrapa (Norma nº 037.011.003.001), aprovado pela Resolução do Consad nº 277, de 21 de março de 2024, publicado no Boletim de Comunicações Administrativas nº 16/2024 para aquisição de produtos para pesquisa e desenvolvimento, conforme Relatórios para Instrução de Contratação por Dispensa de Licitação do IDEARE nº 4214, 4215, 4216, 4218, 4219, 4220, 4245 e 4368, apensados ao Processo SEI 21152.000362/2026-84",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-17T14:00:07"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-17T14:00:06",
+    "dataAberturaProposta": "2026-11-18T08:00:00",
+    "dataEncerramentoProposta": "2026-11-25T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-17T14:00:06",
+    "dataAtualizacao": "2026-11-17T14:00:06",
+    "dataAtualizacaoGlobal": "2026-11-17T14:07:15",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 238302.5,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "45332095000189-1-000159/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98671705001142026",
+    "linkProcessoEletronico": "https://sei.mogimirim.sp.gov.br/sei/controlador_externo.php?acao=usuario_externo_logar&acao_origem=usuario_externo_enviar_cadastro&id_orgao_acesso_externo=0",
+    "anoCompra": 2026,
+    "sequencialCompra": 159,
+    "numeroCompra": "114",
+    "processo": "001038.000059/2026-81",
+    "orgaoEntidade": {
+        "cnpj": "45332095000189",
+        "razaoSocial": "MUNICIPIO DE MOGI-MIRIM",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "986717",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE MOJI-MIRIM - SP",
+        "ufSigla": "SP",
+        "municipioNome": "Mogi Mirim",
+        "codigoIbge": "3530805"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de preços para futuras e eventuais aquisições de equipamentos de sinalização e canalização de tráfego para uso das Secretarias de Desenvolvimento Rural e de Mobilidade Urbana do município de Mogi Mirim/SP",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-18T17:58:48"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-18T17:58:48",
+    "dataAberturaProposta": "2026-09-21T08:00:00",
+    "dataEncerramentoProposta": "2026-10-02T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-18T17:58:48",
+    "dataAtualizacao": "2026-09-18T17:58:48",
+    "dataAtualizacaoGlobal": "2026-09-18T17:59:53",
+    "usuarioNome": "Compras.gov.br"
+}

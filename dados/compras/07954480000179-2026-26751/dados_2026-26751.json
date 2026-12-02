@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "07954480000179-1-026751/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=94300105006802026",
+    "linkProcessoEletronico": "https://suite.ce.gov.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 26751,
+    "numeroCompra": "680",
+    "processo": "10011.004565/2026-38",
+    "orgaoEntidade": {
+        "cnpj": "07954480000179",
+        "razaoSocial": "ESTADO DO CEARA",
+        "poderId": "N",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Ceará",
+        "ufSigla": "CE",
+        "municipioNome": "Fortaleza",
+        "codigoUnidade": "943001",
+        "nomeUnidade": "GOVERNO DO ESTADO DO CEARÁ",
+        "codigoIbge": "2304400"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preço para futuras e eventuais aquisições de gases em cilindros, sendo estes sob regime de comodato, para atender as necessidades da sede da Perícia Forense do Estado do Ceará, nas condições estabelecidas no edital e seus anexos.",
+    "informacaoComplementar": "Havendo divergências entre as especificações do Edital e seus anexos e as do sistema, prevalecerão as do edital em todas as suas cláusulas.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-28T11:16:32"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-28T11:16:32",
+    "dataAberturaProposta": "2026-10-30T08:00:00",
+    "dataEncerramentoProposta": "2026-11-12T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-28T11:16:32",
+    "dataAtualizacao": "2026-10-28T11:16:32",
+    "dataAtualizacaoGlobal": "2026-10-28T11:17:34",
+    "usuarioNome": "Compras.gov.br"
+}

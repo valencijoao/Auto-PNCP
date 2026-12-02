@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 7013.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "56089790000188-1-000249/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=26013006000172026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=125710521&infra_sistema=100000100&infra_unidade_atual=110055245&infra_hash=13a47cac361710c4666110a9c769ff5c50dd7821c65ef42540961203af4d07bd#",
+    "anoCompra": 2026,
+    "sequencialCompra": 249,
+    "numeroCompra": "17",
+    "processo": "020.00005787/2026-79",
+    "orgaoEntidade": {
+        "cnpj": "56089790000188",
+        "razaoSocial": "SECRETARIA DE INFRAESTRUTURA E MEIO AMBIENTE",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoUnidade": "260130",
+        "nomeUnidade": "ESP-COORD. DE FISCALIZACAO E BIODIVERSIDADE",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "codigo": 19,
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "nome": "Lei 14.133/2021, Art. 75, II"
+    },
+    "objetoCompra": "Contratação de serviço de recarga e manutenção de extintores, conforme condições, quantidades e exigências estabelecidas neste Aviso de Contratação Direta e seus Anexos.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-18T11:19:18"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-18T11:19:18",
+    "dataAberturaProposta": "2026-08-19T08:00:00",
+    "dataEncerramentoProposta": "2026-08-24T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-18T11:19:18",
+    "dataAtualizacao": "2026-08-18T11:19:18",
+    "dataAtualizacaoGlobal": "2026-08-18T11:20:20",
+    "usuarioNome": "Compras.gov.br"
+}

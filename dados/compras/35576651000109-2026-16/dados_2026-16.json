@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 355650.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "35576651000109-1-000016/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92763805000032026",
+    "linkProcessoEletronico": "https://www.comprasnet.gov.br",
+    "anoCompra": 2026,
+    "sequencialCompra": 16,
+    "numeroCompra": "3",
+    "processo": "90016/2026",
+    "orgaoEntidade": {
+        "cnpj": "35576651000109",
+        "razaoSocial": "SUPERINTENDENCIA DE TRANSPORTES PUBLICOS",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraíba",
+        "codigoUnidade": "927638",
+        "nomeUnidade": "SUPERINTENDÊNCIA DE TRANSITO E TRANSP PUBLIC",
+        "ufSigla": "PB",
+        "municipioNome": "Campina Grande",
+        "codigoIbge": "2504009"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para o fornecimento, de forma parcelada, de dispositivos delimitadores de tráfego, compreendendo tachões e tachinhas, destinados à sinalização horizontal, para atender às necessidades da Superintendência de Trânsito e Transportes Públicos – STTP.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-12T15:50:40"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-12T15:50:40",
+    "dataAberturaProposta": "2026-08-14T08:00:00",
+    "dataEncerramentoProposta": "2026-08-26T14:10:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-12T15:50:40",
+    "dataAtualizacao": "2026-08-12T15:50:40",
+    "dataAtualizacaoGlobal": "2026-08-12T15:50:41",
+    "usuarioNome": "Compras.gov.br"
+}

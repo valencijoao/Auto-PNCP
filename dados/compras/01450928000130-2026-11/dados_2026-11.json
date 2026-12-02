@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 104952.5,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "01450928000130-1-000011/2026",
+    "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]MZZyA5DvSosMi9HiEpDtM5mYQsvYscTQ3FndK_tuLiuVM/Afg_eEaMkhT0WJq4Nz6gfjQFHHYrsRyHhQ29xZAAK6m99VDhYhfPBWX9YS9mM=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 11,
+    "numeroCompra": "06",
+    "processo": "039958/2026-49",
+    "orgaoEntidade": {
+        "cnpj": "01450928000130",
+        "razaoSocial": "FUNDACAO PRO-ESPORTE DE SANTOS",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "1",
+        "nomeUnidade": "FUNDACAO PRO-ESPORTE DE SANTOS",
+        "ufSigla": "SP",
+        "municipioNome": "Santos",
+        "codigoIbge": "3548500"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa para prestação de serviços de locação de beliches com colchões, confeccionados em madeira maciça, incluindo materiais, transporte, montagem e desmontagem, visando a acomodação no alojamento da Delegação Santista nos 88.º Jogos Abertos “Horácio Baby Barioni\", que serão realizados na cidade de Votuporanga/SP, no período de 08 de outubro à 18 de outubro de 2026.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-09T18:15:17"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-09T18:15:16",
+    "dataAberturaProposta": "2026-09-10T08:00:00",
+    "dataEncerramentoProposta": "2026-09-22T13:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-09T18:15:16",
+    "dataAtualizacao": "2026-09-09T18:15:16",
+    "dataAtualizacaoGlobal": "2026-09-09T18:15:16",
+    "usuarioNome": "BLL Compras"
+}

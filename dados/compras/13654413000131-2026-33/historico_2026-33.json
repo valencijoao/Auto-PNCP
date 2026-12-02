@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-22T21:42:56",
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "categoriaLogManutencaoNome": "Contratação",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "13654413000131",
+        "compraAno": 2026,
+        "compraSequencial": 33,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-22T21:42:57",
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "PE025.2026__AQUISIO_DE_CAMINHO",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "13654413000131",
+        "compraAno": 2026,
+        "compraSequencial": 33,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

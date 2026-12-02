@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-25T14:36:26",
+        "categoriaLogManutencaoNome": "Contratação",
+        "compraOrgaoCnpj": "01612516000150",
+        "compraAno": 2026,
+        "compraSequencial": 319,
+        "itemResultadoNumero": null,
+        "usuarioNome": "Novo BBMNET Licitações",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-25T14:36:27",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "compraOrgaoCnpj": "01612516000150",
+        "compraAno": 2026,
+        "compraSequencial": 319,
+        "itemResultadoNumero": null,
+        "usuarioNome": "Novo BBMNET Licitações",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "EDITAL_GASES_MEDICINAIS",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemResultadoSequencial": null
+    }
+]

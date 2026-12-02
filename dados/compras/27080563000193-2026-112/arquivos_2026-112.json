@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/27080563000193/compras/2026/112/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27080563000193/compras/2026/112/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-07-13T06:35:38",
+        "cnpj": "27080563000193",
+        "anoCompra": 2026,
+        "sequencialCompra": 112,
+        "sequencialDocumento": 1,
+        "titulo": "Capa-Licitacao.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/27080563000193/compras/2026/112/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27080563000193/compras/2026/112/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-14T08:22:57",
+        "cnpj": "27080563000193",
+        "anoCompra": 2026,
+        "sequencialCompra": 112,
+        "sequencialDocumento": 3,
+        "titulo": "EDITAL-017.2026-RETIFICADO.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/27080563000193/compras/2026/112/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27080563000193/compras/2026/112/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-14T08:26:02",
+        "cnpj": "27080563000193",
+        "anoCompra": 2026,
+        "sequencialCompra": 112,
+        "sequencialDocumento": 4,
+        "titulo": "AVISO-DE-REABERTURA-DA-LICITACAO-PE-017.2026.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/54715094000104/compras/2026/24/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/54715094000104/compras/2026/24/arquivos/1",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-11T11:27:05",
+        "cnpj": "54715094000104",
+        "anoCompra": 2026,
+        "sequencialCompra": 24,
+        "sequencialDocumento": 1,
+        "titulo": "TR_Aquisicao_de_Nobreak_V2.pdf",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/54715094000104/compras/2026/24/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/54715094000104/compras/2026/24/arquivos/2",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-11T11:28:08",
+        "cnpj": "54715094000104",
+        "anoCompra": 2026,
+        "sequencialCompra": 24,
+        "sequencialDocumento": 2,
+        "titulo": "Edital_Pregao_eletronico_n_21.2026_com_TR_e_anexos_-_aquis_nobreaks.pdf",
+        "tipoDocumentoId": 2
+    }
+]

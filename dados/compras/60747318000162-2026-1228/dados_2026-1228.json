@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "60747318000162-1-001228/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=53210105012572026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=134398550&infra_sistema=100000100&infra_unidade_atual=110040056&infra_hash=9b483f6aed744bad30a81f49c8e14dc443ed2f41bcac0b1851155a49e6f98fe2",
+    "anoCompra": 2026,
+    "sequencialCompra": 1228,
+    "numeroCompra": "1257",
+    "processo": "147.00014226/2026-52",
+    "orgaoEntidade": {
+        "cnpj": "60747318000162",
+        "razaoSocial": "INSTITUTO DE ASSISTENCIA MEDICA AO SERVIDOR PUBLICO ESTADUAL",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "532101",
+        "nomeUnidade": "ESP-INST. ASSIST. MEDICA SERV. PUB. ESTADUAL",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "TESTE PARA DOSAGEM DE HEMOGLOBINA GLICADA- COM COMODATO DE EQUIPAMENTOS E MANUTENÇÃO PREVENTIVA E CORRETIVA",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-04T16:19:36"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-04T16:19:36",
+    "dataAberturaProposta": "2026-09-04T16:30:00",
+    "dataEncerramentoProposta": "2026-09-17T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-04T16:19:36",
+    "dataAtualizacao": "2026-09-04T16:19:36",
+    "dataAtualizacaoGlobal": "2026-09-04T16:21:04",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 7485083.26,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "56024581000156-1-000378/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98696905000942026",
+    "linkProcessoEletronico": "https://processodigital.ribeiraopreto.sp.gov.br/atendimento/inicio",
+    "anoCompra": 2026,
+    "sequencialCompra": 378,
+    "numeroCompra": "94",
+    "processo": "129066/2026",
+    "orgaoEntidade": {
+        "cnpj": "56024581000156",
+        "razaoSocial": "MUNICIPIO DE RIBEIRAO PRETO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "986969",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE RIBEIRAO PRETO - SP",
+        "ufSigla": "SP",
+        "municipioNome": "Ribeirão Preto",
+        "codigoIbge": "3543402"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de Conjunto Moto bombas Submersas, conforme edital e seus anexos.",
+    "informacaoComplementar": "Em caso de discordância existente entre as especificações deste objeto descritas no Portal de Compras do Governo Federal e as especificações constantes no Edital, prevalecerão as últimas.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-27T09:25:50"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-27T09:25:50",
+    "dataAberturaProposta": "2026-08-31T08:00:00",
+    "dataEncerramentoProposta": "2026-09-11T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-27T09:25:50",
+    "dataAtualizacao": "2026-08-27T09:25:50",
+    "dataAtualizacaoGlobal": "2026-08-27T09:33:39",
+    "usuarioNome": "Compras.gov.br"
+}

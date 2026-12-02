@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "15126437000305-1-004144/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15591105000672026",
+    "linkProcessoEletronico": "https://sei.ebserh.gov.br/sei/modulos/ebserh/tlc/md_ebserh_tlc_processo_exibir.php?hash=NWU4ZTQyYjQzY2I0OTA2ZjVhMTgxYTFiMzJhZmFhZDc4MTAwMjhmNmMzSnpQWHg4ZVUxcVNIZzRNMHA1WTNNOWZId3pORGM0TUh4OA==",
+    "anoCompra": 2026,
+    "sequencialCompra": 4144,
+    "numeroCompra": "67",
+    "processo": "23819.004642/2026-14",
+    "orgaoEntidade": {
+        "cnpj": "15126437000305",
+        "razaoSocial": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "codigoUnidade": "155911",
+        "nomeUnidade": "HOSPITAL UNIVERSITÁRIO GAFFRÉE E GUINLE",
+        "codigoIbge": "3304557"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS CONTÍNUOS DE LOCAÇÃO DE CENTRAIS GERADORAS DE AR COMPRIMIDO MEDICINAL COM COMPRESSOR E CENTRAIS GERADORAS DE VÁCUO CLÍNICO, INCLUINDO MOBILIZAÇÃO, DESMOBILIZAÇÃO, INSTALAÇÃO DOS EQUIPAMENTOS E ACESSÓRIOS, CONEXÃO COM A REDE DE DUTOS EXISTENTES, MANUTENÇÃO CORRETIVA E PREVENTIVA COM REPOSIÇÃO DE PEÇAS, COMPONENTES E FORNECIMENTO DE INSUMOS PARA OS EQUIPAMENTOS LOCADOS, E EVENTUAL TROCA DE EQUIPAMENTO(S), MANUTENÇÕES CORRETIVAS 24 horas",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-09T04:00:04"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-09T04:00:04",
+    "dataAberturaProposta": "2026-11-10T10:00:00",
+    "dataEncerramentoProposta": "2026-12-02T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-09T04:00:04",
+    "dataAtualizacao": "2026-11-09T08:07:24",
+    "dataAtualizacaoGlobal": "2026-11-09T08:07:24",
+    "usuarioNome": "Compras.gov.br"
+}

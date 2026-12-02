@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-15T09:59:54",
+        "usuarioNome": "IPM Sistemas",
+        "documentoSequencial": null,
+        "documentoTitulo": null,
+        "compraOrgaoCnpj": "88696810000175",
+        "compraAno": 2026,
+        "compraSequencial": 208,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "documentoTipo": null,
+        "itemNumero": null,
+        "categoriaLogManutencaoNome": "Contratação",
+        "tipoLogManutencaoNome": "Inclusão"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-15T09:59:54",
+        "usuarioNome": "IPM Sistemas",
+        "documentoSequencial": 1,
+        "documentoTitulo": "EDITAL PE 59 2026 AQUISICAO E RECARGA GAS OXIGENIO.pdf",
+        "compraOrgaoCnpj": "88696810000175",
+        "compraAno": 2026,
+        "compraSequencial": 208,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null,
+        "documentoTipo": "Edital",
+        "itemNumero": null,
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "tipoLogManutencaoNome": "Inclusão"
+    }
+]

@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46523130000100/compras/2026/199/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46523130000100/compras/2026/199/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-12T14:00:38",
+        "cnpj": "46523130000100",
+        "anoCompra": 2026,
+        "sequencialCompra": 199,
+        "sequencialDocumento": 1,
+        "titulo": "PE_045__RP_Kit_Lanche_SE__Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoNome": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46523130000100/compras/2026/199/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46523130000100/compras/2026/199/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-12T14:00:39",
+        "cnpj": "46523130000100",
+        "anoCompra": 2026,
+        "sequencialCompra": 199,
+        "sequencialDocumento": 2,
+        "titulo": "Anexo_I__Estudo_Tecnico_Preliminar",
+        "tipoDocumentoId": 7,
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46523130000100/compras/2026/199/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46523130000100/compras/2026/199/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-12T14:00:42",
+        "cnpj": "46523130000100",
+        "anoCompra": 2026,
+        "sequencialCompra": 199,
+        "sequencialDocumento": 3,
+        "titulo": "Anexo_II__Termo_de_referencia",
+        "tipoDocumentoId": 4,
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoNome": "Termo de Referência"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46523130000100/compras/2026/199/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46523130000100/compras/2026/199/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-12T14:00:43",
+        "cnpj": "46523130000100",
+        "anoCompra": 2026,
+        "sequencialCompra": 199,
+        "sequencialDocumento": 4,
+        "titulo": "PE_045__AVISO_DE_LICITACAO",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoNome": "Outros Documentos"
+    }
+]

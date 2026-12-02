@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/77816510000166/compras/2026/294/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/77816510000166/compras/2026/294/arquivos/1",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-11T14:45:28",
+        "cnpj": "77816510000166",
+        "anoCompra": 2026,
+        "sequencialCompra": 294,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL PE 90092.2026.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/77816510000166/compras/2026/294/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/77816510000166/compras/2026/294/arquivos/2",
+        "tipoDocumentoId": 16,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-11T14:46:29",
+        "cnpj": "77816510000166",
+        "anoCompra": 2026,
+        "sequencialCompra": 294,
+        "sequencialDocumento": 2,
+        "titulo": "ANEXOS.zip",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/77816510000166/compras/2026/294/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/77816510000166/compras/2026/294/arquivos/3",
+        "tipoDocumentoId": 4,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-11T14:46:31",
+        "cnpj": "77816510000166",
+        "anoCompra": 2026,
+        "sequencialCompra": 294,
+        "sequencialDocumento": 3,
+        "titulo": "TERMO DE REFERENCIA.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    }
+]

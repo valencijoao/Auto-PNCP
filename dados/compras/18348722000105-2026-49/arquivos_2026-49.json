@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18348722000105/compras/2026/49/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18348722000105/compras/2026/49/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "18348722000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 49,
+        "dataPublicacaoPncp": "2026-08-20T15:36:33",
+        "sequencialDocumento": 1,
+        "titulo": "edital_oxigenio.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

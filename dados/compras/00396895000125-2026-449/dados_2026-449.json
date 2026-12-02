@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 341594.98,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00396895000125-1-000449/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=13001705000192026",
+    "linkProcessoEletronico": "https://sei.agro.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=66737740",
+    "anoCompra": 2026,
+    "sequencialCompra": 449,
+    "numeroCompra": "19",
+    "processo": "21003.000213/2026-29",
+    "orgaoEntidade": {
+        "cnpj": "00396895000125",
+        "razaoSocial": "MINISTERIO DA AGRICULTURA, PECUARIA E ABASTECIMENTO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pará",
+        "ufSigla": "PA",
+        "municipioNome": "Belém",
+        "codigoIbge": "1501402",
+        "codigoUnidade": "130017",
+        "nomeUnidade": "LABORATORIO NACIONAL AGROPECUARIO NO PARA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Aquisição compartilhada de reagentes químicos e solventes destinados às atividades analíticas dos seis Laboratórios, nos termos da tabela Federais de Defesa Agropecuária (LFDA).",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-20T04:00:23"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-20T04:00:22",
+    "dataAberturaProposta": "2026-10-20T08:00:00",
+    "dataEncerramentoProposta": "2026-11-03T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-20T04:00:22",
+    "dataAtualizacao": "2026-10-20T04:00:22",
+    "dataAtualizacaoGlobal": "2026-10-20T04:06:18",
+    "usuarioNome": "Compras.gov.br"
+}

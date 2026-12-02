@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "00394494000136-1-001376/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=20032605004932026",
+    "linkProcessoEletronico": "https://sei.mj.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=39457500",
+    "anoCompra": 2026,
+    "sequencialCompra": 1376,
+    "numeroCompra": "493",
+    "processo": "200326",
+    "orgaoEntidade": {
+        "cnpj": "00394494000136",
+        "razaoSocial": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoUnidade": "200326",
+        "nomeUnidade": "DEPEN - DIRETORIA EXECUTIVA",
+        "codigoIbge": "5300108"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de veículos tipo SUV, com e sem proteção balística, destinados ao atendimento das demandas operacionais institucionais,",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-23T04:00:18"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-23T04:00:17",
+    "dataAberturaProposta": "2026-11-23T08:00:00",
+    "dataEncerramentoProposta": "2026-12-07T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-23T04:00:17",
+    "dataAtualizacao": "2026-11-23T04:00:17",
+    "dataAtualizacaoGlobal": "2026-11-23T04:01:04",
+    "usuarioNome": "Compras.gov.br"
+}

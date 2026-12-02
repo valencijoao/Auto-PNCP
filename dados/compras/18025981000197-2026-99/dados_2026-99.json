@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 463070.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "18025981000197-1-000099/2026",
+    "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]1kYXgD3ef06TRSWlPrnngvPv/XfRvFVbPNmzt_vslHQP1GK_u3K0X/pOJ8VMpsKFVSSp3pr8wH_ApKa/2VQEpw1SnLERuNrJr0DAk14otLM=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 99,
+    "numeroCompra": "000024",
+    "processo": "000079/2026",
+    "orgaoEntidade": {
+        "cnpj": "18025981000197",
+        "razaoSocial": "MUNICIPIO DE PIRANGUCU",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "codigoUnidade": "020201",
+        "nomeUnidade": "Departamento de Administração",
+        "ufSigla": "MG",
+        "municipioNome": "Piranguçu",
+        "codigoIbge": "3150901"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de preço para futura aquisição de fitas reagentes para determinação de glicemia capilar, com fornecimento, em regime de comodato, de aparelhos de medição (glicosímetros) compatíveis com as fitas ofertadas, bem como aquisição de soro fisiológico e glicosídicos, para atendimento das necessidades da Secretaria Municipal de Saúde do Município de Piranguçu/MG, mediante Sistema de Registro de Preços, conforme especificações e quantitativos estimados constantes deste documento.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-04T09:03:53"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-04T09:03:52",
+    "dataAberturaProposta": "2026-09-04T09:05:00",
+    "dataEncerramentoProposta": "2026-09-24T08:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-04T09:03:52",
+    "dataAtualizacao": "2026-09-04T09:03:52",
+    "dataAtualizacaoGlobal": "2026-09-04T09:06:18",
+    "usuarioNome": "BLL Compras"
+}

@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/04628723000190/compras/2026/19/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04628723000190/compras/2026/19/arquivos/1",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "cnpj": "04628723000190",
+        "anoCompra": 2026,
+        "sequencialCompra": 19,
+        "sequencialDocumento": 1,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-24T12:21:54",
+        "titulo": "06_EDITAL_PE_004-2026_VAN_TRANSPORTE_SANITARIO_SEMSA_SIGILOSO.pdf"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/04628723000190/compras/2026/19/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04628723000190/compras/2026/19/arquivos/2",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "cnpj": "04628723000190",
+        "anoCompra": 2026,
+        "sequencialCompra": 19,
+        "sequencialDocumento": 2,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-24T12:21:55",
+        "titulo": "Termo_Retificacao_Edital_PE_004-2026_Van_Transporte_Sanitario.pdf"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/04628723000190/compras/2026/19/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04628723000190/compras/2026/19/arquivos/3",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "cnpj": "04628723000190",
+        "anoCompra": 2026,
+        "sequencialCompra": 19,
+        "sequencialDocumento": 3,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-24T12:21:55",
+        "titulo": "06_EDITAL_PE_004-2026_VAN_TRANSPORTE_SANITARIO_SEMSA_RETIFICADO.pdf"
+    }
+]

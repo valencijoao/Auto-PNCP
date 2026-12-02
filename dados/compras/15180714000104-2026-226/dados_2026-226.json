@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 687192.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "15180714000104-1-000226/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15024705001402026",
+    "linkProcessoEletronico": "https://sipac.ufba.br/sipac/protocolo/consulta/consulta_processo.jsf",
+    "anoCompra": 2026,
+    "sequencialCompra": 226,
+    "numeroCompra": "140",
+    "processo": "23066045718202611",
+    "orgaoEntidade": {
+        "cnpj": "15180714000104",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DA BAHIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Bahia",
+        "ufSigla": "BA",
+        "municipioNome": "Salvador",
+        "codigoIbge": "2927408",
+        "codigoUnidade": "150247",
+        "nomeUnidade": "COMPLEXO HOSPITALAR E DE SAUDE DA UFBA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "AQUISIÇÃO DE REAGENTES PARA DIAGNÓSTICO IN VITRO, CALIBRADORES, CONTROLES E INSUMOS CORRELATOS, VISANDO ATENDER ÀS NECESSIDADES DE EXAMES LABORATORIAIS DO LABORATÓRIO DE IMUNOLOGIA E BIOLOGIA MOLECULAR – LABIMUNO (ICS-UFBA)",
+    "informacaoComplementar": "CONFORME TR",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-29T04:00:42"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-29T04:00:41",
+    "dataAberturaProposta": "2026-09-29T08:00:00",
+    "dataEncerramentoProposta": "2026-10-09T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-29T04:00:41",
+    "dataAtualizacao": "2026-09-29T04:00:41",
+    "dataAtualizacaoGlobal": "2026-09-29T04:02:35",
+    "usuarioNome": "Compras.gov.br"
+}

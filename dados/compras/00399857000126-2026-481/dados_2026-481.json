@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 3010202.64,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00399857000126-1-000481/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=19500605001042026",
+    "linkProcessoEletronico": "https://ecodevasf.codevasf.gov.br/?a=processo&f=folhear&idprocesso=153286",
+    "anoCompra": 2026,
+    "sequencialCompra": 481,
+    "numeroCompra": "104",
+    "processo": "59500.000601/2026-71-e",
+    "orgaoEntidade": {
+        "cnpj": "00399857000126",
+        "esferaId": "F",
+        "razaoSocial": "COMPANHIA DE DESENV. DO VALE DO SAO FRANCISCO",
+        "poderId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "nomeUnidade": "CIA DE DESENV. DO VALE DO SAO FRANCISCO-DF",
+        "codigoUnidade": "195006",
+        "codigoIbge": "5300108"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;",
+        "codigo": 113
+    },
+    "objetoCompra": "Fornecimento, por Sistema de Registro de Preços – SRP, de switches de rede de data center (Core/ToR e distribuição) e de acesso PoE+, de transceptores ópticos (SFP28 e SFP+), de cabo de fibra óptica multimodo OM4 e de distribuidores internos ópticos (DIO), incluídos os serviços deinstalação, configuração, ativação e certificação, a plataforma de gerenciamento centralizado, a garantia e o suporte técnico, destinados à renovação do parque de comutação da rede de dados corporativa da Codevasf.",
+    "informacaoComplementar": "https://licitacoes.codevasf.gov.br/",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-13T09:46:28"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-13T09:46:27",
+    "dataAberturaProposta": "2026-11-16T08:00:00",
+    "dataEncerramentoProposta": "2026-11-27T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-13T09:46:27",
+    "dataAtualizacao": "2026-11-13T09:46:27",
+    "dataAtualizacaoGlobal": "2026-11-13T09:47:34",
+    "usuarioNome": "Compras.gov.br"
+}

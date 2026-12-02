@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 557583.33,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "77071579000108-1-000117/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92865805000202026",
+    "linkProcessoEletronico": "https://www.eprotocolo.pr.gov.br",
+    "anoCompra": 2026,
+    "sequencialCompra": 117,
+    "numeroCompra": "20",
+    "processo": "23.917.591-0",
+    "orgaoEntidade": {
+        "cnpj": "77071579000108",
+        "razaoSocial": "SECRETARIA DE ESTADO DA ADMINISTRACAO E DA PREVIDENCIA - SEAP",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "928658",
+        "nomeUnidade": "SECRETARIA DE ESTADO DA ADMINISTRAÇAO PREV.",
+        "ufSigla": "PR",
+        "municipioNome": "Curitiba",
+        "codigoIbge": "4106902"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "PREG-e 1235/2026 - Aquisição de 1 (um) CAMINHÃO BAÚ, tração 4x2, motor a diesel, potência mínima de 162 CV e PBT mínimo de 8.250 kg, para atender a demanda da Meta 1, Etapa 1 do plano de trabalho, regis-trado no sistema Plataforma Transferegov sob o nº 908848/2020, relativo ao Convênio firmado en-tre MAPA e SEAB, conforme especificações do Termo de Referência.",
+    "informacaoComplementar": "Informamos que foi utilizado código CATMAT genérico para o item da presente contratação. Dessa forma, para fins de cadastramento das propostas, deverão ser observados o descritivo, a quantidade e as especificações técnicas constantes do Termo de Referência (Anexo I), bem como o local de entrega estabelecidos no Anexo VI.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-17T19:34:12"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-17T19:34:11",
+    "dataAberturaProposta": "2026-09-18T08:30:00",
+    "dataEncerramentoProposta": "2026-10-07T09:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-17T19:34:11",
+    "dataAtualizacao": "2026-09-17T19:34:11",
+    "dataAtualizacaoGlobal": "2026-09-17T19:35:14",
+    "usuarioNome": "Compras.gov.br"
+}

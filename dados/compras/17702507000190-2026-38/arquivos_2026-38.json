@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/17702507000190/compras/2026/38/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17702507000190/compras/2026/38/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-05T16:03:02",
+        "cnpj": "17702507000190",
+        "anoCompra": 2026,
+        "sequencialCompra": 38,
+        "sequencialDocumento": 1,
+        "titulo": "PREGAO_37_26_GERADORES_AQUISICAO_E_INSTALACAO_EDITAL.pdf",
+        "tipoDocumentoId": 2
+    }
+]

@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/42498733000148/compras/2026/1953/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/42498733000148/compras/2026/1953/arquivos/1",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-25T10:10:00",
+        "cnpj": "42498733000148",
+        "anoCompra": 2026,
+        "sequencialCompra": 1953,
+        "sequencialDocumento": 1,
+        "titulo": "Edital PE SRP 1689 26 - Gas Para Solda Continua.zip",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

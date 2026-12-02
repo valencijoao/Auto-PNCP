@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "05245375000135-1-000032/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92607905001122026",
+    "linkProcessoEletronico": "https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=157009557&infra_sistema=100000100&infra_unidade_atual=110017843&infra_hash=a06678820d7cb8fd4eefa9c9b4ab910993c4f85c85b96946fb664266fa80c77b",
+    "anoCompra": 2026,
+    "sequencialCompra": 32,
+    "numeroCompra": "112",
+    "processo": "6029202600095642",
+    "orgaoEntidade": {
+        "cnpj": "05245375000135",
+        "razaoSocial": "SECRETARIA MUNICIPAL DE SEGURANCA URBANA - SMSU",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoIbge": "3550308",
+        "codigoUnidade": "926079",
+        "nomeUnidade": "PMSP - SECRETARIA MUNICIPAL SEGURANÇA URBANA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de 04 (quatro) viaturas operacionais, tipo Pick-up Cabine Dupla 4x4 AT, novas (zero quilômetro), destinadas a atender às necessidades operacionais do Corpo de Bombeiros da Polícia Militar do Estado de São Paulo",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-05T10:01:37"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-05T10:01:37",
+    "dataAberturaProposta": "2026-10-06T10:00:00",
+    "dataEncerramentoProposta": "2026-10-20T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-05T10:01:37",
+    "dataAtualizacao": "2026-10-05T10:01:37",
+    "dataAtualizacaoGlobal": "2026-10-05T10:02:38",
+    "usuarioNome": "Compras.gov.br"
+}

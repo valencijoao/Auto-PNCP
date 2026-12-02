@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 102628.35,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "25437484000161-1-000124/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15303505001312026",
+    "linkProcessoEletronico": "https://sei4.uftm.edu.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?iI3OtHvPArITY997V09rhsSkbDKbaYSycOHqqF2xsM0IaDkkEyJpus7kCPb435VNEAb16AAxmJKUdrsNWVIqQ0YeodMJFxN8WpHKRr9suZgGar_fOj6vFKD05ILbfPEv",
+    "anoCompra": 2026,
+    "sequencialCompra": 124,
+    "numeroCompra": "131",
+    "processo": "23085.010141/2026-91",
+    "orgaoEntidade": {
+        "cnpj": "25437484000161",
+        "esferaId": "F",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DO TRIANGULO MINEIRO",
+        "poderId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Uberaba",
+        "codigoUnidade": "153035",
+        "nomeUnidade": "UNIVERSIDADE FEDERAL DO TRIANGULO MINEIRO",
+        "codigoIbge": "3170107"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de gases industriais e medicinais com prestação continuada para atender às demandas de diferentes áreas da Universidade Federal do Triângulo Mineiro - UFTM - Campus Uberaba e Iturama.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-04T04:00:50"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-04T04:00:49",
+    "dataAberturaProposta": "2026-11-04T09:00:00",
+    "dataEncerramentoProposta": "2026-11-16T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-04T04:00:49",
+    "dataAtualizacao": "2026-11-04T04:00:49",
+    "dataAtualizacaoGlobal": "2026-11-04T04:29:11",
+    "usuarioNome": "Compras.gov.br"
+}

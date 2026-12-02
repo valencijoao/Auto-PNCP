@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 16108.5,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "01612745000174-1-000169/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98092005001312026",
+    "linkProcessoEletronico": "https://ibiam.sc.gov.br/licitacao/fornecimento-de-oxigenio-medicinal-e-ar-comprimido-medicinal-mediante-recarga-de-cilindros-fornecidos-em-regime-de-comodato/",
+    "anoCompra": 2026,
+    "sequencialCompra": 169,
+    "numeroCompra": "131",
+    "processo": "14/2026",
+    "orgaoEntidade": {
+        "cnpj": "01612745000174",
+        "razaoSocial": "MUNICIPIO DE IBIAM",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Santa Catarina",
+        "codigoUnidade": "980920",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE IBIAM - SC",
+        "ufSigla": "SC",
+        "municipioNome": "Ibiam",
+        "codigoIbge": "4206751"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preços para futura e eventual contratação de empresa especializada para o fornecimento de oxigênio medicinal e ar comprimido medicinal, mediante recarga de cilindros fornecidos em regime de comodato.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-01T11:21:54"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-01T11:21:54",
+    "dataAberturaProposta": "2026-09-01T14:00:00",
+    "dataEncerramentoProposta": "2026-09-16T08:45:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-01T11:21:54",
+    "dataAtualizacao": "2026-09-01T11:21:54",
+    "dataAtualizacaoGlobal": "2026-09-01T11:24:40",
+    "usuarioNome": "Compras.gov.br"
+}

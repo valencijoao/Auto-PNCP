@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 181238.76,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "08680752000152-1-000002/2026",
+    "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]XvyjepFrK89eyUWZzKzKIgk6_ae9yIPlIgW/igXgG5VQ4p7YOdhCfCMcslGM5w/3Tj9zHVbwjmGOLwFAC2wWbVksu5gV2t/U8bViZrNOcrM=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 2,
+    "numeroCompra": "010",
+    "processo": "052/2026",
+    "orgaoEntidade": {
+        "cnpj": "08680752000152",
+        "razaoSocial": "FUNDO MUNICIPAL DE SAUDE DE MARAIAL",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pernambuco",
+        "codigoUnidade": "1",
+        "nomeUnidade": "FUNDO MUNICIPAL DE SAUDE DE MARAIAL",
+        "ufSigla": "PE",
+        "municipioNome": "Maraial",
+        "codigoIbge": "2609204"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO PARCELADO DE OXIGÊNIO MEDICINAL E DEMAIS GASES MEDICINAIS, DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE DE MARAIAL/PE.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-22T09:56:18"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-22T09:56:18",
+    "dataAberturaProposta": "2026-09-22T10:00:00",
+    "dataEncerramentoProposta": "2026-10-14T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-22T09:56:18",
+    "dataAtualizacao": "2026-09-22T09:56:18",
+    "dataAtualizacaoGlobal": "2026-09-22T09:56:18",
+    "usuarioNome": "Bolsa Nacional De Compras - BNC"
+}

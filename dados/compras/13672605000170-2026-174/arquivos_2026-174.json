@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/13672605000170/compras/2026/174/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/13672605000170/compras/2026/174/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "13672605000170",
+        "anoCompra": 2026,
+        "sequencialCompra": 174,
+        "dataPublicacaoPncp": "2026-10-19T20:55:50",
+        "titulo": "EDITAL PREGAO ELETRONICO 041-2026 - REAGENTES LABORATORIAIS.pdf",
+        "sequencialDocumento": 1,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 343825.75,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "10727655000110-1-000173/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15837705000382026",
+    "linkProcessoEletronico": "https://sei.ifnmg.edu.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?BvEi2U-9QiwtV2ZaSnNHhlyUCKW-x-OtcRd7yAtG0QzvVatcdDOS6dRPbOR98UIUU446xJTyKWkfndZ-Fs-CdlPFfreiVyaLEZ_ustVczHARKgrSAzWyBI50cwACV2rT",
+    "anoCompra": 2026,
+    "sequencialCompra": 173,
+    "numeroCompra": "38",
+    "processo": "23396.000490/2026-91",
+    "orgaoEntidade": {
+        "cnpj": "10727655000110",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DO NORTE DE MINAS GERAIS",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "codigoIbge": "3157005",
+        "codigoUnidade": "158377",
+        "nomeUnidade": "INST.F.ED.,CIENC.E TEC.DE NORTE DE MG/C.SALIN",
+        "ufSigla": "MG",
+        "municipioNome": "Salinas"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de Vidraria, Insumos e Material Químico para os Laboratórios",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-15T04:00:21"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-15T04:00:20",
+    "dataAberturaProposta": "2026-09-15T08:00:00",
+    "dataEncerramentoProposta": "2026-09-28T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-15T04:00:20",
+    "dataAtualizacao": "2026-09-15T04:00:20",
+    "dataAtualizacaoGlobal": "2026-09-15T04:08:07",
+    "usuarioNome": "Compras.gov.br"
+}

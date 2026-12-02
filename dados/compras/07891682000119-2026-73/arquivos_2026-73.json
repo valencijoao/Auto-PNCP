@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/07891682000119/compras/2026/73/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07891682000119/compras/2026/73/arquivos/1",
+        "sequencialDocumento": 1,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-01T13:50:21",
+        "cnpj": "07891682000119",
+        "anoCompra": 2026,
+        "sequencialCompra": 73,
+        "titulo": "Edital_do_P.E_006_2026_SESA",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/07891682000119/compras/2026/73/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07891682000119/compras/2026/73/arquivos/2",
+        "sequencialDocumento": 2,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-01T13:50:54",
+        "cnpj": "07891682000119",
+        "anoCompra": 2026,
+        "sequencialCompra": 73,
+        "titulo": "T.R_do_P.E_006_2026__SESA",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/07891682000119/compras/2026/73/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07891682000119/compras/2026/73/arquivos/3",
+        "sequencialDocumento": 3,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-01T13:51:00",
+        "cnpj": "07891682000119",
+        "anoCompra": 2026,
+        "sequencialCompra": 73,
+        "titulo": "Anexo_II__Minuta_do_Contrato",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

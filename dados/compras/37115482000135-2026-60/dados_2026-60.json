@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1040443.1,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "37115482000135-1-000060/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92601505000542026",
+    "linkProcessoEletronico": "https://sei.df.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=200666315&infra_sistema=100000100&infra_unidade_atual=110011764&infra_hash=a2c0a46c4ab9e865d25e481b1a0fa8f3deccff887f507ae7c51f22aa166c0220",
+    "anoCompra": 2026,
+    "sequencialCompra": 60,
+    "numeroCompra": "54",
+    "processo": "00052-00032118/2025-21",
+    "orgaoEntidade": {
+        "cnpj": "37115482000135",
+        "razaoSocial": "POLICIA CIVIL DO DISTRITO FEDERAL",
+        "poderId": "E",
+        "esferaId": "D"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "codigoUnidade": "926015",
+        "nomeUnidade": "POLÍCIA CIVIL DO DISTRITO FEDERAL",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoIbge": "5300108"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de gases especiais para 24 meses de consumo.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-24T17:10:33"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-24T17:10:32",
+    "dataAberturaProposta": "2026-08-25T08:00:00",
+    "dataEncerramentoProposta": "2026-09-08T14:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-24T17:10:32",
+    "dataAtualizacao": "2026-08-24T17:10:32",
+    "dataAtualizacaoGlobal": "2026-08-24T17:11:47",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-24T14:46:02",
+        "categoriaLogManutencaoNome": "Contratação",
+        "usuarioNome": "BLL Compras",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "18133306000181",
+        "compraAno": 2026,
+        "compraSequencial": 70,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-24T14:46:02",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "usuarioNome": "BLL Compras",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "PROCESSO_LICITATRIO_N_1132026__SERVIOS_LOCAO_DE_EQUIPAMENTOS_E_RECARGA_OXIGNIO_MEDICIAL",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "18133306000181",
+        "compraAno": 2026,
+        "compraSequencial": 70,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

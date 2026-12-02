@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08281643000162/compras/2026/42/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08281643000162/compras/2026/42/arquivos/1",
+        "tipoDocumentoNome": "Aviso de Contratação Direta",
+        "tipoDocumentoDescricao": "Aviso de Contratação Direta",
+        "statusAtivo": true,
+        "cnpj": "08281643000162",
+        "anoCompra": 2026,
+        "sequencialCompra": 42,
+        "dataPublicacaoPncp": "2026-11-18T15:07:13",
+        "sequencialDocumento": 1,
+        "titulo": "Relatorio - Edital - WCO621210-3404-IEYRMXAVGNCQB-7.pdf",
+        "tipoDocumentoId": 1
+    }
+]

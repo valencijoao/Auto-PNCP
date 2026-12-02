@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83024257000100/compras/2026/482/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83024257000100/compras/2026/482/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "83024257000100",
+        "anoCompra": 2026,
+        "sequencialCompra": 482,
+        "dataPublicacaoPncp": "2026-10-19T08:59:37",
+        "sequencialDocumento": 1,
+        "titulo": "Relatorio - Edital - WCO621201-37008-WHKNSUYEYPFG-4.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83024257000100/compras/2026/482/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83024257000100/compras/2026/482/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "83024257000100",
+        "anoCompra": 2026,
+        "sequencialCompra": 482,
+        "dataPublicacaoPncp": "2026-10-19T09:12:39",
+        "sequencialDocumento": 2,
+        "titulo": "2._ETP.pdf",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "tipoDocumentoId": 7
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83024257000100/compras/2026/482/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83024257000100/compras/2026/482/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "83024257000100",
+        "anoCompra": 2026,
+        "sequencialCompra": 482,
+        "dataPublicacaoPncp": "2026-10-19T09:12:49",
+        "sequencialDocumento": 3,
+        "titulo": "3._TR.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83024257000100/compras/2026/482/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83024257000100/compras/2026/482/arquivos/4",
+        "statusAtivo": true,
+        "cnpj": "83024257000100",
+        "anoCompra": 2026,
+        "sequencialCompra": 482,
+        "dataPublicacaoPncp": "2026-10-19T09:12:57",
+        "sequencialDocumento": 4,
+        "titulo": "5._MAPA_PRECOS.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83024257000100/compras/2026/482/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83024257000100/compras/2026/482/arquivos/5",
+        "statusAtivo": true,
+        "cnpj": "83024257000100",
+        "anoCompra": 2026,
+        "sequencialCompra": 482,
+        "dataPublicacaoPncp": "2026-10-19T09:13:03",
+        "sequencialDocumento": 5,
+        "titulo": "8.1._1482026__PREGAO_ELETRONICO_SRP__ANEXO_B__ATA_DE_REGISTRO_DE_PRECOS.pdf",
+        "tipoDocumentoNome": "Minuta do Contrato",
+        "tipoDocumentoDescricao": "Minuta do Contrato",
+        "tipoDocumentoId": 3
+    }
+]

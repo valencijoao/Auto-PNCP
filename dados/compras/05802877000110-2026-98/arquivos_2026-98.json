@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/05802877000110/compras/2026/98/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05802877000110/compras/2026/98/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-17T11:39:09",
+        "cnpj": "05802877000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 98,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/05802877000110/compras/2026/98/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05802877000110/compras/2026/98/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-17T11:39:29",
+        "cnpj": "05802877000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 98,
+        "sequencialDocumento": 2,
+        "titulo": "2__EDITAL.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/05802877000110/compras/2026/98/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05802877000110/compras/2026/98/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-17T11:39:29",
+        "cnpj": "05802877000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 98,
+        "sequencialDocumento": 3,
+        "titulo": "Suspens_o_Pregao_69.2026.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/05802877000110/compras/2026/98/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05802877000110/compras/2026/98/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-17T11:39:30",
+        "cnpj": "05802877000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 98,
+        "sequencialDocumento": 4,
+        "titulo": "Esclarecimento_pregao_69.2026.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/05802877000110/compras/2026/98/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05802877000110/compras/2026/98/arquivos/5",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-17T11:39:30",
+        "cnpj": "05802877000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 98,
+        "sequencialDocumento": 5,
+        "titulo": "Nota_Explicativa.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

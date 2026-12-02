@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 92367.34,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "45693777000702-1-000134/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92933405000512026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 134,
+    "numeroCompra": "51",
+    "processo": "2026.09.03.155733",
+    "orgaoEntidade": {
+        "cnpj": "45693777000702",
+        "razaoSocial": "URBANIZADORA MUNICIPAL SA URBAM",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "929334",
+        "nomeUnidade": "URBANIZADORA MUNICIPAL S/A DE SÃO JOSE CAMPOS",
+        "ufSigla": "SP",
+        "municipioNome": "São José dos Campos",
+        "codigoIbge": "3549904"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;",
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "codigo": 113
+    },
+    "objetoCompra": "Fornecimento de nobreak trifásico de 50 kVA com banco de baterias externas e serviço de start-up técnico autorizado",
+    "informacaoComplementar": "Em caso de divergência entre a descrição do objeto indicada no sistema e a descrição do Edital prevalecerá esta última.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-11T10:27:30"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-11T10:27:30",
+    "dataAberturaProposta": "2026-09-11T10:30:00",
+    "dataEncerramentoProposta": "2026-09-21T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-11T10:27:30",
+    "dataAtualizacao": "2026-09-11T10:27:30",
+    "dataAtualizacaoGlobal": "2026-09-11T10:28:31",
+    "usuarioNome": "Compras.gov.br"
+}

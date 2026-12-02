@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/05526783000165/compras/2026/7/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05526783000165/compras/2026/7/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-03-03T15:56:57",
+        "cnpj": "05526783000165",
+        "anoCompra": 2026,
+        "sequencialCompra": 7,
+        "sequencialDocumento": 1,
+        "titulo": "Documento de Formalizacao da Demanda.pdf",
+        "tipoDocumentoNome": "Documento de Formalização da Demanda - DFD",
+        "tipoDocumentoDescricao": "Documento de Formalização da Demanda - DFD",
+        "tipoDocumentoId": 10
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/05526783000165/compras/2026/7/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05526783000165/compras/2026/7/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-03-03T15:56:58",
+        "cnpj": "05526783000165",
+        "anoCompra": 2026,
+        "sequencialCompra": 7,
+        "sequencialDocumento": 2,
+        "titulo": "Termo de Referencia.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/05526783000165/compras/2026/7/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05526783000165/compras/2026/7/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-03-03T15:56:58",
+        "cnpj": "05526783000165",
+        "anoCompra": 2026,
+        "sequencialCompra": 7,
+        "sequencialDocumento": 3,
+        "titulo": "Ato de Autorizacao.pdf",
+        "tipoDocumentoNome": "Ato que autoriza a Contratação Direta",
+        "tipoDocumentoDescricao": "Ato que autoriza a Contratação Direta",
+        "tipoDocumentoId": 20
+    }
+]

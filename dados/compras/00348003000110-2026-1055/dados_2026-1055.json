@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 446000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00348003000110-1-001055/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=13501605000242026",
+    "linkProcessoEletronico": "https://www.gov.br/compras/pt-br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 1055,
+    "numeroCompra": "24",
+    "processo": "21189.001390/2026-00",
+    "orgaoEntidade": {
+        "cnpj": "00348003000110",
+        "poderId": "E",
+        "esferaId": "F",
+        "razaoSocial": "EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Sete Lagoas",
+        "codigoUnidade": "135016",
+        "nomeUnidade": "EMBRAPA MILHO E SORGO/SETE LAGOAS/MG",
+        "codigoIbge": "3167202"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "codigo": 113,
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;"
+    },
+    "objetoCompra": "Aquisição de veículo automotor, Van, para a Embrapa Milho e Sorgo.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-23T09:19:21"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-23T09:19:20",
+    "dataAberturaProposta": "2026-09-25T08:00:00",
+    "dataEncerramentoProposta": "2026-10-09T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-23T09:19:20",
+    "dataAtualizacao": "2026-09-23T09:19:20",
+    "dataAtualizacaoGlobal": "2026-09-23T09:20:22",
+    "usuarioNome": "Compras.gov.br"
+}

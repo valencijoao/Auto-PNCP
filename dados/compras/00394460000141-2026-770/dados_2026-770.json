@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 30600.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394460000141-1-000770/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=17013306001332026",
+    "linkProcessoEletronico": "https://eprocesso.suiterfb.receita.fazenda/eprocesso/indexv.html#/ngx/processo/13032608668202611",
+    "anoCompra": 2026,
+    "sequencialCompra": 770,
+    "numeroCompra": "133",
+    "processo": "13032.608668/2026-11",
+    "orgaoEntidade": {
+        "cnpj": "00394460000141",
+        "razaoSocial": "MINISTERIO DA FAZENDA",
+        "esferaId": "F",
+        "poderId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoIbge": "3550308",
+        "codigoUnidade": "170133",
+        "nomeUnidade": "SUP.REGIONAL RECEITA FEDERAL DA 8A.RF/SP"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "codigo": 19,
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras"
+    },
+    "objetoCompra": "Contratação de tradutor público devidamente habilitado e registrado, para prestação de serviços de tradução juramentada nos idiomas espanhol e português, nos sentidos espanhol/português e português/espanhol..",
+    "informacaoComplementar": "Contratação de pelo menos 5 e até 300 laudas, sob demanda. A Contratada deverá ser Pessoa Jurídica Unipessoal. Não será admitida a subcontratação do objeto contratual  Maiores especificações constam dos documentos que embasam o certame. ",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-27T10:32:10"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-27T10:32:10",
+    "dataAberturaProposta": "2026-10-27T11:00:00",
+    "dataEncerramentoProposta": "2026-11-04T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-27T10:32:10",
+    "dataAtualizacao": "2026-10-27T10:32:10",
+    "dataAtualizacaoGlobal": "2026-10-27T10:40:13",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "07954480000179-1-023680/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=94300105006332026",
+    "linkProcessoEletronico": "https://suite.ce.gov.br",
+    "anoCompra": 2026,
+    "sequencialCompra": 23680,
+    "numeroCompra": "633",
+    "processo": "29012.004379/2026-17",
+    "orgaoEntidade": {
+        "cnpj": "07954480000179",
+        "razaoSocial": "ESTADO DO CEARA",
+        "poderId": "N",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Ceará",
+        "codigoUnidade": "943001",
+        "nomeUnidade": "GOVERNO DO ESTADO DO CEARÁ",
+        "ufSigla": "CE",
+        "municipioNome": "Fortaleza",
+        "codigoIbge": "2304400"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Serviço de manutenção preventiva e corretiva nas subestações elétricas de média tensão, painéis elétricos, sistemas elétricos de acionamento, motores de baixa e média tensão, diagnósticos de equipamentos e instalações com emissão de laudos e relatórios técnicos, atualização e adequação de projetos, além de fornecimento de peças para reposição, nas condições estabelecidas neste edital e seus anexos.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-14T09:07:11"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-14T09:07:10",
+    "dataAberturaProposta": "2026-09-15T08:00:00",
+    "dataEncerramentoProposta": "2026-09-29T14:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-14T09:07:10",
+    "dataAtualizacao": "2026-09-14T09:07:10",
+    "dataAtualizacaoGlobal": "2026-09-14T09:08:11",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18303222000149/compras/2026/130/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18303222000149/compras/2026/130/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "cnpj": "18303222000149",
+        "anoCompra": 2026,
+        "sequencialCompra": 130,
+        "dataPublicacaoPncp": "2026-10-13T15:35:08",
+        "sequencialDocumento": 1,
+        "titulo": "edital_PL_0090_2026__PE_0037_2026__REAGENTES_116174.pdf",
+        "tipoDocumentoId": 2
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08682079000190/compras/2026/67/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08682079000190/compras/2026/67/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "08682079000190",
+        "anoCompra": 2026,
+        "sequencialCompra": 67,
+        "dataPublicacaoPncp": "2026-11-11T08:31:15",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL ANALISES TERCEIRIZADAS CORRIGIDO FERNANDA",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08682079000190/compras/2026/67/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08682079000190/compras/2026/67/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "08682079000190",
+        "anoCompra": 2026,
+        "sequencialCompra": 67,
+        "dataPublicacaoPncp": "2026-11-11T08:31:16",
+        "sequencialDocumento": 2,
+        "titulo": "ETP  ANALISES TERCEIRIZADAS  CORRIGIDO FERNANDA",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "tipoDocumentoId": 7
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08682079000190/compras/2026/67/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08682079000190/compras/2026/67/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "08682079000190",
+        "anoCompra": 2026,
+        "sequencialCompra": 67,
+        "dataPublicacaoPncp": "2026-11-11T08:31:17",
+        "sequencialDocumento": 3,
+        "titulo": "DFD ANALISES TERCEIRIZADAS CORRIGIDO FERNANDA",
+        "tipoDocumentoNome": "Documento de Formalização da Demanda - DFD",
+        "tipoDocumentoDescricao": "Documento de Formalização da Demanda - DFD",
+        "tipoDocumentoId": 10
+    }
+]

@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46119855000137/compras/2026/68/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46119855000137/compras/2026/68/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-24T16:35:33",
+        "cnpj": "46119855000137",
+        "anoCompra": 2026,
+        "sequencialCompra": 68,
+        "sequencialDocumento": 1,
+        "titulo": "PREGAOREG2026-255motores.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

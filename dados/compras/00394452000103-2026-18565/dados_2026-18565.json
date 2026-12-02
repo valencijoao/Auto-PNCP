@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 3821900.51,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394452000103-1-018565/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16036705000902026",
+    "linkProcessoEletronico": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras",
+    "anoCompra": 2026,
+    "sequencialCompra": 18565,
+    "numeroCompra": "90",
+    "processo": "64032.005456/2026-19",
+    "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "razaoSocial": "COMANDO DO EXERCITO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Sul",
+        "ufSigla": "RS",
+        "municipioNome": "Cachoeira do Sul",
+        "codigoIbge": "4303004",
+        "codigoUnidade": "160367",
+        "nomeUnidade": "3 BATALHAO DE ENGENHARIA DE COMBATE/RS"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Eventual e futura aquisição regional centralizada de geradores de energia e torres de iluminação, sob o Sistema de Registro de Preços, para atender às necessidades das Organizações Militares participantes vinculadas ao 4º Grupamento de Engenharia e ao Comando Militar do Sul. O objeto contempla: geradores de campanha a diesel padronizados (potências de 5 kVA, 10 kVA e 15 kVA), geradores de médio e grande porte a diesel (50 kVA e 500 kVA), torres de iluminação móveis a diesel e torres de iluminação móveis sustentáveis com tecnologia fotovoltaica (solar). A contratação observa a Portaria nº 275-EME/2019 e visa assegurar a autonomia energética em operações de engenharia e missões de apoio à Defesa Civil.",
+    "informacaoComplementar": "O certame é gerenciado pelo 3º Batalhão de Engenharia de Combate (UASG 160367) como Unidade Gestora Gerenciadora (UGG), em cumprimento ao DIEx nº 1117-E-4/4º Gpt E.\nPadronização: As potências dos geradores foram ajustadas para 5, 10, 15, 50 e 500 kVA, em estrito cumprimento à Portaria nº 275-EME, de 17 SET 19, garantindo a uniformidade e logística do material de Engenharia no Exército.\nÓrgãos Participantes: 1ª, 2ª e 3ª Cias E Cmb Mec; 5º, 6º e 12º BE Cmb; e 15ª Cia E Cmb.\nSustentabilidade: Exigência de eficiência energética (ENCE Classe 'A') e logística reversa para baterias e componentes (Guia Nacional de Contratações Sustentáveis/AGU).",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-25T04:00:06"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-08-25T04:00:05",
+    "dataAberturaProposta": "2026-09-30T08:00:00",
+    "dataEncerramentoProposta": "2026-10-13T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-25T04:00:05",
+    "dataAtualizacao": "2026-09-28T22:15:46",
+    "dataAtualizacaoGlobal": "2026-09-28T22:15:46",
+    "usuarioNome": "Compras.gov.br"
+}

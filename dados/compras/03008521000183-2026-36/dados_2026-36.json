@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 360974.4,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "03008521000183-1-000036/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=38916405000112026",
+    "linkProcessoEletronico": "https://sei.cfm.org.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=4929373&infra_sistema=100000100&infra_unidade_atual=110002050&infra_hash=db879278d099983bb1a8426fe6ec06a8ceb706a25e70610fe97ba761d8f1fc26",
+    "anoCompra": 2026,
+    "sequencialCompra": 36,
+    "numeroCompra": "11",
+    "processo": "26.11.000002008-2",
+    "orgaoEntidade": {
+        "cnpj": "03008521000183",
+        "razaoSocial": "CONSELHO REGIONAL DE MEDICINA DO ESTADO DE MATO GROSSO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Mato Grosso",
+        "codigoUnidade": "389164",
+        "nomeUnidade": "CONSELHO REGIONAL DE MEDICINA - MT",
+        "ufSigla": "MT",
+        "municipioNome": "Cuiabá",
+        "codigoIbge": "5103403"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Locação de solução integrada de Firewall UTM/NGFW, em item único, abrangendo appliance físico, licenças, subscrições, gerenciamento, logs, implantação, migração, treinamento, suporte 24x7, garantia, manutenção, substituição e atualização tecnológica.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-17T11:58:29"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-17T11:58:29",
+    "dataAberturaProposta": "2026-09-17T12:00:00",
+    "dataEncerramentoProposta": "2026-10-01T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-17T11:58:29",
+    "dataAtualizacao": "2026-09-17T11:58:29",
+    "dataAtualizacaoGlobal": "2026-09-17T11:59:34",
+    "usuarioNome": "Compras.gov.br"
+}

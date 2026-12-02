@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/10164028000118/compras/2026/37/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10164028000118/compras/2026/37/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-07T07:16:29",
+        "cnpj": "10164028000118",
+        "anoCompra": 2026,
+        "sequencialCompra": 37,
+        "sequencialDocumento": 1,
+        "titulo": "EditalCaminho_Compactador_REPETIO",
+        "tipoDocumentoId": 2
+    }
+]

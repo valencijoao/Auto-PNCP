@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-29T08:44:36",
+        "categoriaLogManutencaoNome": "Contratação",
+        "usuarioNome": "IPM Sistemas",
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "compraOrgaoCnpj": "76206457000119",
+        "compraAno": 2026,
+        "compraSequencial": 254,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-29T08:44:37",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "usuarioNome": "IPM Sistemas",
+        "documentoTitulo": "EDITAL E ANEXOS PE 073-2026.zip",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "compraOrgaoCnpj": "76206457000119",
+        "compraAno": 2026,
+        "compraSequencial": 254,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

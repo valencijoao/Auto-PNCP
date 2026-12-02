@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 320693.47,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "95591764000105-1-000186/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15316405000562026",
+    "linkProcessoEletronico": "https://portal.ufsm.br/documentos/publico/processo/documento.html?idDocumento=15877029",
+    "anoCompra": 2026,
+    "sequencialCompra": 186,
+    "numeroCompra": "56",
+    "processo": "23081.087632/2026-60",
+    "orgaoEntidade": {
+        "cnpj": "95591764000105",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DE SANTA MARIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Sul",
+        "codigoUnidade": "153164",
+        "nomeUnidade": "UNIVERSIDADE FEDERAL DE STA.MARIA/RS",
+        "ufSigla": "RS",
+        "municipioNome": "Santa Maria",
+        "codigoIbge": "4316907"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de preços a aquisição de gases para diversos setores da UFSM, nos campi de Santa Maria/RS e Cachoeira do Sul/RS.",
+    "informacaoComplementar": "Conforme estabelece o edital, os descritivos e as unidades a serem consideradas para a elaboração das propostas são os constantes na listagem anexa ao termo de referência (anexo ao TR), emitida pela UFSM. Desta forma, ao incluir sua proposta no sistema, favor considerar apenas os descritivos e unidades constantes no anexo ao Termo de Referência do edital. O edital completo encontra-se disponível em https://www.ufsm.br/orgaos-executivos/demapa/licitacoes",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-18T04:00:10"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-18T04:00:09",
+    "dataAberturaProposta": "2026-08-18T08:00:00",
+    "dataEncerramentoProposta": "2026-09-01T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-18T04:00:09",
+    "dataAtualizacao": "2026-08-18T04:00:09",
+    "dataAtualizacaoGlobal": "2026-08-18T04:01:39",
+    "usuarioNome": "Compras.gov.br"
+}

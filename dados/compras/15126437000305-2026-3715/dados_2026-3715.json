@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "15126437000305-1-003715/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15501605000262026",
+    "linkProcessoEletronico": "https://sei.ebserh.gov.br/sei/modulos/ebserh/tlc/md_ebserh_tlc_processo_exibir.php?hash=OTY3ZDY1OWZkMmRlMzU0MThiZjBjNTMwYTg3YzI1MWRjYTc2ZjAzM2MzSnpQWHg4ZVUxaVNYcHplbEI2YzI4OWZId3pNemN6TW54OA==",
+    "anoCompra": 2026,
+    "sequencialCompra": 3715,
+    "numeroCompra": "26",
+    "processo": "23529.009051/2026-91",
+    "orgaoEntidade": {
+        "cnpj": "15126437000305",
+        "razaoSocial": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Mato Grosso do Sul",
+        "ufSigla": "MS",
+        "municipioNome": "Dourados",
+        "codigoUnidade": "155016",
+        "nomeUnidade": "HOSPITAL UNIVERSITÁRIO GRANDE DOURADOS",
+        "codigoIbge": "5003702"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de Fornecimento Contínuo e Parcelado de Gases Medicinais, sob o regime de execução por preço unitário, com remuneração vinculada às quantidades efetivamente fornecidas e recebidas pela Contratante, com disponibilização de cilindros, equipamentos e tanque criogênico em regime de comodato, incluindo instalação, manutenção, assistência técnica e demais obrigações necessárias à continuidade do abastecimento, a fim de atender às necessidades do Hospital Universitário da Grande Dourados, vinculado à Universidade Federal da Grande Dourados — HU-UFGD/HU-BRASIL, pelo prazo inicial de 24 (vinte e quatro) meses,",
+    "informacaoComplementar": "Senhores (as) fornecedores (as), queiram por gentileza fazer cotação conforme especificações e exigências do edital e seus anexos.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-15T04:00:18"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-15T04:00:18",
+    "dataAberturaProposta": "2026-09-15T08:01:00",
+    "dataEncerramentoProposta": "2026-09-30T15:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-15T04:00:18",
+    "dataAtualizacao": "2026-09-15T04:00:18",
+    "dataAtualizacaoGlobal": "2026-09-15T04:01:18",
+    "usuarioNome": "Compras.gov.br"
+}

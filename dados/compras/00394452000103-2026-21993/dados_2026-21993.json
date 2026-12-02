@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1229172.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394452000103-1-021993/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16039905000382026",
+    "linkProcessoEletronico": "https://licitacoeseb.3rm.eb.mil.br/communities/012220d9-61c3-459e-84d0-39073aba1ea7",
+    "anoCompra": 2026,
+    "sequencialCompra": 21993,
+    "numeroCompra": "38",
+    "processo": "64582.021746_2026-83",
+    "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "razaoSocial": "COMANDO DO EXERCITO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Sul",
+        "ufSigla": "RS",
+        "municipioNome": "Porto Alegre",
+        "codigoIbge": "4314902",
+        "codigoUnidade": "160399",
+        "nomeUnidade": "HOSPITAL MILITAR DE ÁREA DE PORTO ALEGRE"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": " Aquisição de materiais e reagentes laboratoriais, com fornecimento em regime de registro de preços, incluindo comodato de equipamentos para o Laboratório de Análises Clínicas do Hospital Militar de Área de Porto Alegre (HMAPA)",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-13T07:00:28"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-13T07:00:28",
+    "dataAberturaProposta": "2026-10-13T08:00:00",
+    "dataEncerramentoProposta": "2026-10-23T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-13T07:00:28",
+    "dataAtualizacao": "2026-10-13T07:00:28",
+    "dataAtualizacaoGlobal": "2026-10-13T07:01:55",
+    "usuarioNome": "Compras.gov.br"
+}

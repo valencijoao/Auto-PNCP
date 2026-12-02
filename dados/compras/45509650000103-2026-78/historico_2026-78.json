@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-08-12T14:00:09",
+        "usuarioNome": "BLL Compras",
+        "compraOrgaoCnpj": "45509650000103",
+        "compraAno": 2026,
+        "compraSequencial": 78,
+        "itemResultadoSequencial": null,
+        "itemNumero": null,
+        "itemResultadoNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-08-12T14:00:11",
+        "usuarioNome": "BLL Compras",
+        "compraOrgaoCnpj": "45509650000103",
+        "compraAno": 2026,
+        "compraSequencial": 78,
+        "itemResultadoSequencial": null,
+        "itemNumero": null,
+        "itemResultadoNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Edital_PE_092026_Aquisio_de_Soft_Starters",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

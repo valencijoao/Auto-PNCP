@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 5864907.51,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "51174001000193-1-000340/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92649505002532026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 340,
+    "numeroCompra": "253",
+    "processo": "2026/00096619",
+    "orgaoEntidade": {
+        "cnpj": "51174001000193",
+        "razaoSocial": "SAO PAULO TRIBUNAL DE JUSTICA",
+        "poderId": "J",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoUnidade": "926495",
+        "nomeUnidade": "TRIBUNAL DE JUSTIÇA DO ESTADO DE SÃO PAULO",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de 09 (nove) veículos automotores blindados, tipo SUV, caracterizado por utilização de motores a combustão (diesel), 0K (zero quilômetro), veículo novo ano/modelo 2026/2026 (ou superior) e sem uso anterior.",
+    "informacaoComplementar": "As características, especificações e quantitativos dos bens a serem adquiridos estão detalhadas no Edital e em seus anexos. Os códigos de CATSER/CATMAT tem caráter meramente informativo.  ",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-20T15:46:00"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-20T15:45:59",
+    "dataAberturaProposta": "2026-10-21T09:00:00",
+    "dataEncerramentoProposta": "2026-11-05T11:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-20T15:45:59",
+    "dataAtualizacao": "2026-10-20T15:45:59",
+    "dataAtualizacaoGlobal": "2026-10-20T15:47:02",
+    "usuarioNome": "Compras.gov.br"
+}

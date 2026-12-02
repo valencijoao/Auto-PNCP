@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/06205888000185/compras/2026/29/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06205888000185/compras/2026/29/arquivos/3",
+        "cnpj": "06205888000185",
+        "anoCompra": 2026,
+        "sequencialCompra": 29,
+        "statusAtivo": true,
+        "titulo": "1_REPUBLICAO_DE_EDITAL_PREGO_ELETRNICO_PARA_REGISTRO_DE_PREOS__012__2026_VECULOS_REVISADO",
+        "dataPublicacaoPncp": "2026-11-05T11:06:34",
+        "sequencialDocumento": 3,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

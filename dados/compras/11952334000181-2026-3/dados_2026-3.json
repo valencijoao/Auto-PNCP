@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 230526.77,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "11952334000181-1-000003/2026",
+    "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]AP11sq/WobkWOT07vmqkvmcDv27oMhVPH37bU9L_9Rb9NgX1SQNc/kqZt_l7fcndCCNemO8eAy3Pp1wfOAKSz/Yd9LVhPel3CQAUYvzf3BA=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 3,
+    "numeroCompra": "16",
+    "processo": "1269/2026",
+    "orgaoEntidade": {
+        "cnpj": "11952334000181",
+        "razaoSocial": "FUNDO MUNICIPAL DE SAUDE DE LAJEADO DO TOCANTINS-TO",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Tocantins",
+        "ufSigla": "TO",
+        "municipioNome": "Lajeado",
+        "codigoUnidade": "288",
+        "nomeUnidade": "FUNDO MUNICIPAL DE SAÚDE DE LAJEADO/TO",
+        "codigoIbge": "1712009"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para o fornecimento de oxigênio medicinal, compreendendo a aquisição de cilindros novos e a recarga de gás oxigênio medicinal, destinados ao atendimento das necessidades do Fundo Municipal de Saúde de Lajeado – TO, conforme especificações, condições e quantitativos estabelecidos no Termo de Referência.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-25T23:15:07"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-25T23:15:05",
+    "dataAberturaProposta": "2026-08-25T23:30:00",
+    "dataEncerramentoProposta": "2026-09-04T07:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-25T23:15:05",
+    "dataAtualizacao": "2026-08-25T23:15:05",
+    "dataAtualizacaoGlobal": "2026-08-25T23:15:06",
+    "usuarioNome": "Bolsa Nacional De Compras - BNC"
+}

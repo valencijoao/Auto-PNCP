@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 4518498.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "05522917000170-1-000164/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92733705001142026",
+    "linkProcessoEletronico": "https://sei.teresina.pi.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=16057900&infra_sistema=100000100&infra_unidade_atual=110002893&infra_hash=80abf673a2da5508cdc29f2e42c47338371bf1829ee620e5ec116e7b1351ec9b",
+    "anoCompra": 2026,
+    "sequencialCompra": 164,
+    "numeroCompra": "114",
+    "processo": "00045.012313/2026-80",
+    "orgaoEntidade": {
+        "cnpj": "05522917000170",
+        "razaoSocial": "FUNDACAO MUNICIPAL DE SAUDE",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Piauí",
+        "codigoUnidade": "927337",
+        "nomeUnidade": "PMPI-FUNDAÇÃO MUNICIPAL DE SAÚDE DE TERESINA",
+        "ufSigla": "PI",
+        "municipioNome": "Teresina",
+        "codigoIbge": "2211001"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para o fornecimento de reagentes por comodato de equipamentos totalmente automatizados, destinados a atender à demanda dos exames de Bioquímica destinados ao Centro de Diagnóstico por Exame Dr. Raul Bacellar (C.D.P.E. Dr. Raul Bacellar) e do Hospital de Urgência de Teresina (HUT)",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-03T07:52:27"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-03T07:52:27"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-03T07:52:26",
+    "dataAberturaProposta": "2026-09-03T08:00:00",
+    "dataEncerramentoProposta": "2026-09-18T08:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-03T07:52:26",
+    "dataAtualizacao": "2026-09-03T07:52:26",
+    "dataAtualizacaoGlobal": "2026-09-03T08:04:39",
+    "usuarioNome": "Compras.gov.br"
+}

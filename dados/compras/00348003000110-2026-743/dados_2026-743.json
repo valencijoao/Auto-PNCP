@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "00348003000110-1-000743/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=13502805000202026",
+    "linkProcessoEletronico": "https://embrapa.br/florestas/licitacoes",
+    "anoCompra": 2026,
+    "sequencialCompra": 743,
+    "numeroCompra": "20",
+    "processo": "21175.000819/2026-92",
+    "orgaoEntidade": {
+        "cnpj": "00348003000110",
+        "razaoSocial": "EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Colombo",
+        "codigoUnidade": "135028",
+        "nomeUnidade": "EMBRAPA FLORESTAS/COLOMBO/PR",
+        "codigoIbge": "4105805"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa para o eventual fornecimento de gases especiais para a realização de análises laboratoriais dos projetos de pesquisa da Embrapa Florestas",
+    "informacaoComplementar": "Em caso de divergência na descrição dos itens entre o Edital e o Sistema, prevalece o descrito no Termo de Referência anexo do Edital.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-19T11:51:42"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-19T11:51:42",
+    "dataAberturaProposta": "2026-08-20T08:00:00",
+    "dataEncerramentoProposta": "2026-09-21T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-19T11:51:42",
+    "dataAtualizacao": "2026-08-19T11:51:42",
+    "dataAtualizacaoGlobal": "2026-08-19T11:52:44",
+    "usuarioNome": "Compras.gov.br"
+}

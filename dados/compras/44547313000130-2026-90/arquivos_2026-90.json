@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44547313000130/compras/2026/90/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44547313000130/compras/2026/90/arquivos/1",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-05T15:53:52",
+        "cnpj": "44547313000130",
+        "anoCompra": 2026,
+        "sequencialCompra": 90,
+        "sequencialDocumento": 1,
+        "titulo": "TR_3323_-_LICITACAO_-_INSUMOS_DE_DIABETES_assinado.pdf",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44547313000130/compras/2026/90/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44547313000130/compras/2026/90/arquivos/2",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-05T15:53:57",
+        "cnpj": "44547313000130",
+        "anoCompra": 2026,
+        "sequencialCompra": 90,
+        "sequencialDocumento": 2,
+        "titulo": "EDITAL_-_PE_040-_fitas_reagentes.pdf.pdf",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44547313000130/compras/2026/90/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44547313000130/compras/2026/90/arquivos/3",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-05T15:53:58",
+        "cnpj": "44547313000130",
+        "anoCompra": 2026,
+        "sequencialCompra": 90,
+        "sequencialDocumento": 3,
+        "titulo": "Parecer_051-2026_-_PL_066-2026_-_Pregao_Eletronico.pdf",
+        "tipoDocumentoId": 16
+    }
+]

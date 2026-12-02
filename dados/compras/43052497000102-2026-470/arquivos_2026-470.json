@@ -1,0 +1,30 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/43052497000102/compras/2026/470/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/43052497000102/compras/2026/470/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-14T08:58:53",
+        "cnpj": "43052497000102",
+        "anoCompra": 2026,
+        "sequencialCompra": 470,
+        "sequencialDocumento": 1,
+        "titulo": "PUBLIC PREGAO NOVO CONSORCIO - 02-07 -  05-10-26.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/43052497000102/compras/2026/470/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/43052497000102/compras/2026/470/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-14T08:59:53",
+        "cnpj": "43052497000102",
+        "anoCompra": 2026,
+        "sequencialCompra": 470,
+        "sequencialDocumento": 2,
+        "titulo": "AVISO DE LICITACAO N 68_2026 , DE 9 DE SETEMBRO DE 2026.pdf",
+        "tipoDocumentoNome": "Ato que autoriza a Contratação Direta",
+        "tipoDocumentoDescricao": "Ato que autoriza a Contratação Direta",
+        "tipoDocumentoId": 20
+    }
+]

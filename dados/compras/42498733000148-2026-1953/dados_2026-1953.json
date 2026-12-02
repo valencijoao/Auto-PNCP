@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "42498733000148-1-001953/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98600105016892026",
+    "linkProcessoEletronico": "https://prefeitura.sei.rio/sip/login.php?sigla_orgao_sistema=PCRJ&sigla_sistema=SEI",
+    "anoCompra": 2026,
+    "sequencialCompra": 1953,
+    "numeroCompra": "1689",
+    "processo": "007100.017501/2026-93",
+    "orgaoEntidade": {
+        "cnpj": "42498733000148",
+        "razaoSocial": "MUNICIPIO DE RIO DE JANEIRO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "codigoUnidade": "986001",
+        "nomeUnidade": "MRJ-PREFEITURA MUNICIPAL DO RIO DE JANEIRO",
+        "codigoIbge": "3304557"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "codigo": 113,
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;"
+    },
+    "objetoCompra": "Gás para Solda Contínua, processo Mig. Mistura especial à base de Argônio, tendo composição de 18 à 25% de CO2 (Gás Carbônico) e de 82 à 75% à base de Argônio, acondicionado em cilindro de 10m3.",
+    "informacaoComplementar": "Gás para Solda Contínua, processo Mig. Mistura especial à base de Argônio, tendo composição de 18 à 25% de CO2 (Gás Carbônico) e de 82 à 75% à base de Argônio, acondicionado em cilindro de 10m3.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-25T10:10:00"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-25T10:10:00",
+    "dataAberturaProposta": "2026-09-28T09:00:00",
+    "dataEncerramentoProposta": "2026-10-08T13:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-25T10:10:00",
+    "dataAtualizacao": "2026-09-25T10:10:00",
+    "dataAtualizacaoGlobal": "2026-09-25T10:11:01",
+    "usuarioNome": "Compras.gov.br"
+}

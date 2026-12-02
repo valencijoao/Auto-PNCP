@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11355483000163/compras/2026/74/arquivos/1",
+        "tipoDocumentoId": 2,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11355483000163/compras/2026/74/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "11355483000163",
+        "anoCompra": 2026,
+        "sequencialCompra": 74,
+        "dataPublicacaoPncp": "2026-09-02T10:28:04",
+        "sequencialDocumento": 1,
+        "titulo": "Capa-Licitacao",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11355483000163/compras/2026/74/arquivos/2",
+        "tipoDocumentoId": 4,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11355483000163/compras/2026/74/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "11355483000163",
+        "anoCompra": 2026,
+        "sequencialCompra": 74,
+        "dataPublicacaoPncp": "2026-09-02T10:28:33",
+        "sequencialDocumento": 2,
+        "titulo": "TR_-_Oxigenio_31-08_ass1n4d0.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11355483000163/compras/2026/74/arquivos/3",
+        "tipoDocumentoId": 2,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11355483000163/compras/2026/74/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "11355483000163",
+        "anoCompra": 2026,
+        "sequencialCompra": 74,
+        "dataPublicacaoPncp": "2026-09-02T10:29:03",
+        "sequencialDocumento": 3,
+        "titulo": "ALTERACAO-PA_0332026--MINUTA-EDITAL-_1_.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 7704113.01,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "11308894000106-1-000116/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92715205000702026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 116,
+    "numeroCompra": "70",
+    "processo": "402740/2025",
+    "orgaoEntidade": {
+        "cnpj": "11308894000106",
+        "razaoSocial": "FUNDO MUNICIPAL DE SAUDE",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "codigoUnidade": "927152",
+        "nomeUnidade": "FUNDO MUNICIPAL DE SAUDE DE MACAE - RJ",
+        "ufSigla": "RJ",
+        "municipioNome": "Macaé",
+        "codigoIbge": "3302403"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para aquisição de reagentes para bioquímica clínica e reagentes de coagulação com cessão de equipamentos em regime de locação, visando atender as necessidades da Coordenadoria de Laboratórios de Análises Clínicas, vinculada à SECRETARIA MUNICIPAL DE SAÚDE- SEMUSA.",
+    "informacaoComplementar": "Em caso de divergência entre as especificações constantes do CATMAT/COMPRASNET e das especificações técnicas detalhadas, PREVALECERÃO os descritivos especificados nos Dados Adicionais.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-17T17:31:11"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-17T17:31:11",
+    "dataAberturaProposta": "2026-09-22T08:00:00",
+    "dataEncerramentoProposta": "2026-10-02T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-17T17:31:11",
+    "dataAtualizacao": "2026-09-21T16:09:28",
+    "dataAtualizacaoGlobal": "2026-09-21T16:09:28",
+    "usuarioNome": "Compras.gov.br"
+}

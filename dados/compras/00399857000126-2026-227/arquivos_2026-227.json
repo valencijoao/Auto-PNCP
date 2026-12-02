@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/227/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/227/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-28T08:16:27",
+        "cnpj": "00399857000126",
+        "anoCompra": 2026,
+        "sequencialCompra": 227,
+        "sequencialDocumento": 3,
+        "titulo": "Edital 90009 -2026 - Fornecimento de Caminhoes Diversos - GRR - SRP.zip",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoNome": "Edital"
+    }
+]

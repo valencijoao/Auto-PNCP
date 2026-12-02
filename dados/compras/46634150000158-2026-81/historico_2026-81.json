@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-03T16:27:34",
+        "categoriaLogManutencaoNome": "Contratação",
+        "usuarioNome": "Governançabrasil Tecnologia e Gestão em Serviços",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "46634150000158",
+        "compraAno": 2026,
+        "compraSequencial": 81,
+        "itemResultadoNumero": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-03T16:27:34",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "usuarioNome": "Governançabrasil Tecnologia e Gestão em Serviços",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "PE 0222026 OXIGENIO",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "46634150000158",
+        "compraAno": 2026,
+        "compraSequencial": 81,
+        "itemResultadoNumero": null
+    }
+]

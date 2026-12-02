@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18675934000199/compras/2026/110/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18675934000199/compras/2026/110/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "18675934000199",
+        "anoCompra": 2026,
+        "sequencialCompra": 110,
+        "dataPublicacaoPncp": "2026-11-09T14:50:05",
+        "sequencialDocumento": 1,
+        "titulo": "AVISO_D_ELICITACAO_PRC_272_26_0001",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18675934000199/compras/2026/110/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18675934000199/compras/2026/110/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "18675934000199",
+        "anoCompra": 2026,
+        "sequencialCompra": 110,
+        "dataPublicacaoPncp": "2026-11-09T14:50:06",
+        "sequencialDocumento": 2,
+        "titulo": "EDITAL_MODELO_1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18675934000199/compras/2026/110/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18675934000199/compras/2026/110/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "18675934000199",
+        "anoCompra": 2026,
+        "sequencialCompra": 110,
+        "dataPublicacaoPncp": "2026-11-09T14:50:07",
+        "sequencialDocumento": 3,
+        "titulo": "ANEXO_II_PROPOSTA_FINAL",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

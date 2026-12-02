@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 31426.62,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "78680337000770-1-000327/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92609706000582026",
+    "linkProcessoEletronico": "https://www.eprotocolo.pr.gov.br/spiweb/alterarDadosProcessoDigital.do?action=alterarDadosProcesso",
+    "anoCompra": 2026,
+    "sequencialCompra": 327,
+    "numeroCompra": "58",
+    "processo": "26.295.237-1",
+    "orgaoEntidade": {
+        "cnpj": "78680337000770",
+        "razaoSocial": "UNIVERSIDADE ESTADUAL DO OESTE DO PARANA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "926097",
+        "nomeUnidade": "UNIVERSIDADE EST OESTE DO PARANA (REITORIA)",
+        "ufSigla": "PR",
+        "municipioNome": "Cascavel",
+        "codigoIbge": "4104808"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "codigo": 19
+    },
+    "objetoCompra": "Aquisição de recarga de gases especiais para uso em laboratório, demais especificações conforme disposto em documento anexo:\n\"Gás Acetileno\" ; \"Hidrogênio N50 ou 5.0\" ; \"Nitrogênio N50 ou 5.0\" ; \"Gás, TIPO: Óxido nitroso\" ; \"Ar Sintético 5.0\" ; \"Gás Hélio 5.0 Analítico\" ; \"Gás Argônio 5.0\" ; \"Oxigênio medicinal comprimido\".",
+    "informacaoComplementar": "A entrega deverá ser de acordo com a necessidade de reposição do órgão conforme os cilindros em uso forem esvaziando a empresa será comunicada para que realize a recarga/ troca do cilindro correspondente.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-18T17:09:09"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-18T17:09:09",
+    "dataAberturaProposta": "2026-08-19T08:00:00",
+    "dataEncerramentoProposta": "2026-08-24T08:29:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-18T17:09:09",
+    "dataAtualizacao": "2026-08-18T17:09:09",
+    "dataAtualizacaoGlobal": "2026-08-18T17:10:11",
+    "usuarioNome": "Compras.gov.br"
+}

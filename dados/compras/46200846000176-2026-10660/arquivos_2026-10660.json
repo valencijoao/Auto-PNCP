@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46200846000176/compras/2026/10660/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46200846000176/compras/2026/10660/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "46200846000176",
+        "anoCompra": 2026,
+        "sequencialCompra": 10660,
+        "dataPublicacaoPncp": "2026-11-04T11:33:22",
+        "sequencialDocumento": 1,
+        "titulo": "Pregao Eletronico 90070-2026 - Aquisicao de caminhoes de lixo - Edital.zip",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

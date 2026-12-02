@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 64089.48,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "62070362000106-1-000572/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=37330105003312026",
+    "linkProcessoEletronico": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnetweb/seguro/governo/configuracao?identificador=37330105003312026",
+    "anoCompra": 2026,
+    "sequencialCompra": 572,
+    "numeroCompra": "331",
+    "processo": "10024357",
+    "orgaoEntidade": {
+        "cnpj": "62070362000106",
+        "razaoSocial": "(UO) ESP-CIA.DO METROPOLIT DE SAO PAULO-METRO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "373301",
+        "nomeUnidade": "ESP-CIA. METROPOLITANA DE SAO PAULO-METRO",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Fonte de Alimentação",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-10T08:55:14"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-10T08:55:14",
+    "dataAberturaProposta": "2026-09-14T08:00:00",
+    "dataEncerramentoProposta": "2026-09-29T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-10T08:55:14",
+    "dataAtualizacao": "2026-09-10T08:55:14",
+    "dataAtualizacaoGlobal": "2026-09-10T08:56:14",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/17754136000190/compras/2026/255/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17754136000190/compras/2026/255/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "17754136000190",
+        "anoCompra": 2026,
+        "sequencialCompra": 255,
+        "dataPublicacaoPncp": "2026-11-10T09:57:07",
+        "sequencialDocumento": 1,
+        "titulo": "pregaoe0542026concentradoresdeoxigenioassinado.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

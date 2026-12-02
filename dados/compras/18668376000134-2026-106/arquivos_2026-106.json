@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18668376000134/compras/2026/106/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18668376000134/compras/2026/106/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-12T13:39:35",
+        "cnpj": "18668376000134",
+        "anoCompra": 2026,
+        "sequencialCompra": 106,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_PRC_123_2026_PE_069_2026_BIPAP_CPAP.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

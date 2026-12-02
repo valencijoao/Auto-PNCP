@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 65485.84,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "22040711000122-1-000068/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92914605000322026",
+    "linkProcessoEletronico": "https://www.saaelambari.mg.gov.br",
+    "anoCompra": 2026,
+    "sequencialCompra": 68,
+    "numeroCompra": "32",
+    "processo": "068/2026",
+    "orgaoEntidade": {
+        "cnpj": "22040711000122",
+        "razaoSocial": "SERVICO AUTONOMO DE AGUA E ESGOTO",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Lambari",
+        "codigoIbge": "3137809",
+        "codigoUnidade": "929146",
+        "nomeUnidade": "SERVIÇO AUTONOMO DE AGUA E ESGOTO DE LAMBARI"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Escolha da proposta mais vantajosa para futura e eventual aquisição de inversores de frequência para acionamento, controle e proteção de motores elétricos aplicados em sistemas de bombeamento tipo booster do sistema público de abastecimento de água do SAAE de Lambari/MG, incluindo fornecimento dos equipamentos, módulos plug-in de expansão compatíveis, acessórios necessários à instalação, documentação técnica, manuais, garantia mínima de 12 meses e assistência técnica",
+    "informacaoComplementar": "Em caso de divergência entre as especificações do objeto descritas na relação de itens do site https://www.gov.br/compras/pt-br e as especificações constantes no Anexo I - Termo de Referência, o licitante deverá obedecer à descrição do Anexo I - Termo de Referência",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-05T14:28:40"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-05T14:28:40",
+    "dataAberturaProposta": "2026-10-06T08:00:00",
+    "dataEncerramentoProposta": "2026-10-20T08:31:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-05T14:28:40",
+    "dataAtualizacao": "2026-10-05T14:28:40",
+    "dataAtualizacaoGlobal": "2026-10-05T14:29:41",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 5284.8,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "48031918000124-1-003441/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=10231506003002026",
+    "linkProcessoEletronico": "https://sistemas.unesp.br/sigad/pages/externo/comunicado-pe.xhtml?unidade=ibb",
+    "anoCompra": 2026,
+    "sequencialCompra": 3441,
+    "numeroCompra": "300",
+    "processo": "1069/2026-IBB",
+    "orgaoEntidade": {
+        "cnpj": "48031918000124",
+        "razaoSocial": "UNIVERSIDADE ESTADUAL PAULISTA JULIO DE MESQUITA FILHO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Botucatu",
+        "codigoIbge": "3507506",
+        "nomeUnidade": "ESP-UNESP-INSTITUTO DE BIOCIENCIAS-C.BOTUCATU",
+        "codigoUnidade": "102315"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "codigo": 19
+    },
+    "objetoCompra": "Aquisição de testes de água para piscicultura",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-18T08:27:15"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-18T08:27:14",
+    "dataAberturaProposta": "2026-11-18T08:35:00",
+    "dataEncerramentoProposta": "2026-11-26T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-18T08:27:14",
+    "dataAtualizacao": "2026-11-18T08:27:14",
+    "dataAtualizacaoGlobal": "2026-11-18T08:28:16",
+    "usuarioNome": "Compras.gov.br"
+}

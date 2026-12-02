@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1260257.25,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "15180714000104-1-000244/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15303805001982026",
+    "linkProcessoEletronico": "https://sipac.ufba.br/public/jsp/processos/processo_detalhado.jsf?id=1417778",
+    "anoCompra": 2026,
+    "sequencialCompra": 244,
+    "numeroCompra": "198",
+    "processo": "23066.029375/2026-30",
+    "orgaoEntidade": {
+        "cnpj": "15180714000104",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DA BAHIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Bahia",
+        "ufSigla": "BA",
+        "municipioNome": "Salvador",
+        "codigoIbge": "2927408",
+        "codigoUnidade": "153038",
+        "nomeUnidade": "UNIVERSIDADE FEDERAL DA BAHIA-UF/BA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preços para Eventual contratação de empresa para prestação de serviços de tradução e interpretação simultânea e consecutiva, revisão de textos, editoração e publicação eletrônica, contemplando também a locação de equipamentos de sonorização e infraestrutura de tradução, destinados ao atendimento das demandas acadêmicas e administrativas da Universidade Federal da Bahia (UFBA).\n",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-14T04:00:14"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-14T04:00:14",
+    "dataAberturaProposta": "2026-10-14T08:00:00",
+    "dataEncerramentoProposta": "2026-10-29T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-14T04:00:14",
+    "dataAtualizacao": "2026-10-14T04:00:14",
+    "dataAtualizacaoGlobal": "2026-10-14T04:01:12",
+    "usuarioNome": "Compras.gov.br"
+}

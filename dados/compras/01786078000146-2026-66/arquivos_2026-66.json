@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01786078000146/compras/2026/66/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01786078000146/compras/2026/66/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-24T11:56:53",
+        "cnpj": "01786078000146",
+        "anoCompra": 2026,
+        "sequencialCompra": 66,
+        "sequencialDocumento": 1,
+        "titulo": "30 - PE n  282-2026 - Aquisicao de 01 Sistema de Nobreak - UPS.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

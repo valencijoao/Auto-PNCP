@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-08-14T10:58:13",
+        "compraAno": 2026,
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "18300996000116",
+        "compraSequencial": 8,
+        "itemNumero": null,
+        "itemResultadoNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-08-14T10:58:13",
+        "compraAno": 2026,
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "itemResultadoSequencial": null,
+        "compraOrgaoCnpj": "18300996000116",
+        "compraSequencial": 8,
+        "itemNumero": null,
+        "itemResultadoNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "EDITAL.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

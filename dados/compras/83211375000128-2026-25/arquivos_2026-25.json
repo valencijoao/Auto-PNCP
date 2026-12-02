@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83211375000128/compras/2026/25/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83211375000128/compras/2026/25/arquivos/1",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-25T11:59:07",
+        "cnpj": "83211375000128",
+        "anoCompra": 2026,
+        "sequencialCompra": 25,
+        "sequencialDocumento": 1,
+        "titulo": "Edital_Oxigenio.pdf",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoNome": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83211375000128/compras/2026/25/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83211375000128/compras/2026/25/arquivos/2",
+        "tipoDocumentoId": 16,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-25T11:59:42",
+        "cnpj": "83211375000128",
+        "anoCompra": 2026,
+        "sequencialCompra": 25,
+        "sequencialDocumento": 2,
+        "titulo": "ETP001.pdf",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoNome": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83211375000128/compras/2026/25/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83211375000128/compras/2026/25/arquivos/3",
+        "tipoDocumentoId": 16,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-25T11:59:47",
+        "cnpj": "83211375000128",
+        "anoCompra": 2026,
+        "sequencialCompra": 25,
+        "sequencialDocumento": 3,
+        "titulo": "DFD001.pdf",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoNome": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83211375000128/compras/2026/25/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83211375000128/compras/2026/25/arquivos/4",
+        "tipoDocumentoId": 16,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-25T11:59:50",
+        "cnpj": "83211375000128",
+        "anoCompra": 2026,
+        "sequencialCompra": 25,
+        "sequencialDocumento": 4,
+        "titulo": "Parecer_Juridico_-_Minuta_de_Edital_-_Preg_o_SRP_-_Servi_os_de_fornecimento_de_oxig_nio_medicina.pdf",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoNome": "Outros Documentos"
+    }
+]

@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46200846000176/compras/2026/9569/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46200846000176/compras/2026/9569/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-29T08:22:49",
+        "cnpj": "46200846000176",
+        "anoCompra": 2026,
+        "sequencialCompra": 9569,
+        "sequencialDocumento": 1,
+        "titulo": "Pregao Eletronico 90059-2026 - Rada Fixo - Edital.zip",
+        "tipoDocumentoId": 2
+    }
+]

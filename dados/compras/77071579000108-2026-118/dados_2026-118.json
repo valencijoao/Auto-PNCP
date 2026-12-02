@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 7396132.4,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "77071579000108-1-000118/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92865805000232026",
+    "linkProcessoEletronico": "https://www.eprotocolo.pr.gov.br",
+    "anoCompra": 2026,
+    "sequencialCompra": 118,
+    "numeroCompra": "23",
+    "processo": "26.377.573-2",
+    "orgaoEntidade": {
+        "cnpj": "77071579000108",
+        "razaoSocial": "SECRETARIA DE ESTADO DA ADMINISTRACAO E DA PREVIDENCIA - SEAP",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "928658",
+        "nomeUnidade": "SECRETARIA DE ESTADO DA ADMINISTRAÇAO PREV.",
+        "ufSigla": "PR",
+        "municipioNome": "Curitiba",
+        "codigoIbge": "4106902"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "A presente licitação tem por objeto a aquisição de VEÍCULOS PESADOS, TIPO CAMINHÃO, conforme\nespecificações técnicas detalhadas abaixo, destinadas ao uso do Instituto de Desenvolvimento Rural\ndo Paraná – IAPAR – EMATER.",
+    "informacaoComplementar": "Foram utilizados código CATMAT genérico para todos os itens dessa licitação, onde, para fins de cadastro de proposta deverá ser levado em consideração o descritivo e as especificações técnicas contidos no termo de referência, no Anexo I do Edital e Anexo VI - Locais de Entrega do Edital.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-18T15:06:54"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-18T15:06:53",
+    "dataAberturaProposta": "2026-09-22T10:00:00",
+    "dataEncerramentoProposta": "2026-10-05T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-18T15:06:53",
+    "dataAtualizacao": "2026-09-18T15:06:53",
+    "dataAtualizacaoGlobal": "2026-09-18T15:07:55",
+    "usuarioNome": "Compras.gov.br"
+}

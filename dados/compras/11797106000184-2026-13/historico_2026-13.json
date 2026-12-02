@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-19T16:24:44",
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "categoriaLogManutencaoNome": "Contratação",
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemNumero": null,
+        "compraOrgaoCnpj": "11797106000184",
+        "compraAno": 2026,
+        "compraSequencial": 13,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-19T16:24:44",
+        "usuarioNome": "Bolsa Nacional De Compras - BNC",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Edital__Prego_Eletrnico_SRP_n_9.2026023",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "itemNumero": null,
+        "compraOrgaoCnpj": "11797106000184",
+        "compraAno": 2026,
+        "compraSequencial": 13,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

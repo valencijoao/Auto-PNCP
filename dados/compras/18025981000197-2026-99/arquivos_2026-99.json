@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18025981000197/compras/2026/99/arquivos/1",
+        "tipoDocumentoId": 2,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18025981000197/compras/2026/99/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-04T09:03:53",
+        "cnpj": "18025981000197",
+        "anoCompra": 2026,
+        "sequencialCompra": 99,
+        "sequencialDocumento": 1,
+        "titulo": "Edital_mat_medico",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18025981000197/compras/2026/99/arquivos/2",
+        "tipoDocumentoId": 16,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18025981000197/compras/2026/99/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-04T09:05:12",
+        "cnpj": "18025981000197",
+        "anoCompra": 2026,
+        "sequencialCompra": 99,
+        "sequencialDocumento": 2,
+        "titulo": "MODELO_DE_DECLARAO_UNIFICADA",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18025981000197/compras/2026/99/arquivos/3",
+        "tipoDocumentoId": 16,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18025981000197/compras/2026/99/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-04T09:06:04",
+        "cnpj": "18025981000197",
+        "anoCompra": 2026,
+        "sequencialCompra": 99,
+        "sequencialDocumento": 3,
+        "titulo": "PREO_MEDIO",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18025981000197/compras/2026/99/arquivos/4",
+        "tipoDocumentoId": 16,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18025981000197/compras/2026/99/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-04T09:06:13",
+        "cnpj": "18025981000197",
+        "anoCompra": 2026,
+        "sequencialCompra": 99,
+        "sequencialDocumento": 4,
+        "titulo": "TR_Fitas_e_soro_A_1",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18025981000197/compras/2026/99/arquivos/5",
+        "tipoDocumentoId": 16,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18025981000197/compras/2026/99/arquivos/5",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-04T09:06:18",
+        "cnpj": "18025981000197",
+        "anoCompra": 2026,
+        "sequencialCompra": 99,
+        "sequencialDocumento": 5,
+        "titulo": "MODELO_DE_PROPOSTA",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]

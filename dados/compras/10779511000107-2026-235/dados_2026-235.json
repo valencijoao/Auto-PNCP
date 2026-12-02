@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 9399.52,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "10779511000107-1-000235/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15813906004282026",
+    "linkProcessoEletronico": "https://suap.iff.edu.br/processo_eletronico/processo/258910/",
+    "anoCompra": 2026,
+    "sequencialCompra": 235,
+    "numeroCompra": "428",
+    "processo": "158139",
+    "orgaoEntidade": {
+        "cnpj": "10779511000107",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA FLUMINENSE.",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Campos dos Goytacazes",
+        "codigoUnidade": "158139",
+        "nomeUnidade": "INST.FED.DE EDUC.,CIENC.E TEC.FLUMINENSE",
+        "codigoIbge": "3301009"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "codigo": 19
+    },
+    "objetoCompra": "Aquisição de gases especiais e industriais, incluindo a realização de testes hidrostáticos e a requalificação de cilindros",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-30T11:48:04"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-30T11:48:04",
+    "dataAberturaProposta": "2026-11-09T08:00:00",
+    "dataEncerramentoProposta": "2026-11-16T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-30T11:48:04",
+    "dataAtualizacao": "2026-10-30T11:48:04",
+    "dataAtualizacaoGlobal": "2026-10-30T11:49:08",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 29014746.72,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "75771253000168-1-000298/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98742505000312026",
+    "linkProcessoEletronico": "https://apucarana.atende.net/?pg=transparencia#!/",
+    "anoCompra": 2026,
+    "sequencialCompra": 298,
+    "numeroCompra": "31",
+    "processo": "62311",
+    "orgaoEntidade": {
+        "cnpj": "75771253000168",
+        "razaoSocial": "MUNICIPIO DE APUCARANA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Apucarana",
+        "codigoIbge": "4101408",
+        "codigoUnidade": "987425",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE APUCARANA/PR"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "codigo": 113,
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;"
+    },
+    "objetoCompra": "Registro de preços para aquisição de Caminhões zero quilômetros para atendimento às demandas operacionais da Secretaria Municipal de Serviços Públicos",
+    "informacaoComplementar": "Em caso de discordância existente entre as especificações deste objeto descrito no Comprasgovernamentais (CATMAT) e as especificações constantes deste edital, prevalecerão a do edital.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-23T15:43:53"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-23T15:43:53",
+    "dataAberturaProposta": "2026-09-23T16:24:00",
+    "dataEncerramentoProposta": "2026-10-06T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-23T15:43:53",
+    "dataAtualizacao": "2026-09-23T15:43:53",
+    "dataAtualizacaoGlobal": "2026-09-23T15:44:55",
+    "usuarioNome": "Compras.gov.br"
+}

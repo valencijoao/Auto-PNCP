@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01606606000138/compras/2026/7/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01606606000138/compras/2026/7/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-21T12:14:36",
+        "cnpj": "01606606000138",
+        "anoCompra": 2026,
+        "sequencialCompra": 7,
+        "sequencialDocumento": 1,
+        "titulo": "edital_selecao_publica_18193_2025_grupo_gerador.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01606606000138/compras/2026/7/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01606606000138/compras/2026/7/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-21T12:15:53",
+        "cnpj": "01606606000138",
+        "anoCompra": 2026,
+        "sequencialCompra": 7,
+        "sequencialDocumento": 2,
+        "titulo": "anexo I_termo_de_referencia_18193.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01606606000138/compras/2026/7/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01606606000138/compras/2026/7/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-21T12:15:54",
+        "cnpj": "01606606000138",
+        "anoCompra": 2026,
+        "sequencialCompra": 7,
+        "sequencialDocumento": 3,
+        "titulo": "anexo iv_minuta contrato_18193_2025_grupo_gerador.pdf",
+        "tipoDocumentoNome": "Minuta do Contrato",
+        "tipoDocumentoDescricao": "Minuta do Contrato",
+        "tipoDocumentoId": 3
+    }
+]

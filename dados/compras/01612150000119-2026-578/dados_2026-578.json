@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 18344.01,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "01612150000119-1-000578/2026",
+    "linkSistemaOrigem": "",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 578,
+    "numeroCompra": "33",
+    "processo": "1235/2026",
+    "orgaoEntidade": {
+        "cnpj": "01612150000119",
+        "razaoSocial": "MUNICIPIO DE JUMIRIM",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Jumirim",
+        "nomeUnidade": "SECRETARIA DE SAÚDE E VIGILÂNCIA SANITÁ",
+        "codigoUnidade": "21.2026",
+        "codigoIbge": "3525854"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": "",
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de concentrador de oxigênio conforme condições, quantidade e demais especificações constantes neste\r\nTermo de Referência.",
+    "informacaoComplementar": "Aquisição de concentrador de oxigênio",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-13T14:17:14"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-13T14:17:14",
+    "dataAberturaProposta": "2026-11-13T14:00:00",
+    "dataEncerramentoProposta": "2026-12-01T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-13T14:17:14",
+    "dataAtualizacao": "2026-11-13T14:17:14",
+    "dataAtualizacaoGlobal": "2026-11-13T14:17:14",
+    "usuarioNome": "JL Alves Gestão"
+}

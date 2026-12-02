@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 4600000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "25648387000118-1-000195/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15404305010622026",
+    "linkProcessoEletronico": "https://sei.ufu.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?iI3OtHvPArITY997V09rhsSkbDKbaYSycOHqqF2xsM0IaDkkEyJpus7kCPb435VNEAb16AAxmJKUdrsNWVIqQzyxpDpXdsapeMyDEP_ORoqyPIsoWkjanuS3owC_mRYV",
+    "anoCompra": 2026,
+    "sequencialCompra": 195,
+    "numeroCompra": "1062",
+    "processo": "23117.025408/2026-20",
+    "orgaoEntidade": {
+        "cnpj": "25648387000118",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DE UBERLANDIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Uberlândia",
+        "codigoUnidade": "154043",
+        "nomeUnidade": "FUNDACAO UNIVERSIDADE FEDERAL DE UBERLANDIA",
+        "codigoIbge": "3170206"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de veículos, tipo Van, com acessibilidade para cadeirante.",
+    "informacaoComplementar": "O edital e os demais anexos encontram-se disponíveis em www.licitacoes.ufu.br \n\n ",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-30T04:00:12"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-30T04:00:11",
+    "dataAberturaProposta": "2026-11-06T09:00:00",
+    "dataEncerramentoProposta": "2026-11-18T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-30T04:00:11",
+    "dataAtualizacao": "2026-11-06T04:04:14",
+    "dataAtualizacaoGlobal": "2026-11-06T04:04:14",
+    "usuarioNome": "Compras.gov.br"
+}

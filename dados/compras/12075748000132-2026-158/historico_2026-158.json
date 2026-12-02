@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-11-09T16:29:52",
+        "compraOrgaoCnpj": "12075748000132",
+        "categoriaLogManutencaoNome": "Contratação",
+        "compraAno": 2026,
+        "usuarioNome": "IPM Sistemas",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraSequencial": 158,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-11-09T16:29:53",
+        "compraOrgaoCnpj": "12075748000132",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "compraAno": 2026,
+        "usuarioNome": "IPM Sistemas",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "60 Eletronico Edital 0060 2026 ePAL 0083 Veiculos Eletricos.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraSequencial": 158,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

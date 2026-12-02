@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/27470897000173/compras/2026/44/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27470897000173/compras/2026/44/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-20T15:27:21",
+        "cnpj": "27470897000173",
+        "anoCompra": 2026,
+        "sequencialCompra": 44,
+        "sequencialDocumento": 1,
+        "titulo": "Capa-Licitacao.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoNome": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/27470897000173/compras/2026/44/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27470897000173/compras/2026/44/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-20T15:27:23",
+        "cnpj": "27470897000173",
+        "anoCompra": 2026,
+        "sequencialCompra": 44,
+        "sequencialDocumento": 2,
+        "titulo": "Edital.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoNome": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/27470897000173/compras/2026/44/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27470897000173/compras/2026/44/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-20T15:27:24",
+        "cnpj": "27470897000173",
+        "anoCompra": 2026,
+        "sequencialCompra": 44,
+        "sequencialDocumento": 3,
+        "titulo": "Termo_de_Referencia_de_viaturas_descaracterizadas_ajustado_no_quantitativo.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoNome": "Outros Documentos"
+    }
+]

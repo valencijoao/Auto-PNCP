@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 407489.76,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "11944899000206-1-000041/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=93205105000082026",
+    "linkProcessoEletronico": "https://sei.pe.gov.br/sei/modulos/pesquisa/md_pesq_processo_pesquisar.php?acao_externa=protocolo_pesquisar&acao_origem_externa=protocolo_pesquisar&id_orgao_acesso_externo=0",
+    "anoCompra": 2026,
+    "sequencialCompra": 41,
+    "numeroCompra": "8",
+    "processo": "0047.2026.CPLI-SIRH.PE",
+    "orgaoEntidade": {
+        "cnpj": "11944899000206",
+        "razaoSocial": "INSTITUTO DE RECURSOS HUMANOS DE PERNAMBUCO - IRH-PE",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pernambuco",
+        "codigoUnidade": "932051",
+        "nomeUnidade": "EPE-SISTEMA DE ASSIST. A SAUDE DOS SER.ESTADO",
+        "ufSigla": "PE",
+        "municipioNome": "Recife",
+        "codigoIbge": "2611606"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de prestação de serviços de empresa Especializada em Locação de Módulos de Ar Comprimido Medicinal e Vácuo Clínico, contemplando instalação, comissionamento, manutenção preventiva e corretiva, suporte técnico especializado e garantia de pleno funcionamento dos equipamentos, visando atender as necessidades do Hospital dos Servidores do Estado de Pernambuco – HSE PE",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-25T10:34:10"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-25T10:34:09",
+    "dataAberturaProposta": "2026-08-26T08:00:00",
+    "dataEncerramentoProposta": "2026-09-10T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-25T10:34:09",
+    "dataAtualizacao": "2026-08-25T10:34:09",
+    "dataAtualizacaoGlobal": "2026-08-25T10:35:11",
+    "usuarioNome": "Compras.gov.br"
+}

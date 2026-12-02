@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-17T10:11:56",
+        "compraOrgaoCnpj": "06021810000100",
+        "compraAno": 2026,
+        "compraSequencial": 121,
+        "itemResultadoNumero": null,
+        "usuarioNome": "STARTGOV SOLUCOES EM TECNOLOGIA LTDA",
+        "itemResultadoSequencial": null,
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-17T10:11:56",
+        "compraOrgaoCnpj": "06021810000100",
+        "compraAno": 2026,
+        "compraSequencial": 121,
+        "itemResultadoNumero": null,
+        "usuarioNome": "STARTGOV SOLUCOES EM TECNOLOGIA LTDA",
+        "itemResultadoSequencial": null,
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Edital PE SRP no 050-2026 - Aquisicao de Van",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1265876.61,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "18691766000125-1-000076/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98467305000312026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 76,
+    "numeroCompra": "31",
+    "processo": "344/2026",
+    "orgaoEntidade": {
+        "cnpj": "18691766000125",
+        "razaoSocial": "MUNICIPIO DE ITATIAIUCU",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "codigoUnidade": "984673",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE ITATIAIUCU - MG",
+        "ufSigla": "MG",
+        "municipioNome": "Itatiaiuçu",
+        "codigoIbge": "3133709"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição (art. 6º, X da Lei nº 14.133, de 01 de abril de 2021) de vans escolares, para atender as demandas da Secretaria Municipal de Educação, para ampla concorrência, observados os prazos máximos para fornecimento, as especificações técnicas e parâmetros mínimos de desempenho e qualidade definidos nos termos e condições descritos e especificados no edital e no Termo de Referência (Anexo I).",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-10T14:58:27"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-10T14:58:26",
+    "dataAberturaProposta": "2026-09-11T08:30:00",
+    "dataEncerramentoProposta": "2026-09-23T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-10T14:58:26",
+    "dataAtualizacao": "2026-09-10T14:58:26",
+    "dataAtualizacaoGlobal": "2026-09-10T14:59:27",
+    "usuarioNome": "Compras.gov.br"
+}

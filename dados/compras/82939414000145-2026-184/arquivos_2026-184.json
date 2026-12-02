@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/82939414000145/compras/2026/184/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82939414000145/compras/2026/184/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "cnpj": "82939414000145",
+        "anoCompra": 2026,
+        "sequencialCompra": 184,
+        "dataPublicacaoPncp": "2026-11-11T09:06:28",
+        "sequencialDocumento": 1,
+        "titulo": "Estudo Técnico Preliminar",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/82939414000145/compras/2026/184/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82939414000145/compras/2026/184/arquivos/2",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "statusAtivo": true,
+        "cnpj": "82939414000145",
+        "anoCompra": 2026,
+        "sequencialCompra": 184,
+        "dataPublicacaoPncp": "2026-11-11T09:06:29",
+        "sequencialDocumento": 2,
+        "titulo": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/82939414000145/compras/2026/184/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82939414000145/compras/2026/184/arquivos/3",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "cnpj": "82939414000145",
+        "anoCompra": 2026,
+        "sequencialCompra": 184,
+        "dataPublicacaoPncp": "2026-11-11T09:06:30",
+        "sequencialDocumento": 3,
+        "titulo": "Edital PE nº 0070/2026 PMC",
+        "tipoDocumentoId": 2
+    }
+]

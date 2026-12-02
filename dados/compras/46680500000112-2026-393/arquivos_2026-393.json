@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46680500000112/compras/2026/393/arquivos/1",
+        "tipoDocumentoId": 2,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46680500000112/compras/2026/393/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "46680500000112",
+        "anoCompra": 2026,
+        "sequencialCompra": 393,
+        "dataPublicacaoPncp": "2026-10-29T09:20:35",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46680500000112/compras/2026/393/arquivos/2",
+        "tipoDocumentoId": 4,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46680500000112/compras/2026/393/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "46680500000112",
+        "anoCompra": 2026,
+        "sequencialCompra": 393,
+        "dataPublicacaoPncp": "2026-10-29T09:20:52",
+        "sequencialDocumento": 2,
+        "titulo": "TR",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46680500000112/compras/2026/393/arquivos/3",
+        "tipoDocumentoId": 10,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46680500000112/compras/2026/393/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "46680500000112",
+        "anoCompra": 2026,
+        "sequencialCompra": 393,
+        "dataPublicacaoPncp": "2026-10-29T09:20:53",
+        "sequencialDocumento": 3,
+        "titulo": "DFD",
+        "tipoDocumentoNome": "Documento de Formalização da Demanda - DFD",
+        "tipoDocumentoDescricao": "Documento de Formalização da Demanda - DFD"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/46680500000112/compras/2026/393/arquivos/4",
+        "tipoDocumentoId": 7,
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46680500000112/compras/2026/393/arquivos/4",
+        "statusAtivo": true,
+        "cnpj": "46680500000112",
+        "anoCompra": 2026,
+        "sequencialCompra": 393,
+        "dataPublicacaoPncp": "2026-10-29T09:21:07",
+        "sequencialDocumento": 4,
+        "titulo": "ETP",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    }
+]

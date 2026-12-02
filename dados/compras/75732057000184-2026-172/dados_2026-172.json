@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 2397000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "75732057000184-1-000172/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98747105001272026",
+    "linkProcessoEletronico": "https://cambe-e2.ciga.sc.gov.br/#/processo/417fe046-6ec8-4836-ac09-6d8a01d0a0c3",
+    "anoCompra": 2026,
+    "sequencialCompra": 172,
+    "numeroCompra": "127",
+    "processo": "168/2026",
+    "orgaoEntidade": {
+        "cnpj": "75732057000184",
+        "poderId": "N",
+        "esferaId": "M",
+        "razaoSocial": "MUNICIPIO DE CAMBE"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Cambé",
+        "codigoIbge": "4103701",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE CAMBE - PR",
+        "codigoUnidade": "987471"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de pessoa jurídica para fornecimento de 03 (três) caminhões caçambas basculantes, para atender às necessidades da Secretaria Municipal de Agricultura e Meio Ambiente - Convênio nº443/2025 - SEAB.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-06T13:16:07"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-06T13:16:07"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-06T13:16:07",
+    "dataAberturaProposta": "2026-11-09T09:00:00",
+    "dataEncerramentoProposta": "2026-11-19T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-06T13:16:07",
+    "dataAtualizacao": "2026-11-06T13:16:07",
+    "dataAtualizacaoGlobal": "2026-11-06T13:17:08",
+    "usuarioNome": "Compras.gov.br"
+}

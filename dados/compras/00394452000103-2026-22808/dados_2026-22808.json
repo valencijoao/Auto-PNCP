@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 3519798.68,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394452000103-1-022808/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16017105001442026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 22808,
+    "numeroCompra": "144",
+    "processo": "64046.005052/2026-76",
+    "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "razaoSocial": "COMANDO DO EXERCITO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pará",
+        "ufSigla": "PA",
+        "municipioNome": "Santarém",
+        "codigoUnidade": "160171",
+        "nomeUnidade": "8 BATALHAO DE ENGENHARIA DE CONSTRUCAO",
+        "codigoIbge": "1506807"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de preços para eventual aquisição de 02 (dois) caminhões equipados com unidade móvel de hidrossemeadura, para atender às obras da BR-156/AP (8º BEC). Republicação do item 02 do Pregão 132/2026, anulado em 01/10/2026 por vício no Anexo I.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-23T04:00:15"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-23T04:00:14",
+    "dataAberturaProposta": "2026-10-23T09:30:00",
+    "dataEncerramentoProposta": "2026-11-09T09:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-23T04:00:14",
+    "dataAtualizacao": "2026-10-23T04:00:14",
+    "dataAtualizacaoGlobal": "2026-10-23T04:01:56",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-16T11:18:13",
+        "itemNumero": null,
+        "documentoTitulo": null,
+        "documentoTipo": null,
+        "compraOrgaoCnpj": "42774281000180",
+        "compraSequencial": 40,
+        "itemResultadoNumero": null,
+        "compraAno": 2026,
+        "itemResultadoSequencial": null,
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "tipoLogManutencaoNome": "Inclusão",
+        "documentoSequencial": null,
+        "categoriaLogManutencaoNome": "Contratação"
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-16T11:18:13",
+        "itemNumero": null,
+        "documentoTitulo": "EDITAL_OXIGENIO_MEDICINAL.pdf",
+        "documentoTipo": "Edital",
+        "compraOrgaoCnpj": "42774281000180",
+        "compraSequencial": 40,
+        "itemResultadoNumero": null,
+        "compraAno": 2026,
+        "itemResultadoSequencial": null,
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "tipoLogManutencaoNome": "Inclusão",
+        "documentoSequencial": 1,
+        "categoriaLogManutencaoNome": "Documento de Contratação"
+    }
+]

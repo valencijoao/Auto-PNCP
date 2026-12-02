@@ -1,0 +1,30 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44937365000112/compras/2026/147/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44937365000112/compras/2026/147/arquivos/1",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-04T16:56:50",
+        "cnpj": "44937365000112",
+        "anoCompra": 2026,
+        "sequencialCompra": 147,
+        "sequencialDocumento": 1,
+        "titulo": "PREGAO_ELETRONICO_N_0932026__REAGENTES_GASOMETRIA.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44937365000112/compras/2026/147/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44937365000112/compras/2026/147/arquivos/2",
+        "tipoDocumentoId": 16,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-04T16:57:30",
+        "cnpj": "44937365000112",
+        "anoCompra": 2026,
+        "sequencialCompra": 147,
+        "sequencialDocumento": 2,
+        "titulo": "ANEXOS.rar",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]

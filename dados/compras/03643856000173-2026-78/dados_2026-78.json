@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 41242.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "03643856000173-1-000078/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92648305000392026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 78,
+    "numeroCompra": "39",
+    "processo": "004001-10840",
+    "orgaoEntidade": {
+        "cnpj": "03643856000173",
+        "razaoSocial": "SERVICO SOCIAL DO COMERCIO - ADMINISTRACAO REGIONAL NO ESTADO DE MINAS GERAIS",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Belo Horizonte",
+        "nomeUnidade": "SERVICO SOCIAL DO COMERCIO - SESC AR/MG",
+        "codigoIbge": "3106200",
+        "codigoUnidade": "926483"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de equipamentos para realização de exames oftalmológicos para as unidades móveis MedSesc Oftalmologia do Sesc em Minas.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-27T16:21:18"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-27T16:21:17",
+    "dataAberturaProposta": "2026-10-29T09:00:00",
+    "dataEncerramentoProposta": "2026-11-12T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-27T16:21:17",
+    "dataAtualizacao": "2026-10-27T16:21:17",
+    "dataAtualizacaoGlobal": "2026-10-27T16:22:18",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76020452000105/compras/2026/240/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76020452000105/compras/2026/240/arquivos/3",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "cnpj": "76020452000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 240,
+        "dataPublicacaoPncp": "2026-10-19T10:31:11",
+        "sequencialDocumento": 3,
+        "titulo": "PE 050 - 2026 - AQUISICAO DE VEICULOS PARA SEC DE SAUDE - RETIFICADO 16-10-2026.PDF",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

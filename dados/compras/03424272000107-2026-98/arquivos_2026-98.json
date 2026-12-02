@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/03424272000107/compras/2026/98/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03424272000107/compras/2026/98/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "03424272000107",
+        "anoCompra": 2026,
+        "sequencialCompra": 98,
+        "dataPublicacaoPncp": "2026-10-13T17:33:26",
+        "sequencialDocumento": 2,
+        "titulo": "EDITAL DE LICITACAO",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

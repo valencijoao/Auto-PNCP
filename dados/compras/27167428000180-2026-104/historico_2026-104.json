@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-09-14T14:53:14",
+        "categoriaLogManutencaoNome": "Contratação",
+        "usuarioNome": "E & L PRODUCOES DE SOFTWARE LTDA",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "27167428000180",
+        "compraAno": 2026,
+        "compraSequencial": 104,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-09-14T14:53:15",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "usuarioNome": "E & L PRODUCOES DE SOFTWARE LTDA",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "05   EDITAL  013  2026  OBRAS  PRACA CEDROLANDIAass.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "27167428000180",
+        "compraAno": 2026,
+        "compraSequencial": 104,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

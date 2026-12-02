@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/75969667000104/compras/2026/82/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/75969667000104/compras/2026/82/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "75969667000104",
+        "anoCompra": 2026,
+        "sequencialCompra": 82,
+        "dataPublicacaoPncp": "2026-08-20T10:40:28",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_ARP_PE_3126_OXIGNIO",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

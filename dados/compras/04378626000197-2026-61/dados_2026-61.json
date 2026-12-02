@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 374612.9,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "04378626000197-1-000061/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15403905001152026",
+    "linkProcessoEletronico": "https://sei.ufam.edu.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=acompanhamento_listar&acao_retorno=acompanhamento_listar&id_procedimento=3478931&infra_sistema=100000100&infra_unidade_atual=110000110&infra_hash=18121adbbd9e8550c395ad70222f9d91dfe8412bf1497f879208d741cd1562e6",
+    "anoCompra": 2026,
+    "sequencialCompra": 61,
+    "numeroCompra": "115",
+    "processo": "23105.017166/2026-30",
+    "orgaoEntidade": {
+        "cnpj": "04378626000197",
+        "razaoSocial": "FUNDACAO UNIVERSIDADE DO AMAZONAS",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Amazonas",
+        "ufSigla": "AM",
+        "municipioNome": "Manaus",
+        "codigoIbge": "1302603",
+        "codigoUnidade": "154039",
+        "nomeUnidade": "FUNDACAO UNIVERSIDADE DO AMAZONAS/AM"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de gases criogênicos e especiais para a Divisão de Central Analítica do Centro de Apoio Multidisciplinar - CAM/UFAM",
+    "informacaoComplementar": "O objeto da presente licitação é Aquisição de gases criogênicos e especiais para a Divisão de Central Analíticaconforme condições, quantidades e exigências estabelecidas nestedo Centro de Apoio Multidisciplinar - CAM/UFAM.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-24T04:13:23"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-24T04:13:22",
+    "dataAberturaProposta": "2026-10-02T09:00:00",
+    "dataEncerramentoProposta": "2026-10-15T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-24T04:13:22",
+    "dataAtualizacao": "2026-10-02T04:01:02",
+    "dataAtualizacaoGlobal": "2026-10-02T04:01:02",
+    "usuarioNome": "Compras.gov.br"
+}

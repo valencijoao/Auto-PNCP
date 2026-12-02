@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01612622000133/compras/2026/79/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01612622000133/compras/2026/79/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-16T18:42:51",
+        "cnpj": "01612622000133",
+        "anoCompra": 2026,
+        "sequencialCompra": 79,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL DE RELANCAMENTO DO PE N 036.2026 - OXIGENIO.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

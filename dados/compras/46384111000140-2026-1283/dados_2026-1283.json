@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 550190.64,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46384111000140-1-001283/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=08027705000122026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=104427369",
+    "anoCompra": 2026,
+    "sequencialCompra": 1283,
+    "numeroCompra": "12",
+    "processo": "015.00880360/2025-78",
+    "orgaoEntidade": {
+        "cnpj": "46384111000140",
+        "razaoSocial": "SAO PAULO SECRETARIA DA EDUCACAO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Guarulhos",
+        "codigoUnidade": "080277",
+        "nomeUnidade": "ESP-DIR.ENS.-REG.GUARULHOS SUL",
+        "codigoIbge": "3518800"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de preços para contratação(ões) futura(s) de aquisição de lanches, denominado Kit Lanche",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-10T16:06:07"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-10T16:06:06",
+    "dataAberturaProposta": "2026-11-13T09:00:00",
+    "dataEncerramentoProposta": "2026-12-03T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-10T16:06:06",
+    "dataAtualizacao": "2026-11-10T18:50:23",
+    "dataAtualizacaoGlobal": "2026-11-10T18:50:23",
+    "usuarioNome": "Compras.gov.br"
+}

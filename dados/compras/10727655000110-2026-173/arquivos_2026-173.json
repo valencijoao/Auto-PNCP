@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/10727655000110/compras/2026/173/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10727655000110/compras/2026/173/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-15T04:00:21",
+        "cnpj": "10727655000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 173,
+        "sequencialDocumento": 1,
+        "titulo": "SEI_23396.000490_2026_91.zip",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/10727655000110/compras/2026/173/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10727655000110/compras/2026/173/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-15T04:01:08",
+        "cnpj": "10727655000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 173,
+        "sequencialDocumento": 2,
+        "titulo": "15/2026.pdf",
+        "tipoDocumentoId": 4,
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/10727655000110/compras/2026/173/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10727655000110/compras/2026/173/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-15T04:08:07",
+        "cnpj": "10727655000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 173,
+        "sequencialDocumento": 3,
+        "titulo": "10/2026.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

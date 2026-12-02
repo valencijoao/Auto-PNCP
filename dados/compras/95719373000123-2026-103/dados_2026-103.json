@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 7205.01,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "95719373000123-1-000103/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98553105000342026",
+    "linkProcessoEletronico": "https://mercedes.pr.gov.br/arquivos/licitacoes/2026/09/10_Edital_Bombas_dosadoras_e_medidores_2.pdf",
+    "anoCompra": 2026,
+    "sequencialCompra": 103,
+    "numeroCompra": "34",
+    "processo": "180/2026",
+    "orgaoEntidade": {
+        "cnpj": "95719373000123",
+        "razaoSocial": "MUNICIPIO DE MERCEDES",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "985531",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE MERCEDES - PR",
+        "ufSigla": "PR",
+        "municipioNome": "Mercedes",
+        "codigoIbge": "4115853"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de bombas dosadoras e medidores destinados ao controle e aplicação de flúor e de cloro no processo de tratamento de água realizado pelo SEMAE – Serviço Municipal de Água e Esgoto, do Município de Mercedes/PR.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-10T11:19:46"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-10T11:19:46",
+    "dataAberturaProposta": "2026-09-11T08:00:00",
+    "dataEncerramentoProposta": "2026-09-25T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-10T11:19:46",
+    "dataAtualizacao": "2026-09-10T11:19:46",
+    "dataAtualizacaoGlobal": "2026-09-10T11:20:47",
+    "usuarioNome": "Compras.gov.br"
+}

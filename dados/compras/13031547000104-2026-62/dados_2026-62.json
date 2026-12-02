@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 271936.93,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "13031547000104-1-000062/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15405005001772026",
+    "linkProcessoEletronico": "https://sei.ufs.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?Q7W06n4KUJH6tFd4OsgDdd_kpbgy8wo7pOVR6XkuprkWWb4wMMd6Gv8Wd6aEANL8SOTL2GKRMUPgvWYQ3h7fEXefIPMk6_ti883OSBCDHq73LXlXdt3EmnEP2-WhgeTo",
+    "anoCompra": 2026,
+    "sequencialCompra": 62,
+    "numeroCompra": "177",
+    "processo": "23113.018738/2026-07",
+    "orgaoEntidade": {
+        "cnpj": "13031547000104",
+        "razaoSocial": "FUNDACAO UNIVERSIDADE FEDERAL DE SERGIPE",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Sergipe",
+        "codigoUnidade": "154050",
+        "nomeUnidade": "MEC-UNIVERSIDADE FEDERAL/SE",
+        "ufSigla": "SE",
+        "municipioNome": "São Cristóvão",
+        "codigoIbge": "2806701"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "REGISTRO DE PREÇO PARA: aquisição de bombas hidráulicas para garantir o adequado funcionamento dos sistemas de abastecimento e distribuição de água nas unidades da Universidade Federal de Sergipe – UFS.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-01T04:00:01"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-01T04:00:00",
+    "dataAberturaProposta": "2026-09-01T08:00:00",
+    "dataEncerramentoProposta": "2026-09-16T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-01T04:00:00",
+    "dataAtualizacao": "2026-09-01T04:00:00",
+    "dataAtualizacaoGlobal": "2026-09-01T04:01:15",
+    "usuarioNome": "Compras.gov.br"
+}

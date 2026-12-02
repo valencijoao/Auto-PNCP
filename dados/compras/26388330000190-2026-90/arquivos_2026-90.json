@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/26388330000190/compras/2026/90/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/26388330000190/compras/2026/90/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-01T13:18:21",
+        "cnpj": "26388330000190",
+        "anoCompra": 2026,
+        "sequencialCompra": 90,
+        "sequencialDocumento": 1,
+        "titulo": "Edital",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

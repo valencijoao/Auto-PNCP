@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 142058.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46377800000127-1-004278/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=18018405000762026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=122197009&infra_sistema=100000100&infra_unidade_atual=110022825&infra_hash=ca928a5561810dd63e6ffbe39061d22d373b2ae2b935f409de3275d99e324f08",
+    "anoCompra": 2026,
+    "sequencialCompra": 4278,
+    "numeroCompra": "76",
+    "processo": "057.00182459/2026-96",
+    "orgaoEntidade": {
+        "cnpj": "46377800000127",
+        "razaoSocial": "SAO PAULO SECRETARIA DA SEGURANCA PUBLICA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoIbge": "3550308",
+        "codigoUnidade": "180184",
+        "nomeUnidade": "ESP-CORREGEDORIA DA POLICIA MILITAR"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;",
+        "codigo": 113
+    },
+    "objetoCompra": "Nobreak formato Torre; Potência nominal mínima: 10 kVA. Potência ativa mínima: 9,0 kW, com FP mínimo de 0,9, sendo aceitos equipamentos com FP 1,0, (10 kW). Tensão de entrada: 220FFT ou FNT (+/- UASG 18018425%), FP0,99; Bifásica 220 Vca, 60 Hz;Tensão de saída 220V FFNT/110V FNT +/-1%; bifásica, com 220 Vca, 60 Hz;Transformador isolador; Banco de Baterias interno para autonomia de 15min om 4,5KW carga; Topologia: On￾Line, Dupla Conversão (True On-Line).Forma de onda de saída: senoidal pura.Regulação de tensão de saída: menor ou igual ±1%. Frequência de saída: 60 Hz.Fator de rista: mínimo de 3:1;Rendimento mínimo em modo on-line: 92%;Tempo de transferência entre operação normal e bateria: 0 ms; Capacidade de carga: apto para operar com cargas não lineares típicas 2 de 143 e 141de TI e equipamentos de precisão.BYPASS estático automático + manual de matutenção + retorno automático;Proteção contra subtensão e sobretensão de entrada e saída;Proteção contra sobrecarga contínua e curto\u0002circuito na saída;Proteção contra surtos elétricos e transientes de tensão;Proteção contra descarga produnda e sobrecarga das baterias;Proteção contra sobretemperatura interna com alarme prévio;Desligamento automático por nível crítico de bateria;Dispositivo adequado para seccionamento e proteção do circuito de baterias;Autonomia mínima 15min para 4,5KW da carga;Baterias seladasVRLA livre de manutenção e à prova de vazamento, com vida útil mínima de 05 anos a 25 graus, novas e sem uso anterior.Porta USB e ou RS-232, alem de slot de expansão;Placa interface SNMP para monitoramento e gestão remota via rede IP;Display de crystal líquido; frontal indicando modo de operação, tensão, frequência, percentual de carga e nível de bateria;Sinalização sonora e luminosa para ausência de rede, bateria baixa, sobrecarga, falha no inversor e alertas do Bypass;Gabinete metálico em aço tratado com pintura anticorrosiva;Venforçada com controle nteligente de velocidade;Gerenciamento: SNMP incluso + USB/RS-232; Nível de ruído: menor ou igual 58 dB;Garantia 12m",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-02T16:12:00"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-02T16:12:00",
+    "dataAberturaProposta": "2026-10-05T08:00:00",
+    "dataEncerramentoProposta": "2026-10-16T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-02T16:12:00",
+    "dataAtualizacao": "2026-10-02T16:12:00",
+    "dataAtualizacaoGlobal": "2026-10-02T16:13:01",
+    "usuarioNome": "Compras.gov.br"
+}

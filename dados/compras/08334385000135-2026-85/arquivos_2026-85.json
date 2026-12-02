@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08334385000135/compras/2026/85/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08334385000135/compras/2026/85/arquivos/1",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-01T17:25:08",
+        "cnpj": "08334385000135",
+        "anoCompra": 2026,
+        "sequencialCompra": 85,
+        "sequencialDocumento": 1,
+        "titulo": "PL 50.2026.7z",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

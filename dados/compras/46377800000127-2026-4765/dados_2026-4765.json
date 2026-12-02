@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 48757.2,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46377800000127-1-004765/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=18021605005662026",
+    "linkProcessoEletronico": "https://compras.gov.br",
+    "anoCompra": 2026,
+    "sequencialCompra": 4765,
+    "numeroCompra": "566",
+    "processo": "060.00014927/2026-51",
+    "orgaoEntidade": {
+        "cnpj": "46377800000127",
+        "razaoSocial": "SAO PAULO SECRETARIA DA SEGURANCA PUBLICA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoUnidade": "180216",
+        "codigoIbge": "3550308",
+        "nomeUnidade": "ESP-ADMINISTRACAO DA SUP"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de serviço de implementação de nova linha de gás Nitrogênio para o Laboratório de Exames em Entorpecentes do Núcleo de Perícias Criminalísticas de Campinas e readequação das instalações elétricas do laboratório de Entorpecentes do Núcleo de Perícias Criminalísticas de Sorocaba",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-28T15:19:14"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-28T15:19:13",
+    "dataAberturaProposta": "2026-11-05T08:00:00",
+    "dataEncerramentoProposta": "2026-11-23T10:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-28T15:19:13",
+    "dataAtualizacao": "2026-11-04T11:11:48",
+    "dataAtualizacaoGlobal": "2026-11-04T11:11:48",
+    "usuarioNome": "Compras.gov.br"
+}

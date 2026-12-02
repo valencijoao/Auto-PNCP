@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/05251632000141/compras/2026/46/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05251632000141/compras/2026/46/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-01T11:50:21",
+        "cnpj": "05251632000141",
+        "anoCompra": 2026,
+        "sequencialCompra": 46,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_PREGO_MENOR_PREO__28__Reparado",
+        "tipoDocumentoId": 2
+    }
+]

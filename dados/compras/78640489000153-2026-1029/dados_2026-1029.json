@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 72532.32,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "78640489000153-1-001029/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92676905002392026",
+    "linkProcessoEletronico": "https://portal.uel.br/oportunidades/",
+    "anoCompra": 2026,
+    "sequencialCompra": 1029,
+    "numeroCompra": "239",
+    "processo": "166/2026",
+    "orgaoEntidade": {
+        "cnpj": "78640489000153",
+        "razaoSocial": "UNIVERSIDADE ESTADUAL DE LONDRINA",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Londrina",
+        "codigoUnidade": "926769",
+        "nomeUnidade": "EPR - UNIVERSIDADE ESTADUAL DE LONDRINA",
+        "codigoIbge": "4113700"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "AQUISIÇÃO DE BOMBA DE CALOR PARA AQUECIMENTO DE ÁGUA DE PISCINA DA FISIOTERAPIA DO HOSPITAL UNIVERSITÁRIO DE LONDRINA.",
+    "informacaoComplementar": "ATENÇÃO, DEVIDO A INCOMPATIBILIDADES NO DESCRITIVO DO ITEM NO SISTEMA COMPRAS.GOV, FAVOR CONSIDERAR O DESCRITIVO CONSTANTE NO TERMO DE REFERÊNCIA ANEXO I PARA FORMULAÇÃO DA PROPOSTA.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-08T12:40:49"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-08T12:40:44",
+    "dataAberturaProposta": "2026-11-09T09:00:00",
+    "dataEncerramentoProposta": "2026-11-26T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-08T12:40:44",
+    "dataAtualizacao": "2026-11-08T12:40:44",
+    "dataAtualizacaoGlobal": "2026-11-08T12:41:51",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/367/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/367/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "00399857000126",
+        "anoCompra": 2026,
+        "sequencialCompra": 367,
+        "dataPublicacaoPncp": "2026-10-13T15:10:39",
+        "sequencialDocumento": 1,
+        "titulo": "Edital 95-2026 assinado.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/367/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/367/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "00399857000126",
+        "anoCompra": 2026,
+        "sequencialCompra": 367,
+        "dataPublicacaoPncp": "2026-10-13T15:11:40",
+        "sequencialDocumento": 2,
+        "titulo": "TERMO DE REFERENCIA.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/367/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00399857000126/compras/2026/367/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "00399857000126",
+        "anoCompra": 2026,
+        "sequencialCompra": 367,
+        "dataPublicacaoPncp": "2026-10-13T15:11:40",
+        "sequencialDocumento": 3,
+        "titulo": "ANEXO II - PLANILHA DE PRECOS E QUANTIDADES.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

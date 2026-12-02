@@ -1,0 +1,75 @@
+{
+    "valorTotalEstimado": 680000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "76205715000142-1-000135/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98785105000162026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 135,
+    "numeroCompra": "16",
+    "processo": "94",
+    "orgaoEntidade": {
+        "cnpj": "76205715000142",
+        "poderId": "N",
+        "esferaId": "M",
+        "razaoSocial": "MUNICIPIO DE SANTA IZABEL DO OESTE"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "987851",
+        "nomeUnidade": "PREF.MUN. DE SANTA IZABEL DO OESTE - PR",
+        "ufSigla": "PR",
+        "municipioNome": "Santa Izabel do Oeste",
+        "codigoIbge": "4123808"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de 01 (um) veículo tipo ônibus, novo, zero quilômetro, modelo/ano 2026/2027, adaptado para o transporte de passageiros, incluindo pessoas com deficiência ou mobilidade reduzida, a ser incorporado à frota da Secretaria Municipal da Educação do Município de Santa Izabel do Oeste – PR, com recursos federais, estaduais e próprios.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-05T12:59:49"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-05T12:59:49"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-05T12:59:49"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-05T12:59:48",
+    "dataAberturaProposta": "2026-08-26T09:00:00",
+    "dataEncerramentoProposta": "2026-09-14T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-05T12:59:48",
+    "dataAtualizacao": "2026-08-26T08:20:33",
+    "dataAtualizacaoGlobal": "2026-08-26T08:20:33",
+    "usuarioNome": "Compras.gov.br"
+}

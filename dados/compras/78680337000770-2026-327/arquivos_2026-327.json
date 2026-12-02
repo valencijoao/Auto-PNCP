@@ -1,0 +1,30 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/78680337000770/compras/2026/327/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/78680337000770/compras/2026/327/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-18T17:09:09",
+        "cnpj": "78680337000770",
+        "anoCompra": 2026,
+        "sequencialCompra": 327,
+        "sequencialDocumento": 1,
+        "titulo": "ATODEAUTORIZACAO_262952371_8695.pdf",
+        "tipoDocumentoNome": "Ato que autoriza a Contratação Direta",
+        "tipoDocumentoId": 20,
+        "tipoDocumentoDescricao": "Ato que autoriza a Contratação Direta"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/78680337000770/compras/2026/327/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/78680337000770/compras/2026/327/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-18T17:10:10",
+        "cnpj": "78680337000770",
+        "anoCompra": 2026,
+        "sequencialCompra": 327,
+        "sequencialDocumento": 2,
+        "titulo": "Aviso de Dispensa Eletronica - 58_2026 assinado.pdf",
+        "tipoDocumentoNome": "Aviso de Contratação Direta",
+        "tipoDocumentoId": 1,
+        "tipoDocumentoDescricao": "Aviso de Contratação Direta"
+    }
+]

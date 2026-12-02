@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 3402000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "02973240000106-1-000054/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=42512805000282026",
+    "linkProcessoEletronico": "https://sei.ma.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=16497993&infra_sistema=100000100&infra_unidade_atual=110005004&infra_hash=c4618ce44b72f80383a983bd2a6c7ebb1e659469025bb299683157435754bd83",
+    "anoCompra": 2026,
+    "sequencialCompra": 54,
+    "numeroCompra": "28",
+    "processo": "2026.110222.25709",
+    "orgaoEntidade": {
+        "cnpj": "02973240000106",
+        "razaoSocial": "ESTADO DO MARANHAO - SECRETARIA DE ESTADO DA SAUDE",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Maranhão",
+        "ufSigla": "MA",
+        "municipioNome": "São Luís",
+        "codigoUnidade": "425128",
+        "nomeUnidade": "EMA - SECRETARIA DE ESTADO DA SAÚDE",
+        "codigoIbge": "2111300"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada no fornecimento contínuo de Gases Medicinais por meio da Locação de Usinas Concentradoras de Oxigênio e Ar Medicinal, com sua respectiva Central de Reserva de Cilindros (backups), incluindo instalação, montagem e manutenção corretiva e preventiva, em conformidade com a Resolução RDC nº 50/2002 da ANVISA, ABNT – NBR 12.188/2016, ABNT – NBR 13587/2017 e demais normas aplicáveis, conforme especificações constantes no Termo de Referência",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-16T16:20:22"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-16T16:20:22",
+    "dataAberturaProposta": "2026-10-22T08:00:00",
+    "dataEncerramentoProposta": "2026-11-11T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-16T16:20:22",
+    "dataAtualizacao": "2026-10-16T16:20:22",
+    "dataAtualizacaoGlobal": "2026-10-16T16:21:24",
+    "usuarioNome": "Compras.gov.br"
+}

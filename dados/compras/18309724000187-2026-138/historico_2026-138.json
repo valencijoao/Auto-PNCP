@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-10-01T08:44:33",
+        "categoriaLogManutencaoNome": "Contratação",
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "18309724000187",
+        "compraAno": 2026,
+        "compraSequencial": 138,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-10-01T08:44:33",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "documentoTitulo": "Edital_Pregao_03726__aquisicao_de_veiculos.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "18309724000187",
+        "compraAno": 2026,
+        "compraSequencial": 138,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

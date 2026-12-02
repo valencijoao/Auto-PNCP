@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 90510.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "76205681000196-1-000125/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98780905000332026",
+    "linkProcessoEletronico": "https://renascenca.pr.gov.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 125,
+    "numeroCompra": "33",
+    "processo": "112",
+    "orgaoEntidade": {
+        "cnpj": "76205681000196",
+        "razaoSocial": "MUNICIPIO DE RENASCENCA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Renascença",
+        "codigoUnidade": "987809",
+        "codigoIbge": "4121604",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE RENASCENÇA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE NITROGÊNIO LÍQUIDO PARA O PROGRAMA MUNICIPAL DE MELHORAMENTO GENÉTICO EM BOVINOS DE LEITE \n",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-06T09:22:49"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-06T09:22:49",
+    "dataAberturaProposta": "2026-11-09T08:00:00",
+    "dataEncerramentoProposta": "2026-12-01T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-06T09:22:49",
+    "dataAtualizacao": "2026-11-06T09:22:49",
+    "dataAtualizacaoGlobal": "2026-11-06T09:23:50",
+    "usuarioNome": "Compras.gov.br"
+}

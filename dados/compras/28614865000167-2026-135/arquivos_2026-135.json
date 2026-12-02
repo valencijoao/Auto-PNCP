@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/28614865000167/compras/2026/135/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/28614865000167/compras/2026/135/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "28614865000167",
+        "anoCompra": 2026,
+        "sequencialCompra": 135,
+        "dataPublicacaoPncp": "2026-10-09T12:51:59",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL PREGAO 109 2026 OOXIGENIO MEDICINAL.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/28614865000167/compras/2026/135/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/28614865000167/compras/2026/135/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "28614865000167",
+        "anoCompra": 2026,
+        "sequencialCompra": 135,
+        "dataPublicacaoPncp": "2026-10-09T12:52:59",
+        "sequencialDocumento": 2,
+        "titulo": "AVISO PREGAO 109 2026 OXIGENIO MEDICINAL.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/28614865000167/compras/2026/135/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/28614865000167/compras/2026/135/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "28614865000167",
+        "anoCompra": 2026,
+        "sequencialCompra": 135,
+        "dataPublicacaoPncp": "2026-10-09T12:53:00",
+        "sequencialDocumento": 3,
+        "titulo": "ETP- PREGAO 109.pdf",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "tipoDocumentoId": 7
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/28614865000167/compras/2026/135/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/28614865000167/compras/2026/135/arquivos/4",
+        "statusAtivo": true,
+        "cnpj": "28614865000167",
+        "anoCompra": 2026,
+        "sequencialCompra": 135,
+        "dataPublicacaoPncp": "2026-10-09T12:53:00",
+        "sequencialDocumento": 4,
+        "titulo": "MAPA - PREGAO 109.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/28614865000167/compras/2026/135/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/28614865000167/compras/2026/135/arquivos/5",
+        "statusAtivo": true,
+        "cnpj": "28614865000167",
+        "anoCompra": 2026,
+        "sequencialCompra": 135,
+        "dataPublicacaoPncp": "2026-10-09T12:53:02",
+        "sequencialDocumento": 5,
+        "titulo": "PARECER - PREGAO 109.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

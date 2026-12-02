@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 320479.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "26461699000180-1-000261/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=13510005000142026",
+    "linkProcessoEletronico": "https://sei.agro.gov.br/sei",
+    "anoCompra": 2026,
+    "sequencialCompra": 261,
+    "numeroCompra": "14",
+    "processo": "21200.008447/2025-15",
+    "orgaoEntidade": {
+        "cnpj": "26461699000180",
+        "razaoSocial": "COMPANHIA NACIONAL DE ABASTECIMENTO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "codigoUnidade": "135100",
+        "nomeUnidade": "COMPANHIA NACIONAL DE ABASTECIMENTO CONAB",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoIbge": "5300108"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;",
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "codigo": 113
+    },
+    "objetoCompra": "Contratação de Nobreaks para os equipamentos de telecomunicação da Matriz com a intenção de garantir a integridade e disponibilidade da informação, suporte e garantia do fabricante, conforme especificações, condições, quantidades e exigências estabelecidas no Termo de Referência.",
+    "informacaoComplementar": "Em caso de discordância existente entre as especificações deste objeto descritas no Catálogo de Material e de Serviços – CATMAT/CATSER do Compras Governamentais e as especificações constantes  neste Edital, prevalecerão estas últimas.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-20T04:00:19"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-20T04:00:19",
+    "dataAberturaProposta": "2026-09-10T08:00:00",
+    "dataEncerramentoProposta": "2026-09-25T14:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-20T04:00:19",
+    "dataAtualizacao": "2026-09-10T04:01:05",
+    "dataAtualizacaoGlobal": "2026-09-10T04:01:05",
+    "usuarioNome": "Compras.gov.br"
+}

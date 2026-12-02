@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88775390000112/compras/2026/386/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88775390000112/compras/2026/386/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "88775390000112",
+        "anoCompra": 2026,
+        "sequencialCompra": 386,
+        "dataPublicacaoPncp": "2026-10-09T14:01:57",
+        "sequencialDocumento": 1,
+        "titulo": "372 EDITAL DE PREGAO ELETRONICO COM REGISTRO DE PRECO - LEI 141332021 - AQUISICAO DE FITAS HGTdocx.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 244800.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "07954480000179-1-026393/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=94300105009342026",
+    "linkProcessoEletronico": "https://suite.ce.gov.br",
+    "anoCompra": 2026,
+    "sequencialCompra": 26393,
+    "numeroCompra": "934",
+    "processo": "27001.003679/2026-82",
+    "orgaoEntidade": {
+        "cnpj": "07954480000179",
+        "razaoSocial": "ESTADO DO CEARA",
+        "poderId": "N",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Ceará",
+        "ufSigla": "CE",
+        "municipioNome": "Fortaleza",
+        "nomeUnidade": "GOVERNO DO ESTADO DO CEARÁ",
+        "codigoUnidade": "943001",
+        "codigoIbge": "2304400"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de 06 (seis) unidades de nobreak trifásico, de 20 KVA,\nincluindo os serviços de instalação e ativação, conforme as especificações e quantitativos\nprevistos no Termo de Referência, para atender as necessidades do programa cinemas da cidade\nnos Municípios de Crateús, Canindé e Cedro. ",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-16T14:56:57"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-16T14:56:57",
+    "dataAberturaProposta": "2026-10-20T08:00:00",
+    "dataEncerramentoProposta": "2026-11-03T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-16T14:56:57",
+    "dataAtualizacao": "2026-10-16T14:56:57",
+    "dataAtualizacaoGlobal": "2026-10-16T14:57:57",
+    "usuarioNome": "Compras.gov.br"
+}

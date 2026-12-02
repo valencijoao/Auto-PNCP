@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/65700239000110/compras/2026/28/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/65700239000110/compras/2026/28/arquivos/1",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "cnpj": "65700239000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 28,
+        "dataPublicacaoPncp": "2026-11-03T12:39:53",
+        "sequencialDocumento": 1,
+        "titulo": "Edital P.E. 12_2026 - Kit Lanche.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/65700239000110/compras/2026/28/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/65700239000110/compras/2026/28/arquivos/2",
+        "tipoDocumentoId": 16,
+        "statusAtivo": true,
+        "cnpj": "65700239000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 28,
+        "dataPublicacaoPncp": "2026-11-03T12:40:55",
+        "sequencialDocumento": 2,
+        "titulo": "ANEXO IV  CHECKLIST DE AVALIACAO TECNICA.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/65700239000110/compras/2026/28/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/65700239000110/compras/2026/28/arquivos/3",
+        "tipoDocumentoId": 16,
+        "statusAtivo": true,
+        "cnpj": "65700239000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 28,
+        "dataPublicacaoPncp": "2026-11-03T12:40:55",
+        "sequencialDocumento": 3,
+        "titulo": "ANEXO V ETP926656_000028_2026 (6).pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/65700239000110/compras/2026/28/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/65700239000110/compras/2026/28/arquivos/4",
+        "tipoDocumentoId": 16,
+        "statusAtivo": true,
+        "cnpj": "65700239000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 28,
+        "dataPublicacaoPncp": "2026-11-03T12:40:55",
+        "sequencialDocumento": 4,
+        "titulo": "ANEXO III- PADRAO DE QUALIDADE E REFERENCIAS DOS PRODUTOS DOS KITS LANCHE E AGUA MINERAL.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/65700239000110/compras/2026/28/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/65700239000110/compras/2026/28/arquivos/5",
+        "tipoDocumentoId": 4,
+        "statusAtivo": true,
+        "cnpj": "65700239000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 28,
+        "dataPublicacaoPncp": "2026-11-03T12:40:56",
+        "sequencialDocumento": 5,
+        "titulo": "39/2026.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    }
+]

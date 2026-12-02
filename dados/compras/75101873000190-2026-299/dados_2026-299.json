@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 9140000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "75101873000190-1-000299/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15301905000542026",
+    "linkProcessoEletronico": "https://sei.utfpr.edu.br/sei/modulos/pesquisa/md_pesq_processo_exibir.php?iI3OtHvPArITY997V09rhsSkbDKbaYSycOHqqF2xsM0IaDkkEyJpus7kCPb435VNEAb16AAxmJKUdrsNWVIqQ_DoFBpSIGcVtstB86h2cg3L-jQ4q44RP2i5xDEFw8Hn",
+    "anoCompra": 2026,
+    "sequencialCompra": 299,
+    "numeroCompra": "54",
+    "processo": "23064.033514/2026-40",
+    "orgaoEntidade": {
+        "cnpj": "75101873000190",
+        "razaoSocial": "UNIVERSIDADE TECNOLOGICA FEDERAL DO PARANA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "153019",
+        "nomeUnidade": "UNIVERSIDADE TECNOLÓGICA FEDERAL DO PARANÁ",
+        "ufSigla": "PR",
+        "municipioNome": "Curitiba",
+        "codigoIbge": "4106902"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição eventual, mediante Registro de Preços, de veículos de transporte coletivo tipo ônibus, rodoviário e urbano, novos, de primeiro uso, zero quilômetro, destinados a atender as demandas de transporte administrativo, técnico e acadêmico da UTFPR, abrangendo os campi e a Reitoria.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-06T04:00:12"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-06T04:00:11",
+    "dataAberturaProposta": "2026-08-27T08:00:00",
+    "dataEncerramentoProposta": "2026-09-10T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-06T04:00:11",
+    "dataAtualizacao": "2026-08-27T04:05:36",
+    "dataAtualizacaoGlobal": "2026-08-27T04:05:36",
+    "usuarioNome": "Compras.gov.br"
+}

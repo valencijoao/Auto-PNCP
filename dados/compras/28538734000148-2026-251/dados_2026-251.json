@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 8263241.6,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "28538734000148-1-000251/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=03010005003392026",
+    "linkProcessoEletronico": "https://www10.tjrj.jus.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=11140033",
+    "anoCompra": 2026,
+    "sequencialCompra": 251,
+    "numeroCompra": "339",
+    "processo": "2025-06246807",
+    "orgaoEntidade": {
+        "cnpj": "28538734000148",
+        "razaoSocial": "TRIBUNAL DE JUSTICA DO ESTADO DO RIO DE JANEIRO",
+        "poderId": "J",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "codigoUnidade": "030100",
+        "nomeUnidade": "TRIBUNAL DE JUSTICA DO ESTADO DO RJ",
+        "codigoIbge": "3304557"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Compra de servidores e nobreaks, conforme especificado no Termo de Referência (Anexo I).\n\n",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-20T12:12:56"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-20T12:12:56",
+    "dataAberturaProposta": "2026-10-21T11:00:00",
+    "dataEncerramentoProposta": "2026-11-05T15:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-20T12:12:56",
+    "dataAtualizacao": "2026-10-20T12:12:56",
+    "dataAtualizacaoGlobal": "2026-10-20T12:13:57",
+    "usuarioNome": "Compras.gov.br"
+}

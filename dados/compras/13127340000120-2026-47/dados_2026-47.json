@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 1303356.66,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "13127340000120-1-000047/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92698205000222026",
+    "linkProcessoEletronico": "https://sei.ma.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=16164888&infra_sistema=100000100&infra_unidade_atual=110001143&infra_hash=e8c647f28d3b480f7daf9ee11f6fa60b1f967f6415713e950ba52720fb868c1f",
+    "anoCompra": 2026,
+    "sequencialCompra": 47,
+    "numeroCompra": "22",
+    "processo": "2026.560101.33989",
+    "orgaoEntidade": {
+        "cnpj": "13127340000120",
+        "razaoSocial": " SECRETARIA DE ESTADO DE ADMINISTRACAO PENITENCIARIA - SEAP",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Maranhão",
+        "codigoIbge": "2111300",
+        "ufSigla": "MA",
+        "municipioNome": "São Luís",
+        "codigoUnidade": "926982",
+        "nomeUnidade": "SEC  ESTADO DE ADM PENITENCIÁRIA DO MARANHÃO"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de veículos automotores descaracterizados, dos tipos\ncaminhonete 4x4 e sedan.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-10T11:00:15"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-10T11:00:14",
+    "dataAberturaProposta": "2026-11-13T08:00:00",
+    "dataEncerramentoProposta": "2026-11-30T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-10T11:00:14",
+    "dataAtualizacao": "2026-11-10T11:00:14",
+    "dataAtualizacaoGlobal": "2026-11-10T11:01:16",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,22 @@
+[
+    {
+        "numeroControlePNCPCompra": "07954480000179-1-026205/2026",
+        "fonteOrcamentaria": {
+            "id": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "statusAtivo": true
+        },
+        "dataInclusao": "2026-10-14T11:44:24"
+    },
+    {
+        "numeroControlePNCPCompra": "07954480000179-1-026205/2026",
+        "fonteOrcamentaria": {
+            "id": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "statusAtivo": true
+        },
+        "dataInclusao": "2026-10-14T11:44:24"
+    }
+]

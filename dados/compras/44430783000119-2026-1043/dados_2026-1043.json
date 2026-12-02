@@ -1,0 +1,75 @@
+{
+    "valorTotalEstimado": 35615.43,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "44430783000119-1-001043/2026",
+    "linkSistemaOrigem": "https://bll.org.br/",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 1043,
+    "numeroCompra": "41",
+    "processo": "1024/2026",
+    "orgaoEntidade": {
+        "cnpj": "44430783000119",
+        "esferaId": "M",
+        "razaoSocial": "MUNICIPIO DE BILAC",
+        "poderId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Bilac",
+        "codigoUnidade": "2",
+        "codigoIbge": "3506409",
+        "nomeUnidade": "Prefeitura Municipal de Bilac"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": "",
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "OXIGÊNIO MEDICINAL, LOCAÇÃO DE EQUIPAMENTO, RECARCA DE PRODUTO",
+    "informacaoComplementar": "A presente licitação tem por objeto o REGISTRO DE PREÇOS para AQUISIÇÃO DE CARGA DE OXIGÊNIO, EQUIPAMENTOS, INSUMOS PARA AR COMPRIMIDO E LOCAÇÃO DE APARELHO CONCENTRADOR DE OXIGÊNIO, conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-13T11:57:09"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-13T11:57:09"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-13T11:57:09"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-13T11:57:08",
+    "dataAberturaProposta": "2026-11-16T00:01:00",
+    "dataEncerramentoProposta": "2026-12-02T00:01:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-13T11:57:08",
+    "dataAtualizacao": "2026-11-13T11:57:08",
+    "dataAtualizacaoGlobal": "2026-11-13T11:57:09",
+    "usuarioNome": "Grupo Assessor"
+}

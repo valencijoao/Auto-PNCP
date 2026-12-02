@@ -1,0 +1,30 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/72962806000171/compras/2026/84/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/72962806000171/compras/2026/84/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-17T08:14:34",
+        "cnpj": "72962806000171",
+        "anoCompra": 2026,
+        "sequencialCompra": 84,
+        "sequencialDocumento": 1,
+        "titulo": "Edital_33_26_Laboratorio_com_anexos",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/72962806000171/compras/2026/84/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/72962806000171/compras/2026/84/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-17T08:14:55",
+        "cnpj": "72962806000171",
+        "anoCompra": 2026,
+        "sequencialCompra": 84,
+        "sequencialDocumento": 2,
+        "titulo": "ETP_MATERIAIS_LABORATORIO",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 336189.5,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00509968000148-1-003808/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=08002305000812026",
+    "linkProcessoEletronico": "https://proad.trt20.jus.br/proad/pages/fichadoprocesso.xhtml?numeroProtocolo=3238&numeroAno=2026&tab=tabFichaDocumento",
+    "anoCompra": 2026,
+    "sequencialCompra": 3808,
+    "numeroCompra": "81",
+    "processo": "3238/2026",
+    "orgaoEntidade": {
+        "cnpj": "00509968000148",
+        "razaoSocial": "TRIBUNAL SUPERIOR DO TRABALHO",
+        "poderId": "J",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Sergipe",
+        "ufSigla": "SE",
+        "municipioNome": "Aracaju",
+        "codigoIbge": "2800308",
+        "codigoUnidade": "080023",
+        "nomeUnidade": "TRIBUNAL REGIONAL DO TRABALHO DA 20A. REGIÃO"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de preços visando eventual aquisição de gases refrigerantes para aparelhos de ar condicionado, conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.",
+    "informacaoComplementar": "As especificações detalhadas dos produtos a serem adquiridos são as indicadas neste instrumento convocatório e seus anexos. Em caso de divergência com as descrições contidas no CATMAT/CATSER, prevalecerão as informações do edital e seus anexos.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-04T14:19:09"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-04T14:19:09",
+    "dataAberturaProposta": "2026-11-05T08:00:00",
+    "dataEncerramentoProposta": "2026-11-19T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-04T14:19:09",
+    "dataAtualizacao": "2026-11-04T14:19:09",
+    "dataAtualizacaoGlobal": "2026-11-04T14:20:13",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 208134.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "10839115000128-1-000147/2026",
+    "linkSistemaOrigem": null,
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 147,
+    "numeroCompra": "(6556) | 10-A",
+    "processo": "4211/2026",
+    "orgaoEntidade": {
+        "cnpj": "10839115000128",
+        "razaoSocial": "FUNDO MUNICIPAL DE SAUDE",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Goiás",
+        "codigoUnidade": "3",
+        "nomeUnidade": "FUNDO MUNICIPAL DE SAÚDE",
+        "ufSigla": "GO",
+        "municipioNome": "Petrolina de Goiás",
+        "codigoIbge": "5216809"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 12,
+    "modalidadeNome": "Credenciamento",
+    "justificativaPresencial": null,
+    "modoDisputaId": 5,
+    "modoDisputaNome": "Não se aplica",
+    "tipoInstrumentoConvocatorioCodigo": 4,
+    "tipoInstrumentoConvocatorioNome": "Edital de Chamamento Público",
+    "amparoLegal": {
+        "descricao": "Credenciamento: na hipótese de contratação com seleção a critério de terceiros: caso em que a seleção do contratado está a cargo do beneficiário direto da prestação.",
+        "nome": "Lei 14.133/2021, Art. 79, II",
+        "codigo": 141
+    },
+    "objetoCompra": "CREDENCIAMENTO PARA POSTERIOR CONTRATAÇÃO DE PESSOAS JURÍDICAS PARA PRESTAÇÃO DE SERVIÇOS EM UNIDADE MÓVEL PARA EXAMES OFTALMOLÓGICOS E CONFECÇÃO DE ÓCULOS A SER PRESTADA EM CARÁTER AUTÔNOMO PARA ATENDER A ESTRATÉGIA DE SAÚDE DA FAMÍLIA DO MUNICÍPIO DE PETROLINA DE GOIÁS, SOB DEMANDA, CONFORME CERTIDÃO DE APROVAÇÃO DO CONSELHO MUNICIPAL DE SAÚDE DE 18/03/2026 E RESOLUÇÃO DO CONSELHO MUNICIPAL DE SAÚDE Nº 011/2026. EMENDA PARLAMENTAR Nº 202600005001299.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 1,
+            "nome": "Não se aplica",
+            "descricao": "Opção destinada às modalidades Leilão (Presencial ou Eletrônico), Credenciamento, Manifestação de Interesse e Pré-qualificação.",
+            "dataInclusao": "2026-09-10T17:17:46"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-10T17:17:46",
+    "dataAberturaProposta": "2026-09-10T07:00:00",
+    "dataEncerramentoProposta": "2026-10-17T17:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-10T17:17:46",
+    "dataAtualizacao": "2026-09-10T17:17:46",
+    "dataAtualizacaoGlobal": "2026-09-10T17:17:47",
+    "usuarioNome": "Megasoft Informática"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 395000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "76460526000116-1-000155/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98777505000162026",
+    "linkProcessoEletronico": "https://planalto.pr.gov.br/licitacoes?tipoanexo=&ano=2026&modalidade=7&fundobusca=0&chave=",
+    "anoCompra": 2026,
+    "sequencialCompra": 155,
+    "numeroCompra": "16",
+    "processo": "190/2026",
+    "orgaoEntidade": {
+        "cnpj": "76460526000116",
+        "esferaId": "M",
+        "razaoSocial": "MUNICIPIO DE PLANALTO",
+        "poderId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Sul",
+        "ufSigla": "RS",
+        "municipioNome": "Planalto",
+        "codigoIbge": "4314704",
+        "codigoUnidade": "987775",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE PLANALTO - PM"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para aquisição de uma van, nova, zero quilômetro, com ano/modelo mínimo 2026/2026, destinado a suprir as demandas da Secretaria Municipal de Saúde do Município de Planalto/PR.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-12T14:29:50"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-12T14:29:49",
+    "dataAberturaProposta": "2026-11-13T09:00:00",
+    "dataEncerramentoProposta": "2026-11-27T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-12T14:29:49",
+    "dataAtualizacao": "2026-11-12T14:29:49",
+    "dataAtualizacaoGlobal": "2026-11-12T14:30:50",
+    "usuarioNome": "Compras.gov.br"
+}

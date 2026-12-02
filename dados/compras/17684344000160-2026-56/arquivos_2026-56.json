@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/17684344000160/compras/2026/56/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17684344000160/compras/2026/56/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "17684344000160",
+        "anoCompra": 2026,
+        "sequencialCompra": 56,
+        "dataPublicacaoPncp": "2026-10-22T14:25:35",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL PREGAO ELETRONICO PROC 2024 38960 000505 CAMINHAO BASCULANTE.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

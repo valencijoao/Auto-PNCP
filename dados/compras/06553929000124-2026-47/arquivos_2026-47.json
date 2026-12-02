@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/06553929000124/compras/2026/47/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/06553929000124/compras/2026/47/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "06553929000124",
+        "anoCompra": 2026,
+        "sequencialCompra": 47,
+        "dataPublicacaoPncp": "2026-10-14T09:18:31",
+        "sequencialDocumento": 1,
+        "titulo": "Preg_o_Eletronico-_28_-_Oxigenio_hospital.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

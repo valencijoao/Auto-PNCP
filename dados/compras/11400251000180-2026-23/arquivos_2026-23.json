@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11400251000180/compras/2026/23/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11400251000180/compras/2026/23/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "11400251000180",
+        "anoCompra": 2026,
+        "sequencialCompra": 23,
+        "dataPublicacaoPncp": "2026-11-09T14:14:58",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL  039.2026  RECARGA DE GASES MEDICINAIS.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoNome": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11400251000180/compras/2026/23/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11400251000180/compras/2026/23/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "11400251000180",
+        "anoCompra": 2026,
+        "sequencialCompra": 23,
+        "dataPublicacaoPncp": "2026-11-09T14:15:27",
+        "sequencialDocumento": 2,
+        "titulo": "TR   SERVICOS  SRP  GASES MEDICINAIS.pdf",
+        "tipoDocumentoId": 4,
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoNome": "Termo de Referência"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11400251000180/compras/2026/23/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11400251000180/compras/2026/23/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "11400251000180",
+        "anoCompra": 2026,
+        "sequencialCompra": 23,
+        "dataPublicacaoPncp": "2026-11-09T14:15:50",
+        "sequencialDocumento": 3,
+        "titulo": "ETP  SRP GASES MEDICINAIS.pdf",
+        "tipoDocumentoId": 7,
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar"
+    }
+]

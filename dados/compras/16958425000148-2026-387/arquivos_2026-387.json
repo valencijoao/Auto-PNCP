@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/16958425000148/compras/2026/387/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/16958425000148/compras/2026/387/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-01T12:44:42",
+        "cnpj": "16958425000148",
+        "anoCompra": 2026,
+        "sequencialCompra": 387,
+        "sequencialDocumento": 1,
+        "titulo": "PREGAO ELETRONICO SRP N 105 2026 SESACRE - AQUISICAO DE REAGENTES COMPATIVEIS.zip",
+        "tipoDocumentoId": 2
+    }
+]

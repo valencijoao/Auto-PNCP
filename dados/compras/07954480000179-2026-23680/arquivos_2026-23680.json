@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/23680/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/23680/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-14T09:07:11",
+        "cnpj": "07954480000179",
+        "anoCompra": 2026,
+        "sequencialCompra": 23680,
+        "sequencialDocumento": 1,
+        "titulo": "PE20260011COGERH.pdf",
+        "tipoDocumentoId": 2
+    }
+]

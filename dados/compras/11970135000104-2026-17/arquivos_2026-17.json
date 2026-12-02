@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11970135000104/compras/2026/17/arquivos/1",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoNome": "Edital",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11970135000104/compras/2026/17/arquivos/1",
+        "cnpj": "11970135000104",
+        "anoCompra": 2026,
+        "sequencialCompra": 17,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-21T11:58:32",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL__OXIGNIO__",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11970135000104/compras/2026/17/arquivos/2",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoNome": "Outros Documentos",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11970135000104/compras/2026/17/arquivos/2",
+        "cnpj": "11970135000104",
+        "anoCompra": 2026,
+        "sequencialCompra": 17,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-03T12:31:21",
+        "sequencialDocumento": 2,
+        "titulo": "SUSPENSO_PROCESSO_117.2026",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11970135000104/compras/2026/17/arquivos/3",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoNome": "Outros Documentos",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11970135000104/compras/2026/17/arquivos/3",
+        "cnpj": "11970135000104",
+        "anoCompra": 2026,
+        "sequencialCompra": 17,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-19T13:28:13",
+        "sequencialDocumento": 3,
+        "titulo": "AVISO_DE_REABERTURA_DE_LICITAO_PROC._117.2026",
+        "tipoDocumentoId": 16
+    }
+]

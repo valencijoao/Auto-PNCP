@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 2564120.24,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "04696490000163-1-000133/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92537305002402026",
+    "linkProcessoEletronico": "https://www.gov.br/compras/pt-br.",
+    "anoCompra": 2026,
+    "sequencialCompra": 133,
+    "numeroCompra": "240",
+    "processo": "0030.001041/2026-11",
+    "orgaoEntidade": {
+        "cnpj": "04696490000163",
+        "razaoSocial": "SUP. EST. DE LICITACAO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rondônia",
+        "ufSigla": "RO",
+        "municipioNome": "Porto Velho",
+        "codigoUnidade": "925373",
+        "nomeUnidade": "SUPERINTEND.ESTAD.DE COMPRAS E LICITAÇÕES-RO",
+        "codigoIbge": "1100205"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "A presente contratação tem por objeto a aquisição de veículos automotores, com o intuito de atender às demandas operacionais e administrativas da Secretaria de Estado de Finanças, conforme especificações, quantitativos e condições estabelecidas neste Termo de Referência.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-25T12:40:47"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-25T12:40:47",
+    "dataAberturaProposta": "2026-09-25T14:00:00",
+    "dataEncerramentoProposta": "2026-10-08T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-25T12:40:47",
+    "dataAtualizacao": "2026-09-25T12:40:47",
+    "dataAtualizacaoGlobal": "2026-09-25T12:42:51",
+    "usuarioNome": "Compras.gov.br"
+}

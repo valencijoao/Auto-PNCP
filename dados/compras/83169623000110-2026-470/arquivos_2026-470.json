@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/83169623000110/compras/2026/470/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83169623000110/compras/2026/470/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-12T08:14:52",
+        "cnpj": "83169623000110",
+        "anoCompra": 2026,
+        "sequencialCompra": 470,
+        "sequencialDocumento": 1,
+        "titulo": "Edital assinado 441.2026.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

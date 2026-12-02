@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "71832679000123-1-000277/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=37320105001602026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=135912209",
+    "anoCompra": 2026,
+    "sequencialCompra": 277,
+    "numeroCompra": "160",
+    "processo": "386.00008139/2026-52",
+    "orgaoEntidade": {
+        "cnpj": "71832679000123",
+        "razaoSocial": "(UO) ESP-CIA.PTA DE TRENS METROPS-CPTM",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoIbge": "3550308",
+        "codigoUnidade": "373201",
+        "nomeUnidade": "ESP-CIA. PTA DE TRENS METROPOLITANOS-CPTM"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "PRESTAÇÃO DE SERVIÇOS DE INSTALAÇÃO DE BOMBA HIDRÁULICA DE PISTÕES AXIAIS, MANGUEIRAS E ACESSÓRIOS, UTILIZADA NA REGULADORA DE LASTRO RLP-02 DA COMPANHIA PAULISTA DE TRENS METROPOLITANOS - CPTM, COM FORNECIMENTO DE MÃO DE OBRA, MATERIAIS DE INSUMOS.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-04T10:12:19"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-04T10:12:18",
+    "dataAberturaProposta": "2026-11-04T14:00:00",
+    "dataEncerramentoProposta": "2026-11-19T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-04T10:12:18",
+    "dataAtualizacao": "2026-11-04T10:12:18",
+    "dataAtualizacaoGlobal": "2026-11-04T10:13:19",
+    "usuarioNome": "Compras.gov.br"
+}

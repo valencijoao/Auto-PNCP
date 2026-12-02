@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 4170274.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394452000103-1-018842/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16012105000322026",
+    "linkProcessoEletronico": "https://licitacoeseb.4rm.eb.mil.br",
+    "anoCompra": 2026,
+    "sequencialCompra": 18842,
+    "numeroCompra": "32",
+    "processo": "64580.004005/2026-58",
+    "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "razaoSocial": "COMANDO DO EXERCITO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "codigoUnidade": "160121",
+        "nomeUnidade": "HOSPITAL GERAL DE JUIZ DE FORA",
+        "ufSigla": "MG",
+        "municipioNome": "Juiz de Fora",
+        "codigoIbge": "3136702"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de reagentes para diagnóstico clínico para Hemoglobina Glicosilada, Bioquímica, Dosagem hormonal, e Imunoensaio, Coagulação e Hematologia, com fornecimento de equipamentos (Comodato)",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-28T04:03:04"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-28T04:03:04",
+    "dataAberturaProposta": "2026-08-28T09:00:00",
+    "dataEncerramentoProposta": "2026-09-14T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-28T04:03:04",
+    "dataAtualizacao": "2026-08-28T04:03:04",
+    "dataAtualizacaoGlobal": "2026-08-28T04:09:38",
+    "usuarioNome": "Compras.gov.br"
+}

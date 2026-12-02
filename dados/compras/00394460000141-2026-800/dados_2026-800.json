@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 30000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394460000141-1-000800/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=17013306001362026",
+    "linkProcessoEletronico": "https://eprocesso.suiterfb.receita.fazenda/eprocesso/indexv.html#/ngx/processo/13032608668202611;documentoNumero=937778060",
+    "anoCompra": 2026,
+    "sequencialCompra": 800,
+    "numeroCompra": "136",
+    "processo": "13032608668202611",
+    "orgaoEntidade": {
+        "cnpj": "00394460000141",
+        "razaoSocial": "MINISTERIO DA FAZENDA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoIbge": "3550308",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoUnidade": "170133",
+        "nomeUnidade": "SUP.REGIONAL RECEITA FEDERAL DA 8A.RF/SP"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "codigo": 19
+    },
+    "objetoCompra": "Contratação de tradutor público juramentado para espanhol, com matricula e status atuante na Junta Comercial, serviço sob demanda, 300 laudas, ",
+    "informacaoComplementar": "Imprescindível registro na Junta Comercial para efetuar traduções juramentadas. Espanhol-português e vice-versa. Podem participar como pessoa física ou como sociedade unipessoal ou como empresário individual. ",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-10T12:19:58"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-10T12:19:58",
+    "dataAberturaProposta": "2026-11-10T13:00:00",
+    "dataEncerramentoProposta": "2026-11-23T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-10T12:19:58",
+    "dataAtualizacao": "2026-11-10T12:19:58",
+    "dataAtualizacaoGlobal": "2026-11-10T12:35:01",
+    "usuarioNome": "Compras.gov.br"
+}

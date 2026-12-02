@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 2507611.2,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "83169623000110-1-000470/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45323005000052026",
+    "linkProcessoEletronico": "https://www.joinville.sc.gov.br/editalpublico",
+    "anoCompra": 2026,
+    "sequencialCompra": 470,
+    "numeroCompra": "5",
+    "processo": "441/2026",
+    "orgaoEntidade": {
+        "cnpj": "83169623000110",
+        "razaoSocial": "MUNICIPIO DE JOINVILLE",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Santa Catarina",
+        "codigoUnidade": "453230",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE JOINVILLE",
+        "ufSigla": "SC",
+        "municipioNome": "Joinville",
+        "codigoIbge": "4209102"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Pregão Eletrônico nº 441/2026 - Aquisição de camas hospitalares, macas avançadas, colchões e colchonetes.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-12T08:14:52"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-12T08:14:52"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-12T08:14:52",
+    "dataAberturaProposta": "2026-08-12T08:30:00",
+    "dataEncerramentoProposta": "2026-08-24T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-12T08:14:52",
+    "dataAtualizacao": "2026-08-12T08:14:52",
+    "dataAtualizacaoGlobal": "2026-08-12T08:14:54",
+    "usuarioNome": "Compras.gov.br"
+}

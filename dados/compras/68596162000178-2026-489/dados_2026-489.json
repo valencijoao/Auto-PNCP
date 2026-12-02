@@ -1,0 +1,63 @@
+{
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "anoCompra": 2026,
+    "dataAberturaProposta": "2026-11-24T08:30:00",
+    "dataAtualizacao": "2026-11-23T16:20:10",
+    "dataAtualizacaoGlobal": "2026-11-23T16:20:10",
+    "dataEncerramentoProposta": "2026-12-08T09:30:00",
+    "dataInclusao": "2026-08-18T11:27:28",
+    "dataPublicacaoPncp": "2026-08-18T11:27:28",
+    "emendaParlamentar": null,
+    "existeResultado": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-18T11:27:29"
+        }
+    ],
+    "informacaoComplementar": null,
+    "justificativaPresencial": null,
+    "linkProcessoEletronico": "https://www.eprotocolo.pr.gov.br",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92827805000212026",
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "numeroCompra": "21",
+    "numeroControlePNCP": "68596162000178-1-000489/2026",
+    "objetoCompra": "Aquisição de veículos tipo furgão leve, para atendimento à frota do Instituto \nÁgua e Terra (IAT)",
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "orgaoEntidade": {
+        "cnpj": "68596162000178",
+        "esferaId": "E",
+        "poderId": "E",
+        "razaoSocial": "INSTITUTO AGUA E TERRA"
+    },
+    "orgaoSubRogado": null,
+    "processo": "621/2026",
+    "sequencialCompra": 489,
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "srp": false,
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "unidadeOrgao": {
+        "codigoIbge": "4106902",
+        "codigoUnidade": "928278",
+        "municipioNome": "Curitiba",
+        "nomeUnidade": "INSTITUTO ÁGUA E TERRA - CURITIBA - PR",
+        "ufNome": "Paraná",
+        "ufSigla": "PR"
+    },
+    "unidadeSubRogada": null,
+    "usuarioNome": "Compras.gov.br",
+    "valorTotalEstimado": 507960.0,
+    "valorTotalHomologado": null
+}

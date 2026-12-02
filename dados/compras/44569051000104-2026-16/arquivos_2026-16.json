@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44569051000104/compras/2026/16/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44569051000104/compras/2026/16/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "44569051000104",
+        "anoCompra": 2026,
+        "sequencialCompra": 16,
+        "dataPublicacaoPncp": "2026-10-13T09:37:31",
+        "sequencialDocumento": 1,
+        "titulo": "Edital_-_Eletronico_Oxigenio_2026-2027.pdf.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

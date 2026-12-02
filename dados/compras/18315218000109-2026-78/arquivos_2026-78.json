@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18315218000109/compras/2026/78/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18315218000109/compras/2026/78/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "18315218000109",
+        "anoCompra": 2026,
+        "sequencialCompra": 78,
+        "dataPublicacaoPncp": "2026-10-09T11:54:39",
+        "sequencialDocumento": 1,
+        "titulo": "298202651__001_Edital_Pregao_Eletronico_Processo_298_2026_FINAL.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18315218000109/compras/2026/78/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18315218000109/compras/2026/78/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "18315218000109",
+        "anoCompra": 2026,
+        "sequencialCompra": 78,
+        "dataPublicacaoPncp": "2026-10-09T11:54:54",
+        "sequencialDocumento": 2,
+        "titulo": "298202651__002_298202625__TR_Veiculos_Processo_298_2026_Final.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18315218000109/compras/2026/78/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18315218000109/compras/2026/78/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "18315218000109",
+        "anoCompra": 2026,
+        "sequencialCompra": 78,
+        "dataPublicacaoPncp": "2026-10-09T11:55:08",
+        "sequencialDocumento": 3,
+        "titulo": "298202651__004_Anexo_III_Minuta_de_Contrato_Processo_298_2026.pdf",
+        "tipoDocumentoNome": "Minuta do Contrato",
+        "tipoDocumentoDescricao": "Minuta do Contrato",
+        "tipoDocumentoId": 3
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18315218000109/compras/2026/78/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18315218000109/compras/2026/78/arquivos/4",
+        "statusAtivo": true,
+        "cnpj": "18315218000109",
+        "anoCompra": 2026,
+        "sequencialCompra": 78,
+        "dataPublicacaoPncp": "2026-10-09T11:55:18",
+        "sequencialDocumento": 4,
+        "titulo": "298202651__003_Anexo_II_Modelo_de_Proposta_Processo_298_2026.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

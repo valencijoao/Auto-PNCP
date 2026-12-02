@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 547030.89,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394544000185-1-002454/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=25704405000232026",
+    "linkProcessoEletronico": "https://sei.saude.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=58403359&infra_sistema=100000100&infra_unidade_atual=110000147&infra_hash=a3c97dfed680575a34a03457e57bc34ebcfeb0ed4d7f03976716392088acdf06",
+    "anoCompra": 2026,
+    "sequencialCompra": 2454,
+    "numeroCompra": "23",
+    "processo": "25055.000536/2026-68",
+    "orgaoEntidade": {
+        "cnpj": "00394544000185",
+        "poderId": "E",
+        "esferaId": "F",
+        "razaoSocial": "MINISTERIO DA SAUDE"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pará",
+        "ufSigla": "PA",
+        "municipioNome": "Redenção",
+        "codigoIbge": "1506138",
+        "nomeUnidade": "DISTRITO SANIT. ESP.INDIGENA- KAIAPO REDENçãO",
+        "codigoUnidade": "257044"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de insumos e equipamentos para atendimento das ações dos programas de Monitoramento da Qualidade da Água para consumo humano (MQAI) e Gerenciamento Resíduos Sólidos (GRS).",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-11T04:00:41"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-11T04:00:40",
+    "dataAberturaProposta": "2026-11-11T10:00:00",
+    "dataEncerramentoProposta": "2026-11-26T10:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-11T04:00:40",
+    "dataAtualizacao": "2026-11-11T04:00:40",
+    "dataAtualizacaoGlobal": "2026-11-11T04:38:06",
+    "usuarioNome": "Compras.gov.br"
+}

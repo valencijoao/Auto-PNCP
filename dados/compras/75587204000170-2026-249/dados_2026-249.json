@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 20408.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "75587204000170-1-000249/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98792105000362026",
+    "linkProcessoEletronico": "https://www.terraroxa.pr.gov.br/autoatendimento/servicos/consulta-de-licitacoes",
+    "anoCompra": 2026,
+    "sequencialCompra": 249,
+    "numeroCompra": "36",
+    "processo": "163",
+    "orgaoEntidade": {
+        "cnpj": "75587204000170",
+        "razaoSocial": "MUNICIPIO DE TERRA ROXA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Terra Roxa",
+        "codigoIbge": "4127403",
+        "codigoUnidade": "987921",
+        "nomeUnidade": "PREFEITURA MUN. DE TERRA ROXA - PR"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "CONTRATAÇÃO, EVENTUAL E FUTURA DE EMPRESA PARA PROVIMENTO DE AR COMPRIMIDO MEDICINAL COM FORNECIMENTO DOS CILINDROS PARA O PRONTO ATENDIMENTO MUNICIPAL, DO MUNICÍPIO DE TERRA ROXA-PR",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-28T16:29:26"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-28T16:29:26",
+    "dataAberturaProposta": "2026-09-29T08:00:00",
+    "dataEncerramentoProposta": "2026-10-14T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-28T16:29:26",
+    "dataAtualizacao": "2026-09-28T16:29:26",
+    "dataAtualizacaoGlobal": "2026-09-28T16:30:45",
+    "usuarioNome": "Compras.gov.br"
+}

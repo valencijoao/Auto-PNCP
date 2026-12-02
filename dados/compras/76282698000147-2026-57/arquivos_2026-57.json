@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76282698000147/compras/2026/57/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76282698000147/compras/2026/57/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "76282698000147",
+        "anoCompra": 2026,
+        "sequencialCompra": 57,
+        "dataPublicacaoPncp": "2026-09-01T15:56:43",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_DE_PREGO_ELETRNICO_N_222026",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76282698000147/compras/2026/57/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76282698000147/compras/2026/57/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "76282698000147",
+        "anoCompra": 2026,
+        "sequencialCompra": 57,
+        "dataPublicacaoPncp": "2026-09-15T16:15:49",
+        "sequencialDocumento": 2,
+        "titulo": "AVISO_DE_SUSPENSO__EDITAL_DE_PREGO_ELETRONICO_N_222026",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76282698000147/compras/2026/57/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76282698000147/compras/2026/57/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "76282698000147",
+        "anoCompra": 2026,
+        "sequencialCompra": 57,
+        "dataPublicacaoPncp": "2026-10-19T15:42:46",
+        "sequencialDocumento": 3,
+        "titulo": "Aviso_Ret_Ratificao_PE_222026",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76282698000147/compras/2026/57/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76282698000147/compras/2026/57/arquivos/4",
+        "statusAtivo": true,
+        "cnpj": "76282698000147",
+        "anoCompra": 2026,
+        "sequencialCompra": 57,
+        "dataPublicacaoPncp": "2026-10-19T15:42:54",
+        "sequencialDocumento": 4,
+        "titulo": "AVISO_DE_LICITAO__EDITAL_DE_PREGO_ELETRNICO_N_222026_Restabelecido",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76282698000147/compras/2026/57/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76282698000147/compras/2026/57/arquivos/5",
+        "statusAtivo": true,
+        "cnpj": "76282698000147",
+        "anoCompra": 2026,
+        "sequencialCompra": 57,
+        "dataPublicacaoPncp": "2026-10-19T15:43:00",
+        "sequencialDocumento": 5,
+        "titulo": "EDITAL_DE_PREGO_ELETRNICO_N_222026_Ret_Ratificado",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

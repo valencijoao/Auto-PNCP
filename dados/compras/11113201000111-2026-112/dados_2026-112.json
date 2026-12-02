@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 421830.67,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "11113201000111-1-000112/2026",
+    "linkSistemaOrigem": null,
+    "linkProcessoEletronico": "https://porangatu.megasofttransparencia.com.br/contratos-convenios-e-licitacoes/procedimentos-licitatorios?codigoDaLicitacao=20559",
+    "anoCompra": 2026,
+    "sequencialCompra": 112,
+    "numeroCompra": "(20559) | 54-0",
+    "processo": "15522/2026",
+    "orgaoEntidade": {
+        "cnpj": "11113201000111",
+        "esferaId": "M",
+        "poderId": "E",
+        "razaoSocial": "FUNDO MUNICIPAL DE SAUDE"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Goiás",
+        "ufSigla": "GO",
+        "municipioNome": "Porangatu",
+        "codigoUnidade": "13",
+        "nomeUnidade": "FUNDO MUNICIPAL DE SAUDE",
+        "codigoIbge": "5218003"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de 01 (um) veículo tipo van, destinado ao transporte de pacientes e equipes da Secretaria Municipal de Saúde de Porangatu/GO, com recursos oriundos de Repasse Fundo a Fundo firmado com a Secretaria de Estado da Saúde de Goiás – SES/GO, Processo nº 202600005001766, no valor total de R$ 350.000,00.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-17T09:13:32"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-13T15:34:56",
+    "dataAberturaProposta": "2026-11-16T09:00:00",
+    "dataEncerramentoProposta": "2026-11-30T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-13T15:34:56",
+    "dataAtualizacao": "2026-11-17T09:13:32",
+    "dataAtualizacaoGlobal": "2026-11-17T09:13:38",
+    "usuarioNome": "Megasoft Informática"
+}

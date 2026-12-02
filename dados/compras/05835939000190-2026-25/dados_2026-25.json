@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 2034690.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "05835939000190-1-000025/2026",
+    "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]oEBSYaliW3J0PFwzWcXaW89z4faW88WeekmkarsefBKMW/myOtFGnR7EbA6cUM0WnIAZovBeqEZgE_TGQ5QIhBQy5niRUHdsIL6jWeyF8HA=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 25,
+    "numeroCompra": "004",
+    "processo": "2026/1603",
+    "orgaoEntidade": {
+        "cnpj": "05835939000190",
+        "razaoSocial": "MUNICIPIO DE COLARES",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pará",
+        "municipioNome": "Colares",
+        "codigoUnidade": "3813",
+        "nomeUnidade": "Prefeitura Municipal de Colares",
+        "ufSigla": "PA",
+        "codigoIbge": "1502608"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "objetoCompra": "Registro de Preços para futura e eventual aquisição de 02 (dois) caminhões caçamba basculante, 01 (uma) pá carregadeira e 02 (duas) ambulâncias Tipo A, para atendimento das demandas do Município de Colares/PA e do Fundo Municipal de Saúde.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-21T09:48:12"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-21T09:48:12",
+    "dataAberturaProposta": "2026-08-21T08:00:00",
+    "dataEncerramentoProposta": "2026-09-02T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-21T09:48:12",
+    "dataAtualizacao": "2026-08-21T09:48:12",
+    "dataAtualizacaoGlobal": "2026-08-21T09:48:12",
+    "usuarioNome": "Bolsa Nacional De Compras - BNC"
+}

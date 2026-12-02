@@ -1,0 +1,22 @@
+[
+    {
+        "numeroControlePNCPCompra": "11283491000141-1-000151/2026",
+        "fonteOrcamentaria": {
+            "id": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "statusAtivo": true
+        },
+        "dataInclusao": "2026-11-09T19:26:56"
+    },
+    {
+        "numeroControlePNCPCompra": "11283491000141-1-000151/2026",
+        "fonteOrcamentaria": {
+            "id": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "statusAtivo": true
+        },
+        "dataInclusao": "2026-11-09T19:26:56"
+    }
+]

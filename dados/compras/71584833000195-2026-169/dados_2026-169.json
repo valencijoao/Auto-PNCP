@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "71584833000195-1-000169/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=40003305000492026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=arvore_visualizar&acao_origem=procedimento_visualizar&id_procedimento=124184572&infra_sistema=100000100&infra_unidade_atual=110047898&infra_hash=a98cfe1d2a6db985fc2ec1fd7128ff373cfd1d93ce4a2478205241765de0cf79",
+    "anoCompra": 2026,
+    "sequencialCompra": 169,
+    "numeroCompra": "49",
+    "processo": "023.00021520/2026-44",
+    "orgaoEntidade": {
+        "cnpj": "71584833000195",
+        "razaoSocial": "PROCURADORIA GERAL DO ESTADO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoUnidade": "400033",
+        "nomeUnidade": "ESP-FED-PROCURADORIA GERAL DO EST-FUNPROGESP",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Serviços de sistema de controle de acessos, vigilância eletrônica com catracas de reconhecimento facial e cancelas, incluindo manutenção preventiva e corretiva para a sede e PPD, da Procuradoria Geral do Estado de São Paulo.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-22T16:01:51"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-22T16:01:50",
+    "dataAberturaProposta": "2026-09-23T08:00:00",
+    "dataEncerramentoProposta": "2026-10-08T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-22T16:01:50",
+    "dataAtualizacao": "2026-09-22T16:01:50",
+    "dataAtualizacaoGlobal": "2026-09-22T16:02:52",
+    "usuarioNome": "Compras.gov.br"
+}

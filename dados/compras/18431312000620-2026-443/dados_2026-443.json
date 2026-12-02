@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 46978012.84,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "18431312000620-1-000443/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92692205003272026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 443,
+    "numeroCompra": "327",
+    "processo": "278/2026",
+    "orgaoEntidade": {
+        "cnpj": "18431312000620",
+        "razaoSocial": "MUNICIPIO DE UBERLANDIA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Uberlândia",
+        "codigoIbge": "3170206",
+        "codigoUnidade": "926922",
+        "nomeUnidade": "MMG-SECRETARIA MUN. DE ADMINIS. DE UBERLÂNDIA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Futura e eventual contratação de empresa para a prestação de serviços de sinalização horizontal e vertical com fornecimento de mão de obra, materiais e equipamentos no Município de Uberlândia - MG",
+    "informacaoComplementar": "PE RP 278/2026 - A descrição detalhada do(s) item(ns) (Termo de Referência – Anexo) deve ser analisada cuidadosamente pelas Licitantes interessadas em participar desta Licitação, pois que, em caso de divergência com a especificação divulgada pelo site https://www.gov.br/compras/pt-br prevalecerá a descrição do Termo de Referência para efetivação da contratação.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-21T10:36:49"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-21T10:36:47",
+    "dataAberturaProposta": "2026-10-06T09:00:00",
+    "dataEncerramentoProposta": "2026-10-26T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-21T10:36:47",
+    "dataAtualizacao": "2026-10-05T18:19:36",
+    "dataAtualizacaoGlobal": "2026-10-05T18:19:36",
+    "usuarioNome": "Compras.gov.br"
+}

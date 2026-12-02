@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "00348003000110-1-001286/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=13503805000452026",
+    "linkProcessoEletronico": "http://www.comprasgovernamentais.gov.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 1286,
+    "numeroCompra": "45",
+    "processo": "21195.002234/2026-79",
+    "orgaoEntidade": {
+        "cnpj": "00348003000110",
+        "razaoSocial": "EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoUnidade": "135038",
+        "nomeUnidade": "EMBRAPA RECURSOS GENETICOS/BRASILIA/DF",
+        "codigoIbge": "5300108"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;",
+        "codigo": 113
+    },
+    "objetoCompra": "Registro de preços para eventual aquisição de equipamentos de infraestrutura (nobreaks, refrigeração e eletrodomésticos, climatização split piso/teto e hi wall, equipamentos de lavanderia, ferramentas elétricas a bateria 20 V e instrumentos de medição elétrica), para a Embrapa Recursos Genéticos e Biotecnologia, conforme especificações técnicas, quantitativos estimados e condições estabelecidas no Termo de Referência e seus anexos.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-14T15:52:22"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-14T15:52:22",
+    "dataAberturaProposta": "2026-10-15T08:00:00",
+    "dataEncerramentoProposta": "2026-10-27T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-14T15:52:22",
+    "dataAtualizacao": "2026-10-14T15:52:22",
+    "dataAtualizacaoGlobal": "2026-10-14T15:53:30",
+    "usuarioNome": "Compras.gov.br"
+}

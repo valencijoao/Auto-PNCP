@@ -1,0 +1,75 @@
+{
+    "valorTotalEstimado": 705247.83,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "78200482000110-1-000263/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98846105000382026",
+    "linkProcessoEletronico": "https://sarandi.oxy.elotech.com.br/portaltransparencia/1/",
+    "anoCompra": 2026,
+    "sequencialCompra": 263,
+    "numeroCompra": "38",
+    "processo": "187/2026",
+    "orgaoEntidade": {
+        "cnpj": "78200482000110",
+        "razaoSocial": "MUNICIPIO DE SARANDI",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Sarandi",
+        "codigoIbge": "4126256",
+        "codigoUnidade": "988461",
+        "nomeUnidade": "MPR-PREFEITURA MUNICIPAL DE SARANDI"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preços para aquisição de cargas de oxigênio medicinal, oxigênio industrial e gás acetileno, com disponibilização dos cilindros em regime de comodato, destinados ao atendimento das demandas das Secretarias do Município de Sarandi/PR.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-24T17:28:46"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-24T17:28:46"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-24T17:28:46"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-24T17:28:45",
+    "dataAberturaProposta": "2026-10-01T10:00:00",
+    "dataEncerramentoProposta": "2026-10-15T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-24T17:28:45",
+    "dataAtualizacao": "2026-10-01T09:40:06",
+    "dataAtualizacaoGlobal": "2026-10-01T09:40:06",
+    "usuarioNome": "Compras.gov.br"
+}

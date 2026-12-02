@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br:63670/pncp-api/v1/orgaos/18094755000168/compras/2026/154/arquivos/6",
+        "url": "https://pncp.gov.br:63670/pncp-api/v1/orgaos/18094755000168/compras/2026/154/arquivos/6",
+        "statusAtivo": true,
+        "cnpj": "18094755000168",
+        "anoCompra": 2026,
+        "sequencialCompra": 154,
+        "dataPublicacaoPncp": "2026-10-28T13:18:21",
+        "sequencialDocumento": 6,
+        "titulo": "Proc%20219-26%20Pre%20Ele%2074-26%20Edital%20094-26%20-%20oxigenio.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br:63670/pncp-api/v1/orgaos/18094755000168/compras/2026/154/arquivos/7",
+        "url": "https://pncp.gov.br:63670/pncp-api/v1/orgaos/18094755000168/compras/2026/154/arquivos/7",
+        "statusAtivo": true,
+        "cnpj": "18094755000168",
+        "anoCompra": 2026,
+        "sequencialCompra": 154,
+        "dataPublicacaoPncp": "2026-10-28T13:18:22",
+        "sequencialDocumento": 7,
+        "titulo": "minuta%20contrato%20-%20oxigenio.pdf",
+        "tipoDocumentoNome": "Minuta do Contrato",
+        "tipoDocumentoDescricao": "Minuta do Contrato",
+        "tipoDocumentoId": 3
+    },
+    {
+        "uri": "https://pncp.gov.br:63670/pncp-api/v1/orgaos/18094755000168/compras/2026/154/arquivos/8",
+        "url": "https://pncp.gov.br:63670/pncp-api/v1/orgaos/18094755000168/compras/2026/154/arquivos/8",
+        "statusAtivo": true,
+        "cnpj": "18094755000168",
+        "anoCompra": 2026,
+        "sequencialCompra": 154,
+        "dataPublicacaoPncp": "2026-10-28T13:18:22",
+        "sequencialDocumento": 8,
+        "titulo": "TR%20-%20OXIGENIO.pdf",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4
+    },
+    {
+        "uri": "https://pncp.gov.br:63670/pncp-api/v1/orgaos/18094755000168/compras/2026/154/arquivos/9",
+        "url": "https://pncp.gov.br:63670/pncp-api/v1/orgaos/18094755000168/compras/2026/154/arquivos/9",
+        "statusAtivo": true,
+        "cnpj": "18094755000168",
+        "anoCompra": 2026,
+        "sequencialCompra": 154,
+        "dataPublicacaoPncp": "2026-10-28T13:18:23",
+        "sequencialDocumento": 9,
+        "titulo": "ETP%20-%20OXIGENIO%202026.pdf",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "tipoDocumentoId": 7
+    },
+    {
+        "uri": "https://pncp.gov.br:63670/pncp-api/v1/orgaos/18094755000168/compras/2026/154/arquivos/10",
+        "url": "https://pncp.gov.br:63670/pncp-api/v1/orgaos/18094755000168/compras/2026/154/arquivos/10",
+        "statusAtivo": true,
+        "cnpj": "18094755000168",
+        "anoCompra": 2026,
+        "sequencialCompra": 154,
+        "dataPublicacaoPncp": "2026-10-28T13:18:23",
+        "sequencialDocumento": 10,
+        "titulo": "Minuta%20ata%20-%20oxigenio.pdf",
+        "tipoDocumentoNome": "Minuta de Ata de Registro de Preços",
+        "tipoDocumentoDescricao": "Minuta de Ata de Registro de Preços",
+        "tipoDocumentoId": 19
+    }
+]

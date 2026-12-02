@@ -1,0 +1,38 @@
+[
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 1,
+        "logManutencaoDataInclusao": "2026-11-13T09:40:44",
+        "itemNumero": null,
+        "documentoTipo": null,
+        "categoriaLogManutencaoNome": "Contratação",
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "83102376000134",
+        "compraAno": 2026,
+        "compraSequencial": 182,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    },
+    {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 6,
+        "logManutencaoDataInclusao": "2026-11-13T09:40:45",
+        "itemNumero": null,
+        "documentoTipo": "Edital",
+        "categoriaLogManutencaoNome": "Documento de Contratação",
+        "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+        "documentoTitulo": "EDITAL_PREGAO_ELETRONICO_N.pdf",
+        "documentoSequencial": 1,
+        "tipoLogManutencaoNome": "Inclusão",
+        "compraOrgaoCnpj": "83102376000134",
+        "compraAno": 2026,
+        "compraSequencial": 182,
+        "itemResultadoNumero": null,
+        "itemResultadoSequencial": null
+    }
+]

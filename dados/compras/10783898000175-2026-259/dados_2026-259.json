@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 960386.67,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "10783898000175-1-000259/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15828105000992026",
+    "linkProcessoEletronico": "https://suap.ifpb.edu.br/processo_eletronico/processo/378753/",
+    "anoCompra": 2026,
+    "sequencialCompra": 259,
+    "numeroCompra": "99",
+    "processo": "23325.004799.2026-93",
+    "orgaoEntidade": {
+        "cnpj": "10783898000175",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DA PARAIBA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraíba",
+        "ufSigla": "PB",
+        "municipioNome": "Campina Grande",
+        "codigoUnidade": "158281",
+        "nomeUnidade": "INST.FED.DA PARAIBA/CAMPUS CAMPINA GRANDE",
+        "codigoIbge": "2504009"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Aquisição de Veículo Tipo Micro-ônibus para o IFPB - Campus Campina Grande",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-19T04:00:26"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-19T04:00:26",
+    "dataAberturaProposta": "2026-10-19T08:00:00",
+    "dataEncerramentoProposta": "2026-10-30T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-19T04:00:26",
+    "dataAtualizacao": "2026-10-19T04:00:26",
+    "dataAtualizacaoGlobal": "2026-10-19T04:01:44",
+    "usuarioNome": "Compras.gov.br"
+}

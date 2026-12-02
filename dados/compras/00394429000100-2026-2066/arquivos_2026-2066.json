@@ -1,0 +1,30 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00394429000100/compras/2026/2066/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394429000100/compras/2026/2066/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-21T10:45:51",
+        "cnpj": "00394429000100",
+        "anoCompra": 2026,
+        "sequencialCompra": 2066,
+        "sequencialDocumento": 1,
+        "titulo": "Aviso de Licitacao e anexos.zip",
+        "tipoDocumentoNome": "Aviso de Contratação Direta",
+        "tipoDocumentoId": 1,
+        "tipoDocumentoDescricao": "Aviso de Contratação Direta"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/00394429000100/compras/2026/2066/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394429000100/compras/2026/2066/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-21T10:46:52",
+        "cnpj": "00394429000100",
+        "anoCompra": 2026,
+        "sequencialCompra": 2066,
+        "sequencialDocumento": 2,
+        "titulo": "Autorizacao - Abertura Dispensa e Despesa.pdf",
+        "tipoDocumentoNome": "Ato que autoriza a Contratação Direta",
+        "tipoDocumentoId": 20,
+        "tipoDocumentoDescricao": "Ato que autoriza a Contratação Direta"
+    }
+]

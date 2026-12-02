@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08364655000150/compras/2026/19/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08364655000150/compras/2026/19/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T10:54:37",
+        "cnpj": "08364655000150",
+        "anoCompra": 2026,
+        "sequencialCompra": 19,
+        "sequencialDocumento": 1,
+        "titulo": "12_-_Edital_PE_016_2026.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08364655000150/compras/2026/19/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08364655000150/compras/2026/19/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T10:54:55",
+        "cnpj": "08364655000150",
+        "anoCompra": 2026,
+        "sequencialCompra": 19,
+        "sequencialDocumento": 2,
+        "titulo": "01.3_-_OR_AMENTO_ESTIMATIVO_CAMINH_O_PIPA-1.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08364655000150/compras/2026/19/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08364655000150/compras/2026/19/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T10:54:59",
+        "cnpj": "08364655000150",
+        "anoCompra": 2026,
+        "sequencialCompra": 19,
+        "sequencialDocumento": 3,
+        "titulo": "02_-_ETP_Processo_079_2026_Caminhao_Pipa_Riachuelo.pdf",
+        "tipoDocumentoId": 7,
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08364655000150/compras/2026/19/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08364655000150/compras/2026/19/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T10:55:03",
+        "cnpj": "08364655000150",
+        "anoCompra": 2026,
+        "sequencialCompra": 19,
+        "sequencialDocumento": 4,
+        "titulo": "02.1_-_Termo_de_Conv_nio_e_Autoriza__o_do_MAPA.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08364655000150/compras/2026/19/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08364655000150/compras/2026/19/arquivos/5",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T10:55:07",
+        "cnpj": "08364655000150",
+        "anoCompra": 2026,
+        "sequencialCompra": 19,
+        "sequencialDocumento": 5,
+        "titulo": "13_-_AVISO_DE_LICITA__O_PREG_O_ELETR_NICO_N__016_2026___Di_rio_Oficial_dos_Munic_pios_do_Estado_.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]

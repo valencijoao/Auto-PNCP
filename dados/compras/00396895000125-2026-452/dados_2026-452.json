@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 159913.54,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00396895000125-1-000452/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=13005805002022026",
+    "linkProcessoEletronico": "https://sei.agro.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=62413283&infra_sistema=100000100&infra_unidade_atual=110001829&infra_hash=5ed7203d71cd32846867619eceb4d94dd5b3b440c141448629b5edfe6649e925",
+    "anoCompra": 2026,
+    "sequencialCompra": 452,
+    "numeroCompra": "202",
+    "processo": "21181.001422/2025-58",
+    "orgaoEntidade": {
+        "cnpj": "00396895000125",
+        "poderId": "E",
+        "esferaId": "F",
+        "razaoSocial": "MINISTERIO DA AGRICULTURA, PECUARIA E ABASTECIMENTO"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Pedro Leopoldo",
+        "codigoIbge": "3149309",
+        "codigoUnidade": "130058",
+        "nomeUnidade": "LABORATÓRIO FEDERAL DE DEFESA AGROPECUÁRIA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de \"Vidrarias e Porcelanas\", vinculada às compras unificadas da Rede LFDA.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-20T04:03:22"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-20T04:03:22",
+    "dataAberturaProposta": "2026-10-21T08:00:00",
+    "dataEncerramentoProposta": "2026-11-06T09:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-20T04:03:22",
+    "dataAtualizacao": "2026-10-21T04:04:13",
+    "dataAtualizacaoGlobal": "2026-10-21T04:04:13",
+    "usuarioNome": "Compras.gov.br"
+}

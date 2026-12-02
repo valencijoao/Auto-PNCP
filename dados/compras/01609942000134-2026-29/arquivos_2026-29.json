@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01609942000134/compras/2026/29/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01609942000134/compras/2026/29/arquivos/1",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-19T14:08:59",
+        "cnpj": "01609942000134",
+        "anoCompra": 2026,
+        "sequencialCompra": 29,
+        "sequencialDocumento": 1,
+        "titulo": "Edital_PE_n_02220262",
+        "tipoDocumentoNome": "Edital"
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 23365682.92,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "46319000000150-1-000333/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98647703007002026",
+    "linkProcessoEletronico": "https://sei.guarulhos.sp.gov.br/sei/web/modulos/pesquisa/md_pesq_processo_exibir.php?WMm-NAEkLkZMXTUd-kGXVV6fUdqJlQTLzn08QvMr1aDxZl8u9o3bsMlVu4hy2BPeMWU4SkMs7Os2RweRZ0slbBh8gRFKOpz7zASvUG7MnDW7dQzYksjCra3IyQfOdXiK",
+    "anoCompra": 2026,
+    "sequencialCompra": 333,
+    "numeroCompra": "700",
+    "processo": "1123.2026/0001174-8",
+    "orgaoEntidade": {
+        "cnpj": "46319000000150",
+        "razaoSocial": "MUNICIPIO DE GUARULHOS",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "986477",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE GUARULHOS - SP",
+        "ufSigla": "SP",
+        "municipioNome": "Guarulhos",
+        "codigoIbge": "3518800"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 4,
+    "modalidadeNome": "Concorrência - Eletrônica",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "concorrência: modalidade de licitação para contratação de bens e serviços especiais e de obras e serviços comuns e especiais de engenharia",
+        "nome": "Lei 14.133/2021, Art. 28, II ",
+        "codigo": 2
+    },
+    "objetoCompra": "Registro de Preços para serviços comuns de engenharia destinados à execução de serviços de pintura predial interna e externa.",
+    "informacaoComplementar": "Demais especificações conforme EDITAL.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-18T14:19:54"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-18T14:19:53",
+    "dataAberturaProposta": "2026-09-18T14:30:00",
+    "dataEncerramentoProposta": "2026-10-05T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-18T14:19:53",
+    "dataAtualizacao": "2026-09-18T14:19:53",
+    "dataAtualizacaoGlobal": "2026-09-18T14:20:54",
+    "usuarioNome": "Compras.gov.br"
+}

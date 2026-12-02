@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 841660.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "13347539000163-1-000133/2026",
+    "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]F_0xHkxI7mCWcAre21X2pf6/BOSIuPw_SB7zvZm7C3Cj9Tc2UrIeDCgl7fK9XkZt2uifg8L2BFW_C1bFkVDjYdjib3mm1ydSm66bUfrEJFc=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 133,
+    "numeroCompra": "031",
+    "processo": "248/2026",
+    "orgaoEntidade": {
+        "cnpj": "13347539000163",
+        "razaoSocial": "MUNICIPIO DE NORDESTINA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Bahia",
+        "ufSigla": "BA",
+        "municipioNome": "Nordestina",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE NORDESTINA",
+        "codigoIbge": "2922656",
+        "codigoUnidade": "1"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO\r\nDE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE OXIGÊNIO GÁS MEDICINAL\r\n(INCLUINDO OS CILINDROS) PARA ATENDER AS NECESSIDADES DO HOSPITAL MUNICIPAL\r\nOTTO ALENCAR E SERVIÇO DE ATENDIMENTO MÓVEL DE URGÊNCIA (SAMU) DE NORDESTINABAHIA.\r\n",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-11T10:06:42"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-11T10:06:42"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-11T10:06:41",
+    "dataAberturaProposta": "2026-11-11T17:00:00",
+    "dataEncerramentoProposta": "2026-11-26T07:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-11T10:06:41",
+    "dataAtualizacao": "2026-11-11T10:06:41",
+    "dataAtualizacaoGlobal": "2026-11-11T10:06:42",
+    "usuarioNome": "Bolsa Nacional De Compras - BNC"
+}

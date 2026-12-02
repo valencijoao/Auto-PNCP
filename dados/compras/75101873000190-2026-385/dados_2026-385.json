@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 67730.91,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "75101873000190-1-000385/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15317805000722026",
+    "linkProcessoEletronico": "https://sei.utfpr.edu.br/sei/processo_acesso_externo_consulta.php?id_acesso_externo=186664&infra_hash=a8f1937e48ad5eef61d5d069a84e198f",
+    "anoCompra": 2026,
+    "sequencialCompra": 385,
+    "numeroCompra": "72",
+    "processo": "23064.039636/2026-40",
+    "orgaoEntidade": {
+        "cnpj": "75101873000190",
+        "razaoSocial": "UNIVERSIDADE TECNOLOGICA FEDERAL DO PARANA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "153178",
+        "nomeUnidade": "UTFPR - CAMPUS PONTA GROSSA",
+        "ufSigla": "PR",
+        "municipioNome": "Ponta Grossa",
+        "codigoIbge": "4119905"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 6,
+    "modoDisputaNome": "Fechado-Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de solução de alimentação ininterrupta de energia, composta por 1 (um) nobreak (UPS) on-line de dupla conversão, com potência nominal mínima de 20 kVA, banco de baterias compatível e expansível, interface de gerenciamento remoto e acessórios, destinada à sala de servidores da UTFPR – Campus Campo Mourão",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-09T04:00:10"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-09T04:00:10",
+    "dataAberturaProposta": "2026-09-09T08:00:00",
+    "dataEncerramentoProposta": "2026-09-21T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-09T04:00:10",
+    "dataAtualizacao": "2026-09-09T04:00:10",
+    "dataAtualizacaoGlobal": "2026-09-09T04:01:04",
+    "usuarioNome": "Compras.gov.br"
+}

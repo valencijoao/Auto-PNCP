@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/23982047000101/compras/2026/19/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/23982047000101/compras/2026/19/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "23982047000101",
+        "anoCompra": 2026,
+        "sequencialCompra": 19,
+        "dataPublicacaoPncp": "2026-10-19T09:48:52",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL007.2026_RETIFICADO",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 438640.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "44763928000101-1-000424/2026",
+    "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]1e1VICVVsiQ/XVuD6YfzHSR1UGMSJBE0/56gq1pQIQhsDw1jJANtAfAbQLgzFkphGXMDsOuaHuYivbpuwqcZkBa6kZGJQKooLuEb0qRMD38=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 424,
+    "numeroCompra": "027",
+    "processo": "10418/2026",
+    "orgaoEntidade": {
+        "cnpj": "44763928000101",
+        "razaoSocial": "MUNICIPIO DE MOCOCA",
+        "esferaId": "M",
+        "poderId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "Mococa",
+        "codigoUnidade": "4979",
+        "nomeUnidade": "Prefeitura Municipal de Mococa",
+        "codigoIbge": "3530508"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "AQUISIÇÃO DE 01 (UM) CAMINHÃO DE CARGA, ZERO QUILÔMETRO, ANO MODELO NÃO INFERIOR AO ANO DA AQUISIÇÃO, TIPO TOCO (4X2), EQUIPADO COM BAÚ FRIGORIFICO E UNIDADE DE REFRIGERAÇÃO, MOTOR A ÓLEO DIESEL COM POTÊNCIA LÍQUIDA MINIMA DE 155CV, CAPACIDADE ÚTIL DE CARGA MÍNIMA DE 4.700 KG, JÁ CONSIDERADA A INSTALAÇÃO DO BAÚ FRIGORIFICO E DA UNIDADE DE REFRIGERAÇÃO.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-24T11:43:17"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-24T11:43:17"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-24T11:43:16",
+    "dataAberturaProposta": "2026-09-28T08:00:00",
+    "dataEncerramentoProposta": "2026-10-08T09:20:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-24T11:43:16",
+    "dataAtualizacao": "2026-09-24T11:43:16",
+    "dataAtualizacaoGlobal": "2026-09-24T11:43:17",
+    "usuarioNome": "BLL Compras"
+}

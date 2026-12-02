@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 297038.21,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "29427465000105-1-000027/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15316605000022026",
+    "linkProcessoEletronico": "https://sipac.ufrrj.br/public/jsp/processos/processo_detalhado.jsf?id=104512",
+    "anoCompra": 2026,
+    "sequencialCompra": 27,
+    "numeroCompra": "2",
+    "processo": "23083.058530/2025-36",
+    "orgaoEntidade": {
+        "cnpj": "29427465000105",
+        "razaoSocial": "UNIVERSIDADE FEDERAL RURAL DO RIO DE JANEIRO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "codigoUnidade": "153166",
+        "nomeUnidade": "MEC-UFRRJ-UNIV.FED.RURAL DO R.DE JANEIRO/RJ",
+        "ufSigla": "RJ",
+        "municipioNome": "Seropédica",
+        "codigoIbge": "3305554"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de gases especiais.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-26T04:00:32"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-26T04:00:31",
+    "dataAberturaProposta": "2026-08-26T08:00:00",
+    "dataEncerramentoProposta": "2026-09-09T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-26T04:00:31",
+    "dataAtualizacao": "2026-08-26T04:00:31",
+    "dataAtualizacaoGlobal": "2026-08-26T04:06:14",
+    "usuarioNome": "Compras.gov.br"
+}

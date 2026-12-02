@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 77830460.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00399857000126-1-000379/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=19500605000842026",
+    "linkProcessoEletronico": "https://ecodevasf.codevasf.gov.br/?a=processoEletronico&f=folhear&idprocesso=162163",
+    "anoCompra": 2026,
+    "sequencialCompra": 379,
+    "numeroCompra": "84",
+    "processo": "59500.001949/2026-86-e",
+    "orgaoEntidade": {
+        "cnpj": "00399857000126",
+        "razaoSocial": "COMPANHIA DE DESENV. DO VALE DO SAO FRANCISCO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoUnidade": "195006",
+        "nomeUnidade": "CIA DE DESENV. DO VALE DO SAO FRANCISCO-DF",
+        "codigoIbge": "5300108"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;",
+        "codigo": 113
+    },
+    "objetoCompra": "Fornecimento, transporte, carga e descarga de caminhões compactadores de 6 m³, por Sistema de Registro de Preços – SRP, para atendimento de municípios na área de atuação da Codevasf nos Estados do Amapá, Pará, Ceará, Paraíba, Pernambuco, Tocantins e Goiás e no Distrito Federal, distribuídos em 8 itens, conforme Anexo II.",
+    "informacaoComplementar": " \nhttps://licitacoes.codevasf.gov.br/ ",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-15T15:03:12"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-15T15:03:12",
+    "dataAberturaProposta": "2026-10-16T08:00:00",
+    "dataEncerramentoProposta": "2026-10-29T14:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-15T15:03:12",
+    "dataAtualizacao": "2026-10-15T15:03:12",
+    "dataAtualizacaoGlobal": "2026-10-15T15:04:14",
+    "usuarioNome": "Compras.gov.br"
+}

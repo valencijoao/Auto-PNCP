@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/12356879000198/compras/2026/92/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/12356879000198/compras/2026/92/arquivos/1",
+        "sequencialDocumento": 1,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-29T07:05:52",
+        "cnpj": "12356879000198",
+        "anoCompra": 2026,
+        "sequencialCompra": 92,
+        "titulo": "EDITAL_PE182026_TR_e_ETP_Aquisio_de_gases_medicinais",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

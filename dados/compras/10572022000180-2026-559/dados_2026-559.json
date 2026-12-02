@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 737218.81,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "10572022000180-1-000559/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92615005001242026",
+    "linkProcessoEletronico": "https://sei.pe.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=104427833&infra_sistema=100000100&infra_unidade_atual=110017711&infra_hash=e094a2b3f1457fd4859533922761cc49e42853e1766635578cdb5a6fa98ebe5e",
+    "anoCompra": 2026,
+    "sequencialCompra": 559,
+    "numeroCompra": "124",
+    "processo": "0640.2026.AC 81.PE.0405.SAD.HE",
+    "orgaoEntidade": {
+        "cnpj": "10572022000180",
+        "razaoSocial": "SECRETARIA DE ADMINISTRACAO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pernambuco",
+        "ufSigla": "PE",
+        "municipioNome": "Recife",
+        "codigoUnidade": "926150",
+        "nomeUnidade": "EPE-SECRETARIA DE ADMINISTRAÇÃO DO GOVERNO",
+        "codigoIbge": "2611606"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "objetoCompra": "FORMAÇÃO DE REGISTRO DE PREÇOS PARA O FORNECIMENTO EVENTUAL DE DISPOSITIVO MÉDICO DO TIPO REAGENTES IMUNOHEMATOLÓGICOS:ANTISSOROS, SOROS, ALBUBINA BOVINA E SOLUÇÃO DE BAIXA FORÇA IÔNICA, VISANDO ATENDER AS  NECESSIDADES DO HEMOPE e HEMORREDE.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-28T10:50:50"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-28T10:50:50",
+    "dataAberturaProposta": "2026-08-31T08:00:00",
+    "dataEncerramentoProposta": "2026-09-16T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-28T10:50:50",
+    "dataAtualizacao": "2026-08-28T10:50:50",
+    "dataAtualizacaoGlobal": "2026-08-28T10:51:53",
+    "usuarioNome": "Compras.gov.br"
+}

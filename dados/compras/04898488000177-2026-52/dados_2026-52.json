@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 57027009.59,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "04898488000177-1-000052/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=39300105001512026",
+    "linkProcessoEletronico": "https://sei.antt.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=44968661&infra_sistema=100000100&infra_unidade_atual=110000113&infra_hash=2d25b706330b3feee80eb789b6887643e5ea7e4bfdc5129a0ea6e45910153ed7",
+    "anoCompra": 2026,
+    "sequencialCompra": 52,
+    "numeroCompra": "151",
+    "processo": "50500.001734/2026-91",
+    "orgaoEntidade": {
+        "cnpj": "04898488000177",
+        "razaoSocial": "AGENCIA NACIONAL DE TRANSPORTES TERRESTRES - ANTT",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "codigoIbge": "5300108",
+        "codigoUnidade": "393001",
+        "nomeUnidade": "AGENCIA NACIONAL DE TRANSPORTES TERRESTRES",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "O objeto da presente licitação é a aquisição, por meio de Registro de Preços, de veículos destinados às ações de fiscalização, conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-15T04:00:15"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-15T04:00:14",
+    "dataAberturaProposta": "2026-09-15T08:00:00",
+    "dataEncerramentoProposta": "2026-09-30T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-15T04:00:14",
+    "dataAtualizacao": "2026-09-15T04:00:14",
+    "dataAtualizacaoGlobal": "2026-09-15T04:01:26",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 10500.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394502000144-1-013961/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=79150006001512026",
+    "linkProcessoEletronico": "https://licitacoescontratos.dadm.mb/contratacoesdiretas",
+    "anoCompra": 2026,
+    "sequencialCompra": 13961,
+    "numeroCompra": "151",
+    "processo": "63321.000449/2026-11",
+    "orgaoEntidade": {
+        "cnpj": "00394502000144",
+        "razaoSocial": "COMANDO DA MARINHA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "codigoUnidade": "791500",
+        "codigoIbge": "3304557",
+        "nomeUnidade": "COMANDO DA FORCA DE SUBMARINOS"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "codigo": 19
+    },
+    "objetoCompra": "Aquisição de tubos reagentes (tubitos) de CO2, névoa de óleo, monóxido de carbono (CO) e vapor de água empregados nos\nsistemas do Complexo Hiperbárico do Navio de Socorro Submarino Guillobel (K-120).",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-20T11:20:15"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-20T11:20:14",
+    "dataAberturaProposta": "2026-10-20T12:09:00",
+    "dataEncerramentoProposta": "2026-10-23T08:09:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-20T11:20:14",
+    "dataAtualizacao": "2026-10-20T11:20:14",
+    "dataAtualizacaoGlobal": "2026-10-20T11:21:21",
+    "usuarioNome": "Compras.gov.br"
+}

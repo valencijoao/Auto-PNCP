@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 436198.35,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "75483230000158-1-000052/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98786105000022026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 52,
+    "numeroCompra": "2",
+    "processo": "75/2026",
+    "orgaoEntidade": {
+        "cnpj": "75483230000158",
+        "razaoSocial": "MUNICIPIO DE SANTO ANTONIO DO CAIUA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "987861",
+        "nomeUnidade": "PREFEITURA MUNICIPAL STO. ANTONIO DO CAIUA-PR",
+        "ufSigla": "PR",
+        "municipioNome": "Santo Antônio do Caiuá",
+        "codigoIbge": "4124202"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada no fornecimento de veículo 0km para aquisição de Micro-ônibus\n\"tipo Van\" ano 2026 com 21 lugares, conforme solicitação do departamento de esporte lazer e turismo.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-18T19:11:41"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-18T19:11:40",
+    "dataAberturaProposta": "2026-08-19T08:00:00",
+    "dataEncerramentoProposta": "2026-09-09T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-18T19:11:40",
+    "dataAtualizacao": "2026-08-18T19:11:40",
+    "dataAtualizacaoGlobal": "2026-08-18T19:12:41",
+    "usuarioNome": "Compras.gov.br"
+}

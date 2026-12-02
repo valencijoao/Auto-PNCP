@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 356435.2,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "76105550000137-1-000096/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45597805001312026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 96,
+    "numeroCompra": "131",
+    "processo": "87/2026",
+    "orgaoEntidade": {
+        "cnpj": "76105550000137",
+        "razaoSocial": "MUNICIPIO DE MANDIRITUBA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "455978",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE MANDIRITUBA - PR",
+        "ufSigla": "PR",
+        "municipioNome": "Mandirituba",
+        "codigoIbge": "4114302"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE RECARGAS DE OXIGÊNIO MEDICINAL, NITROGÊNIO LÍQUIDO E GASES INDUSTRIAIS",
+    "informacaoComplementar": "PE N.º 31/2026 PROCESSO ADMINISTRATIVO N.º 87/2026",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-10T10:29:54"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-10T10:29:53",
+    "dataAberturaProposta": "2026-09-11T08:00:00",
+    "dataEncerramentoProposta": "2026-09-24T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-10T10:29:53",
+    "dataAtualizacao": "2026-09-10T10:29:53",
+    "dataAtualizacaoGlobal": "2026-09-10T10:31:17",
+    "usuarioNome": "Compras.gov.br"
+}

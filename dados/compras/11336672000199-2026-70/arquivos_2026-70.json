@@ -1,0 +1,30 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11336672000199/compras/2026/70/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11336672000199/compras/2026/70/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "cnpj": "11336672000199",
+        "anoCompra": 2026,
+        "sequencialCompra": 70,
+        "dataPublicacaoPncp": "2026-11-03T13:49:57",
+        "titulo": "Edital",
+        "sequencialDocumento": 1
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11336672000199/compras/2026/70/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11336672000199/compras/2026/70/arquivos/2",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16,
+        "statusAtivo": true,
+        "cnpj": "11336672000199",
+        "anoCompra": 2026,
+        "sequencialCompra": 70,
+        "dataPublicacaoPncp": "2026-11-04T08:43:22",
+        "titulo": "Aviso de LicitaÃ§Ã£o. Protocolo EletrÃ´nico: 2026070307005. Objeto: AquisiÃ§Ã£o de Gases Medicinais",
+        "sequencialDocumento": 2
+    }
+]

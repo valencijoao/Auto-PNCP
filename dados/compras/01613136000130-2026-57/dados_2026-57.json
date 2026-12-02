@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 35733.45,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "01613136000130-1-000057/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98087406000492026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 57,
+    "numeroCompra": "49",
+    "processo": "79/2026",
+    "orgaoEntidade": {
+        "cnpj": "01613136000130",
+        "razaoSocial": "MUNICIPIO DE PRADO FERREIRA",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Prado Ferreira",
+        "codigoIbge": "4120333",
+        "codigoUnidade": "980874",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE PRADO FERREIRA - PR"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "codigo": 19
+    },
+    "objetoCompra": "AQUISIÇÃO DE RECARGAS DE CILINDROS DE OXIGÊNIO MEDICINAL E VÁLVULAS REGULADORAS DE PRESSÃO, DESTINADOS AO ATENDIMENTO CONTÍNUO DAS NECESSIDADES E MANUTENÇÃO DO SUPORTE À VIDA NAS UNIDADES DE SAÚDE MUNICIPAL",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-17T16:29:03"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-17T16:29:03",
+    "dataAberturaProposta": "2026-11-17T17:00:00",
+    "dataEncerramentoProposta": "2026-11-24T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-17T16:29:03",
+    "dataAtualizacao": "2026-11-17T16:29:03",
+    "dataAtualizacaoGlobal": "2026-11-17T16:30:05",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 5567016.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "20622890000180-1-000057/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92660705000142026",
+    "linkProcessoEletronico": "https://www.comprasnet.gov.br/seguro/loginPortalUASG.asp",
+    "anoCompra": 2026,
+    "sequencialCompra": 57,
+    "numeroCompra": "14",
+    "processo": "134",
+    "orgaoEntidade": {
+        "cnpj": "20622890000180",
+        "razaoSocial": "MUNICIPIO DE GOVERNADOR VALADARES",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Governador Valadares",
+        "codigoUnidade": "926607",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE GOVERNADOR VALADARES",
+        "codigoIbge": "3127701"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa especializada para disponibilização, instalação, manutenção preventiva e corretiva e operação de equipamentos de fiscalização eletrônica de avanço de sinal vermelho, parada sobre faixa de pedestres e excesso de velocidade, com monitoramento de trânsito e sistemas correlatos, para atendimento às demandas do Município de Governador Valadares-MG",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-07-28T14:29:13"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-07-28T14:29:12",
+    "dataAberturaProposta": "2026-09-29T08:00:00",
+    "dataEncerramentoProposta": "2026-10-15T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-07-28T14:29:12",
+    "dataAtualizacao": "2026-09-28T11:01:29",
+    "dataAtualizacaoGlobal": "2026-09-28T11:01:29",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 93578.58,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "63025530000104-1-003170/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=10213705000072026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=arvore_visualizar&acao_origem=procedimento_visualizar&id_procedimento=121367990&infra_sistema=100000100&infra_unidade_atual=110049921&infra_hash=aa7f9546a6af99eb28d08fda016b2127d33d2203b84e318164a633a0057c19c0",
+    "anoCompra": 2026,
+    "sequencialCompra": 3170,
+    "numeroCompra": "7",
+    "processo": "154.00011399/2026-66",
+    "orgaoEntidade": {
+        "cnpj": "63025530000104",
+        "razaoSocial": "UNIVERSIDADE DE SAO PAULO",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "102137",
+        "nomeUnidade": "ESP-INSTITUTO DE QUÍMICA - USP",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoIbge": "3550308"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Recarga de extintores",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-21T14:51:41"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-21T14:51:39",
+    "dataAberturaProposta": "2026-08-24T08:00:00",
+    "dataEncerramentoProposta": "2026-09-04T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-21T14:51:39",
+    "dataAtualizacao": "2026-08-21T14:51:39",
+    "dataAtualizacaoGlobal": "2026-08-21T15:00:04",
+    "usuarioNome": "Compras.gov.br"
+}

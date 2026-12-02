@@ -1,0 +1,44 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08096372000175/compras/2026/97/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08096372000175/compras/2026/97/arquivos/1",
+        "tipoDocumentoId": 2,
+        "cnpj": "08096372000175",
+        "anoCompra": 2026,
+        "sequencialCompra": 97,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T10:27:31",
+        "sequencialDocumento": 1,
+        "titulo": "11-Edital+PE",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08096372000175/compras/2026/97/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08096372000175/compras/2026/97/arquivos/2",
+        "tipoDocumentoId": 10,
+        "cnpj": "08096372000175",
+        "anoCompra": 2026,
+        "sequencialCompra": 97,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T10:28:09",
+        "sequencialDocumento": 2,
+        "titulo": "1-DFD_SNN_VEICULOS",
+        "tipoDocumentoNome": "Documento de Formalização da Demanda - DFD",
+        "tipoDocumentoDescricao": "Documento de Formalização da Demanda - DFD"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/08096372000175/compras/2026/97/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08096372000175/compras/2026/97/arquivos/3",
+        "tipoDocumentoId": 7,
+        "cnpj": "08096372000175",
+        "anoCompra": 2026,
+        "sequencialCompra": 97,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-30T10:29:47",
+        "sequencialDocumento": 3,
+        "titulo": "2-ETP_SNN_VEICULOS",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    }
+]

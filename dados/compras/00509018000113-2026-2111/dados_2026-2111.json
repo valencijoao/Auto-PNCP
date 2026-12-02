@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 286535.72,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00509018000113-1-002111/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=07000105000712026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 2111,
+    "numeroCompra": "71",
+    "processo": "2026.00.000000732-0",
+    "orgaoEntidade": {
+        "cnpj": "00509018000113",
+        "razaoSocial": "TRIBUNAL SUPERIOR ELEITORAL",
+        "poderId": "J",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoIbge": "5300108",
+        "codigoUnidade": "070001",
+        "nomeUnidade": "TSE _ TRIBUNAL SUPERIOR ELEITORAL/SEC.ADM/DF"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de materiais elétricos necessários à manutenção dos geradores, de multimedidores e de no-breaks, consoante especificações, exigências e prazos constantes do Termo de Referência - Anexo I do Edital.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-10T04:00:09"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-10T04:00:09",
+    "dataAberturaProposta": "2026-10-01T08:00:00",
+    "dataEncerramentoProposta": "2026-10-15T14:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-10T04:00:09",
+    "dataAtualizacao": "2026-10-01T06:16:04",
+    "dataAtualizacaoGlobal": "2026-10-01T06:16:04",
+    "usuarioNome": "Compras.gov.br"
+}

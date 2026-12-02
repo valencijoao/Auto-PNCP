@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/12367892000142/compras/2026/166/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/12367892000142/compras/2026/166/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "12367892000142",
+        "anoCompra": 2026,
+        "sequencialCompra": 166,
+        "dataPublicacaoPncp": "2026-10-22T09:04:51",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_PE_322026_OXIGENCIO_MEDICINAL",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

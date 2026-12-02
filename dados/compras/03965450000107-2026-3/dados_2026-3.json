@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "03965450000107-1-000003/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92792905000032026",
+    "linkProcessoEletronico": "https://am.senac.br/licitacoes/",
+    "anoCompra": 2026,
+    "sequencialCompra": 3,
+    "numeroCompra": "3",
+    "processo": "255",
+    "orgaoEntidade": {
+        "cnpj": "03965450000107",
+        "razaoSocial": "SERVICO NACIONAL DE APRENDIZAGEM COMERCIAL",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Amazonas",
+        "ufSigla": "AM",
+        "municipioNome": "Manaus",
+        "codigoIbge": "1302603",
+        "codigoUnidade": "927929",
+        "nomeUnidade": "SERVIÇO NACIONAL DE APRENDIZAGEM COMERCIAL-AM"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "AQUISIÇÃO DE VEÍCULOS AUTOMOTORES NOVOS – 0 KM, COM AS REVISÕES PROGRAMADAS DO PERÍODO DE GARANTIA INCLUSAS, COMPREENDENDO PICK-UP, FURGÃO LEVE E FURGÃO GRANDE PARA CARGA, DESTINADOS À RENOVAÇÃO DA FROTA DO DEPARTAMENTO REGIONAL DO SENAC/AM.",
+    "informacaoComplementar": "EM CASO DE DIVERGÊNCIA ENTRE AS ESPECIFICAÇÕES DOS ITENS INSERIDOS NO SISTEMA DO COMPRASNET E AS DESTE EDITAL E SEUS ANEXOS, PREVALECERÃO AS CONSTANTES NO EDITAL E SEUS ANEXOS.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-06T12:24:49"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-06T12:24:48",
+    "dataAberturaProposta": "2026-11-09T10:00:00",
+    "dataEncerramentoProposta": "2026-11-19T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-06T12:24:48",
+    "dataAtualizacao": "2026-11-06T12:24:48",
+    "dataAtualizacaoGlobal": "2026-11-06T12:25:50",
+    "usuarioNome": "Compras.gov.br"
+}

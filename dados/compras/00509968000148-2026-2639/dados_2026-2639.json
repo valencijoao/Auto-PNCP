@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 12553917.5,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00509968000148-1-002639/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=08000305001742026",
+    "linkProcessoEletronico": "https://proad.trt8.jus.br/proad/pages/fichadoprocesso.xhtml?faces-redirect=true&numeroProtocolo=820&numeroAno=2026&tab=tabFichaDocumento",
+    "anoCompra": 2026,
+    "sequencialCompra": 2639,
+    "numeroCompra": "174",
+    "processo": "820/2026",
+    "orgaoEntidade": {
+        "cnpj": "00509968000148",
+        "razaoSocial": "TRIBUNAL SUPERIOR DO TRABALHO",
+        "poderId": "J",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pará",
+        "codigoUnidade": "080003",
+        "nomeUnidade": "TRIBUNAL REGIONAL DO TRABALHO DA 8A.REGIAO",
+        "ufSigla": "PA",
+        "municipioNome": "Belém",
+        "codigoIbge": "1501402"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição, via sistema de registro de preços, de 15 (quinze) veículos automotores, tipo pick-up, cabine dupla, tração 4x4, motorização diesel, zero quilômetro, ano/modelo de fabricação igual ou superior ao ano da contratação, destinados ao atendimento das demandas operacionais da Coordenadoria de Segurança Institucional do Tribunal Regional do Trabalho da 8ª Região, conforme condições e prazos definidos no ANEXO I - TERMO DE REFERÊNCIA e APENSOS.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-14T04:00:23"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-14T04:00:23",
+    "dataAberturaProposta": "2026-08-21T08:00:00",
+    "dataEncerramentoProposta": "2026-09-02T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-14T04:00:23",
+    "dataAtualizacao": "2026-08-21T04:04:18",
+    "dataAtualizacaoGlobal": "2026-08-21T04:04:18",
+    "usuarioNome": "Compras.gov.br"
+}

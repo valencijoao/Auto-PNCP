@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 62510.45,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "76002641000147-1-000352/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98782305000252026",
+    "linkProcessoEletronico": "https://rionegro.atende.net/transparencia/item/licitacoes-gerais/3085/2026/309",
+    "anoCompra": 2026,
+    "sequencialCompra": 352,
+    "numeroCompra": "25",
+    "processo": "290/2026",
+    "orgaoEntidade": {
+        "cnpj": "76002641000147",
+        "razaoSocial": "MUNICIPIO DE RIO NEGRO",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Rio Negro",
+        "codigoIbge": "4122305",
+        "codigoUnidade": "987823",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE RIO NEGRO/PR"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Aquisição de cargas de oxigênio e ar comprimido medicinal.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-23T16:13:52"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-23T16:13:52",
+    "dataAberturaProposta": "2026-09-24T08:00:00",
+    "dataEncerramentoProposta": "2026-10-07T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-23T16:13:52",
+    "dataAtualizacao": "2026-09-23T16:13:52",
+    "dataAtualizacaoGlobal": "2026-09-23T16:14:57",
+    "usuarioNome": "Compras.gov.br"
+}

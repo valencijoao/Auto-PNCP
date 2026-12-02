@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 18870.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "76247360000154-1-000081/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98794905000192026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 81,
+    "numeroCompra": "19",
+    "processo": "33",
+    "orgaoEntidade": {
+        "cnpj": "76247360000154",
+        "esferaId": "M",
+        "razaoSocial": "MUNICIPIO DE XAMBRE",
+        "poderId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Xambrê",
+        "codigoIbge": "4128807",
+        "codigoUnidade": "987949",
+        "nomeUnidade": "MPR-PREFEITURA MUNICIPAL DE XAMBRÊ"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de preços para futura e eventual aquisição de nitrogênio líquido para conservação sêmen bovino utilizados em inseminação.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-09T09:57:11"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-09T09:57:11",
+    "dataAberturaProposta": "2026-11-10T08:00:00",
+    "dataEncerramentoProposta": "2026-11-30T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-09T09:57:11",
+    "dataAtualizacao": "2026-11-09T09:57:11",
+    "dataAtualizacaoGlobal": "2026-11-09T09:58:11",
+    "usuarioNome": "Compras.gov.br"
+}

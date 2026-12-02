@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "56023443000152-1-000576/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09220105004182026",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=123043853&infra_sistema=100000100&infra_unidade_atual=110046500&infra_hash=362ed71d05ae4dc7cf3004e8fe382997f4e9ad06d95ae5956eea72d2f6a8229d",
+    "anoCompra": 2026,
+    "sequencialCompra": 576,
+    "numeroCompra": "418",
+    "processo": "146.00005923/2026-41",
+    "orgaoEntidade": {
+        "cnpj": "56023443000152",
+        "razaoSocial": "HOSPITAL DAS CLINICAS DA FACULDADE DE MEDICINA DE RPUSP",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "092201",
+        "nomeUnidade": "ESP-HOSPITAL DAS CLINICAS RIBEIRAO PRETO",
+        "ufSigla": "SP",
+        "municipioNome": "Ribeirão Preto",
+        "codigoIbge": "3543402"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "CONSTITUIÇÃO DE SISTEMA DE REGISTRO DE PREÇOS PARA AQUISIÇÃO FUTURA E EVENTUAL DE MATERIAL DE CONSUMO, MAMADEIRA",
+    "informacaoComplementar": "Houve manifestação de interesse conforme IRP 361/2026",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-02T15:17:40"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-02T15:17:40",
+    "dataAberturaProposta": "2026-09-03T08:00:00",
+    "dataEncerramentoProposta": "2026-09-18T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-02T15:17:40",
+    "dataAtualizacao": "2026-09-02T15:17:40",
+    "dataAtualizacaoGlobal": "2026-09-02T15:18:41",
+    "usuarioNome": "Compras.gov.br"
+}

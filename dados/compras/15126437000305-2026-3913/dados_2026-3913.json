@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "15126437000305-1-003913/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15590105001052026",
+    "linkProcessoEletronico": "https://sei.ebserh.gov.br/sei/modulos/ebserh/tlc/md_ebserh_tlc_processo_exibir.php?hash=NGI3MjBlOTQwMTQzOGM1MWQyYWIyMzFlNDEyOTM1OGM5NjM1MmI4N2MzSnpQWHg4ZURndlNIbGpka2w1VFdNOWZId3pORFV4Tlh4OA==",
+    "anoCompra": 2026,
+    "sequencialCompra": 3913,
+    "numeroCompra": "105",
+    "processo": "23762.011753/2026-71",
+    "orgaoEntidade": {
+        "cnpj": "15126437000305",
+        "razaoSocial": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+        "poderId": "N",
+        "esferaId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Sul",
+        "ufSigla": "RS",
+        "municipioNome": "Pelotas",
+        "codigoIbge": "4314407",
+        "codigoUnidade": "155901",
+        "nomeUnidade": "HOSPITAL ESCOLA DA UNIV. FEDERAL DE PELOTAS"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "PREGÃO TRADICIONAL - Aquisição de Produtos para Saúde - Insumos para o Lactário: Bomba Extratora de Leite Materno, Frasco Coletor de Leite, Mamadeira, Bico para Mamadeira, Proveta, Béquer, Jarra, Proveta, Fita Teste para Concentração de Cloro e Desinfetante",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-28T04:00:09"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-28T04:00:09",
+    "dataAberturaProposta": "2026-09-28T08:00:00",
+    "dataEncerramentoProposta": "2026-10-08T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-28T04:00:09",
+    "dataAtualizacao": "2026-09-28T04:00:09",
+    "dataAtualizacaoGlobal": "2026-09-28T04:01:12",
+    "usuarioNome": "Compras.gov.br"
+}

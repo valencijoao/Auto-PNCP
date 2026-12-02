@@ -1,0 +1,7 @@
+1 - Pipeline de mineração
+2 - Domínios
+3 - Tradução
+4 - Gerador de dataset
+5 - Normalização
+6 - Armazenamento estruturado
+ 

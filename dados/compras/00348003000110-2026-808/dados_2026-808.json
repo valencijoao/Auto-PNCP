@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 6397.2,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 2,
+    "orcamentoSigilosoDescricao": "Compra parcialmente sigilosa",
+    "numeroControlePNCP": "00348003000110-1-000808/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=13501405000202026",
+    "linkProcessoEletronico": "https://sei.sede.embrapa.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=14962831",
+    "anoCompra": 2026,
+    "sequencialCompra": 808,
+    "numeroCompra": "20",
+    "processo": "21186.001369/2026-26",
+    "orgaoEntidade": {
+        "cnpj": "00348003000110",
+        "razaoSocial": "EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Bahia",
+        "codigoUnidade": "135014",
+        "nomeUnidade": "EMBRAPA MANDIOCA FRUT./CRUZ DAS ALMAS/BA",
+        "ufSigla": "BA",
+        "municipioNome": "Cruz das Almas",
+        "codigoIbge": "2909802"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;",
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "codigo": 113
+    },
+    "objetoCompra": "Registro de preço para eventual aquisição de gases e misturas gasosas para a Embrapa/CNPMF",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-25T10:55:36"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-25T10:55:36",
+    "dataAberturaProposta": "2026-08-26T08:00:00",
+    "dataEncerramentoProposta": "2026-09-09T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-25T10:55:36",
+    "dataAtualizacao": "2026-08-25T10:55:36",
+    "dataAtualizacaoGlobal": "2026-08-25T10:56:41",
+    "usuarioNome": "Compras.gov.br"
+}

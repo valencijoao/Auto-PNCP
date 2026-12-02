@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 42096873.34,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394452000103-1-019752/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16035305000412026",
+    "linkProcessoEletronico": "https://pncp.gov.br/app/pca/00394452000103/2027/378",
+    "anoCompra": 2026,
+    "sequencialCompra": 19752,
+    "numeroCompra": "41",
+    "processo": "64044.003770/2026-28",
+    "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "razaoSocial": "COMANDO DO EXERCITO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Roraima",
+        "ufSigla": "RR",
+        "municipioNome": "Boa Vista",
+        "codigoUnidade": "160353",
+        "nomeUnidade": "6 BATALHAO DE ENGENHARIA DE CONSTRUCAO/RR",
+        "codigoIbge": "1400100"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Trata-se de processo administrativo que tem por finalidade a eventual aquisição de VIATURAS E EQUIPAMENTOS, mediante licitação pública,\nna modalidade pregão pelo Sistema de Registro de Preços, em sua forma eletrônica, conforme justificativa e especificações constantes do termo de\nreferência e seus anexos.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-11T04:09:18"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-11T04:09:17",
+    "dataAberturaProposta": "2026-09-24T08:00:00",
+    "dataEncerramentoProposta": "2026-10-06T10:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-11T04:09:17",
+    "dataAtualizacao": "2026-09-24T04:26:20",
+    "dataAtualizacaoGlobal": "2026-09-24T04:26:20",
+    "usuarioNome": "Compras.gov.br"
+}

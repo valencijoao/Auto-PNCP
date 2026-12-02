@@ -1,0 +1,30 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/10358174000184/compras/2026/96/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10358174000184/compras/2026/96/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-07T12:15:23",
+        "cnpj": "10358174000184",
+        "anoCompra": 2026,
+        "sequencialCompra": 96,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_PL_112_2026_PE_042__2026_EQUIPAMENTOS_PERMANENTES.docx",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/10358174000184/compras/2026/96/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/10358174000184/compras/2026/96/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-07T12:16:39",
+        "cnpj": "10358174000184",
+        "anoCompra": 2026,
+        "sequencialCompra": 96,
+        "sequencialDocumento": 2,
+        "titulo": "EDITAL_PL_112_2026_PE_042__2026_EQUIPAMENTOS_PERMANENTES_AJUSTADO__1_.docx",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

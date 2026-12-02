@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18133306000181/compras/2026/70/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18133306000181/compras/2026/70/arquivos/1",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-24T14:46:02",
+        "cnpj": "18133306000181",
+        "anoCompra": 2026,
+        "sequencialCompra": 70,
+        "sequencialDocumento": 1,
+        "titulo": "PROCESSO_LICITATRIO_N_1132026__SERVIOS_LOCAO_DE_EQUIPAMENTOS_E_RECARGA_OXIGNIO_MEDICIAL",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

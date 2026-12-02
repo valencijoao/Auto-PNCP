@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "05149083000107-1-000031/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98043105000072026",
+    "linkProcessoEletronico": "https://www.gov.br/compras/pt-br",
+    "anoCompra": 2026,
+    "sequencialCompra": 31,
+    "numeroCompra": "7",
+    "processo": "0058/2026",
+    "orgaoEntidade": {
+        "cnpj": "05149083000107",
+        "esferaId": "M",
+        "razaoSocial": "MUNICIPIO DE BONITO",
+        "poderId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pará",
+        "ufSigla": "PA",
+        "municipioNome": "Bonito",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE BONITO - PA",
+        "codigoUnidade": "980431",
+        "codigoIbge": "1501600"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "AQUISIÇÃO DE VEÍCULOS, OBJETIVANDO ATENDER ÀS NECESSIDADES DA PREFEITURA, SECRETARIAS E FUNDOS MUNICIPAIS DO MUNICÍPIO DE BONITO/PA",
+    "informacaoComplementar": "AQUISIÇÃO DE VEÍCULOS, OBJETIVANDO ATENDER ÀS NECESSIDADES DA PREFEITURA, SECRETARIAS E FUNDOS MUNICIPAIS DO MUNICÍPIO DE BONITO/PA",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-07-27T21:46:12"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-07-27T21:46:11",
+    "dataAberturaProposta": "2026-10-22T08:00:00",
+    "dataEncerramentoProposta": "2026-11-05T14:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-07-27T21:46:11",
+    "dataAtualizacao": "2026-10-21T22:32:48",
+    "dataAtualizacaoGlobal": "2026-10-21T22:32:48",
+    "usuarioNome": "Compras.gov.br"
+}

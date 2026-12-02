@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88489786000101/compras/2026/188/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88489786000101/compras/2026/188/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-25T08:25:57",
+        "cnpj": "88489786000101",
+        "anoCompra": 2026,
+        "sequencialCompra": 188,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_E_ANEXOS_PCE_48_2026.7z",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88489786000101/compras/2026/188/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88489786000101/compras/2026/188/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-25T08:26:00",
+        "cnpj": "88489786000101",
+        "anoCompra": 2026,
+        "sequencialCompra": 188,
+        "sequencialDocumento": 2,
+        "titulo": "RETIF_E_PRORROG_N__2_PCE_48-2026.zip",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88489786000101/compras/2026/188/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88489786000101/compras/2026/188/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-25T08:26:01",
+        "cnpj": "88489786000101",
+        "anoCompra": 2026,
+        "sequencialCompra": 188,
+        "sequencialDocumento": 3,
+        "titulo": "FASE_PREPARAT_RIA_PCE_48_2026.7z",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88489786000101/compras/2026/188/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88489786000101/compras/2026/188/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-25T08:26:02",
+        "cnpj": "88489786000101",
+        "anoCompra": 2026,
+        "sequencialCompra": 188,
+        "sequencialDocumento": 4,
+        "titulo": "ATA_02_PCE_48_2026.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/88489786000101/compras/2026/188/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/88489786000101/compras/2026/188/arquivos/5",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-25T08:26:03",
+        "cnpj": "88489786000101",
+        "anoCompra": 2026,
+        "sequencialCompra": 188,
+        "sequencialDocumento": 5,
+        "titulo": "RETIF_E_PRORROG_N__1_PCE_48-2026.zip",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]

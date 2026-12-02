@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 139900.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "21040001000130-1-000203/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15303005002812026",
+    "linkProcessoEletronico": "https://sipac.unifei.edu.br/public/jsp/portal.jsf",
+    "anoCompra": 2026,
+    "sequencialCompra": 203,
+    "numeroCompra": "281",
+    "processo": "23088.0248/2026-39",
+    "orgaoEntidade": {
+        "cnpj": "21040001000130",
+        "esferaId": "F",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DE ITAJUBA",
+        "poderId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG",
+        "municipioNome": "Itajubá",
+        "codigoUnidade": "153030",
+        "nomeUnidade": "UNIVERSIDADE FEDERAL DE ITAJUBA/MG",
+        "codigoIbge": "3132404"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de sistema de alimentação ininterrupta (UPS/Nobreak) destinados à infraestrutura computacional da Universidade Federal de Itajubá (UNIFEI), incluindo fornecimento de componentes e acessórios, startup e testes de funcionamento, conforme condições estabelecidas no Edital e seus anexos.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-13T07:00:03"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-13T07:00:03",
+    "dataAberturaProposta": "2026-10-13T08:00:00",
+    "dataEncerramentoProposta": "2026-10-27T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-13T07:00:03",
+    "dataAtualizacao": "2026-10-13T07:00:03",
+    "dataAtualizacaoGlobal": "2026-10-13T07:01:10",
+    "usuarioNome": "Compras.gov.br"
+}

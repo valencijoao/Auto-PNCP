@@ -1,0 +1,69 @@
+{
+    "valorTotalEstimado": 300734.08,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "28741080000155-1-000126/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98583705001332026",
+    "linkProcessoEletronico": "https://sei.ib.itaborai.rj.gov.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 126,
+    "numeroCompra": "133",
+    "processo": "2269/2024",
+    "orgaoEntidade": {
+        "cnpj": "28741080000155",
+        "poderId": "N",
+        "esferaId": "M",
+        "razaoSocial": "MUNICIPIO DE ITABORAI"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Itaboraí",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE ITABORAI - RJ",
+        "codigoUnidade": "985837",
+        "codigoIbge": "3301900"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "AQUISIÇÃO DE VEÍCULO TIPO VAN COM ACESSIBILIDADE",
+    "informacaoComplementar": "Para maiores informações: licitacaoesclarecimentos@itaborai.rj.gov.br  \nSolicitamos que os licitantes prestem atenção no Termo de Referência quanto aos descritivos reais dos itens!  \nEm razão do Compras.gov não disponibilizar dos mesmos descritivos do Termo de Referência, foram usadas descrições genéricas. Informo que todas as informações, pedidos de esclarecimentos e impugnações são disponibilizados no portal transparência da Prefeitura de Itaboraí.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-06T10:13:53"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-06T10:13:53"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-06T10:13:52",
+    "dataAberturaProposta": "2026-11-06T10:00:00",
+    "dataEncerramentoProposta": "2026-11-24T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-06T10:13:52",
+    "dataAtualizacao": "2026-11-06T10:13:52",
+    "dataAtualizacaoGlobal": "2026-11-06T10:14:54",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 5616260.96,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394452000103-1-022414/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16039205000802026",
+    "linkProcessoEletronico": "https://licitacoeseb.3rm.eb.mil.br/home",
+    "anoCompra": 2026,
+    "sequencialCompra": 22414,
+    "numeroCompra": "80",
+    "processo": "64292.034355/2026-94",
+    "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "esferaId": "F",
+        "razaoSocial": "COMANDO DO EXERCITO",
+        "poderId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Sul",
+        "ufSigla": "RS",
+        "municipioNome": "Porto Alegre",
+        "codigoUnidade": "160392",
+        "nomeUnidade": "CMDO DA 3 REGIAO MILITAR/RS",
+        "codigoIbge": "4314902"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de viaturas administrativas (SUV/Minivan, Sedã e Picape 4x4), de veículo tipo van para transporte coletivo de pessoal e de viaturas do tipo furgão destinadas ao suporte de saúde (suporte básico e UTI móvel) em benefício da 3ª RM e suas OMDS, conforme DFD 115/2026.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-19T04:00:13"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-19T04:00:12",
+    "dataAberturaProposta": "2026-11-05T08:00:00",
+    "dataEncerramentoProposta": "2026-11-17T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-19T04:00:12",
+    "dataAtualizacao": "2026-11-05T04:12:04",
+    "dataAtualizacaoGlobal": "2026-11-05T04:12:04",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 4902591.89,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00509018000113-1-002416/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=07000705002602026",
+    "linkProcessoEletronico": "https://sei.tre-ce.jus.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=1466371&infra_sistema=100000100&infra_unidade_atual=110001075&infra_hash=9bdf88c3fc0457bcf02a97696b40bc3ffe901b508de68291524901d513b292c6",
+    "anoCompra": 2026,
+    "sequencialCompra": 2416,
+    "numeroCompra": "260",
+    "processo": "2026.0.000004928-6",
+    "orgaoEntidade": {
+        "cnpj": "00509018000113",
+        "razaoSocial": "TRIBUNAL SUPERIOR ELEITORAL",
+        "poderId": "J",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Ceará",
+        "ufSigla": "CE",
+        "municipioNome": "Fortaleza",
+        "nomeUnidade": "TRIBUNAL REGIONAL ELEITORAL DO CEARA",
+        "codigoIbge": "2304400",
+        "codigoUnidade": "070007"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Eventual aquisição de veículos automotores novos (zero quilômetro), destinados à renovação, recomposição e modernização da frota oficial do Tribunal Regional Eleitoral do Ceará (TRE‑CE), conforme as especificações e quantidades do Termo de Referência.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-21T04:00:24"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-21T04:00:23",
+    "dataAberturaProposta": "2026-10-21T08:00:00",
+    "dataEncerramentoProposta": "2026-11-10T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-21T04:00:23",
+    "dataAtualizacao": "2026-10-21T04:00:23",
+    "dataAtualizacaoGlobal": "2026-10-21T04:01:38",
+    "usuarioNome": "Compras.gov.br"
+}

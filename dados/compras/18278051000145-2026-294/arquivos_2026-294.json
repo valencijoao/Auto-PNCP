@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18278051000145/compras/2026/294/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18278051000145/compras/2026/294/arquivos/1",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2,
+        "statusAtivo": true,
+        "cnpj": "18278051000145",
+        "anoCompra": 2026,
+        "sequencialCompra": 294,
+        "dataPublicacaoPncp": "2026-11-03T13:57:53",
+        "titulo": "EDITAL_PREGAO_ELETRONICO_N_162026__SISTEMA_DE_AR_COMPRIMIDO_assinado",
+        "sequencialDocumento": 1
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18278051000145/compras/2026/294/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18278051000145/compras/2026/294/arquivos/2",
+        "tipoDocumentoNome": "Documento de Formalização da Demanda - DFD",
+        "tipoDocumentoDescricao": "Documento de Formalização da Demanda - DFD",
+        "tipoDocumentoId": 10,
+        "statusAtivo": true,
+        "cnpj": "18278051000145",
+        "anoCompra": 2026,
+        "sequencialCompra": 294,
+        "dataPublicacaoPncp": "2026-11-03T13:57:55",
+        "titulo": "DFD_RETIFICADO",
+        "sequencialDocumento": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18278051000145/compras/2026/294/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18278051000145/compras/2026/294/arquivos/3",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar",
+        "tipoDocumentoId": 7,
+        "statusAtivo": true,
+        "cnpj": "18278051000145",
+        "anoCompra": 2026,
+        "sequencialCompra": 294,
+        "dataPublicacaoPncp": "2026-11-03T13:57:56",
+        "titulo": "ETP",
+        "sequencialDocumento": 3
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18278051000145/compras/2026/294/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18278051000145/compras/2026/294/arquivos/4",
+        "tipoDocumentoNome": "Mapa de Riscos",
+        "tipoDocumentoDescricao": "Mapa de Riscos",
+        "tipoDocumentoId": 9,
+        "statusAtivo": true,
+        "cnpj": "18278051000145",
+        "anoCompra": 2026,
+        "sequencialCompra": 294,
+        "dataPublicacaoPncp": "2026-11-03T13:57:57",
+        "titulo": "MAPA_DE_RISCO",
+        "sequencialDocumento": 4
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18278051000145/compras/2026/294/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18278051000145/compras/2026/294/arquivos/5",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência",
+        "tipoDocumentoId": 4,
+        "statusAtivo": true,
+        "cnpj": "18278051000145",
+        "anoCompra": 2026,
+        "sequencialCompra": 294,
+        "dataPublicacaoPncp": "2026-11-03T13:57:58",
+        "titulo": "TR_Retificado__Centrais_de_Gases_Medicinaisdocx_assinado_assinado_assinadodocx",
+        "sequencialDocumento": 5
+    }
+]

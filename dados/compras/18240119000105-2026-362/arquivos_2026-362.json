@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18240119000105/compras/2026/362/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18240119000105/compras/2026/362/arquivos/1",
+        "cnpj": "18240119000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 362,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-03T10:00:59",
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18240119000105/compras/2026/362/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18240119000105/compras/2026/362/arquivos/2",
+        "cnpj": "18240119000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 362,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-03T10:01:01",
+        "sequencialDocumento": 2,
+        "titulo": "TERMO_DE_REFERENCIA.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18240119000105/compras/2026/362/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18240119000105/compras/2026/362/arquivos/3",
+        "cnpj": "18240119000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 362,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-03T10:01:05",
+        "sequencialDocumento": 3,
+        "titulo": "MINUTA_DO_CONTRATO.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18240119000105/compras/2026/362/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18240119000105/compras/2026/362/arquivos/4",
+        "cnpj": "18240119000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 362,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-03T10:01:06",
+        "sequencialDocumento": 4,
+        "titulo": "Edital_Preg_o_Eletr_nico_131_-2026_-_Contrata__o_Fornecimento_de_Oxig_nio_-_Republica__o.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18240119000105/compras/2026/362/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18240119000105/compras/2026/362/arquivos/5",
+        "cnpj": "18240119000105",
+        "anoCompra": 2026,
+        "sequencialCompra": 362,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-03T10:01:07",
+        "sequencialDocumento": 5,
+        "titulo": "Termo_de_Referencia_-_Novo.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos",
+        "tipoDocumentoId": 16
+    }
+]

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 624618.3,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "25053133000157-1-000137/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92540205001552026",
+    "linkProcessoEletronico": "https://sei.tceto.tc.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=10000001016597&infra_sistema=100000100&infra_unidade_atual=110000964&infra_hash=d99a749f945c62b88856450bee84b0a2b465f02280224e4b4af5ee9a2b21563a",
+    "anoCompra": 2026,
+    "sequencialCompra": 137,
+    "numeroCompra": "155",
+    "processo": "26.000680-7",
+    "orgaoEntidade": {
+        "cnpj": "25053133000157",
+        "razaoSocial": "TRIBUNAL DE CONTAS DO ESTADO DO TOCANTINS",
+        "poderId": "L",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Tocantins",
+        "ufSigla": "TO",
+        "municipioNome": "Palmas",
+        "codigoIbge": "1721000",
+        "codigoUnidade": "925402",
+        "nomeUnidade": "TRIBUNAL DE CONTAS DO ESTADO DE TOCANTINS"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": " Contratação de solução integrada de Sistema Ininterrupto de Energia (UPS/Nobreak) para o Datacenter do TCE-TO, composta por 2 (dois) nobreaks trifásicos de 40 kVA para operação em modo paralelo, 2 (dois) bancos de baterias, módulos de comunicação e paralelismo, desinstalação da solução atualmente em operação, instalação da nova solução e migração das cargas, configuração, ativação, testes, comissionamento, garantia integral por 5 (cinco) anos e serviços de manutenção associados.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-04T15:31:37"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-04T15:31:36",
+    "dataAberturaProposta": "2026-11-05T08:00:00",
+    "dataEncerramentoProposta": "2026-11-19T09:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-04T15:31:36",
+    "dataAtualizacao": "2026-11-04T15:31:36",
+    "dataAtualizacaoGlobal": "2026-11-04T15:32:41",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 146720.3,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394502000144-1-013386/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=71400005000272026",
+    "linkProcessoEletronico": "https://licitacoescontratos.marinha.mil.br/contratacaodireta/34763",
+    "anoCompra": 2026,
+    "sequencialCompra": 13386,
+    "numeroCompra": "27",
+    "processo": "61272.000628/2026-47",
+    "orgaoEntidade": {
+        "cnpj": "00394502000144",
+        "razaoSocial": "COMANDO DA MARINHA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoUnidade": "714000",
+        "nomeUnidade": "GABINETE DO MINISTRO DA MARINHA-09",
+        "codigoIbge": "5300108"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de 10 (dez) equipamentos de proteção e fornecimento ininterrupto de energia tipo Nobreak (UPS), com potência mínima de 10kVA, tecnologia On-line de dupla conversão, saída senoidal pura, incluindo banco de baterias compatível, garantia técnica e suporte do fabricante, conforme condições e especificações técnicas detalhadas no Termo de Referência.",
+    "informacaoComplementar": "\"O Registro de Preços visa atender às demandas de fornecimento parcelado conforme a necessidade da Administração. As especificações técnicas detalhadas dos Nobreaks de 10 kVA, prazos de entrega, condições de garantia e assistência técnica constam integralmente no Termo de Referência anexo a este processo.\"",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-13T07:03:05"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-13T07:03:05",
+    "dataAberturaProposta": "2026-10-13T09:00:00",
+    "dataEncerramentoProposta": "2026-10-27T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-13T07:03:05",
+    "dataAtualizacao": "2026-10-13T07:03:05",
+    "dataAtualizacaoGlobal": "2026-10-13T07:04:09",
+    "usuarioNome": "Compras.gov.br"
+}

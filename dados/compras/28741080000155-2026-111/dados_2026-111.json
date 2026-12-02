@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 300734.08,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "28741080000155-1-000111/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98583705001182026",
+    "linkProcessoEletronico": "https://sei.ib.itaborai.rj.gov.br/",
+    "anoCompra": 2026,
+    "sequencialCompra": 111,
+    "numeroCompra": "118",
+    "processo": "2269/2024",
+    "orgaoEntidade": {
+        "cnpj": "28741080000155",
+        "razaoSocial": "MUNICIPIO DE ITABORAI",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ",
+        "municipioNome": "Itaboraí",
+        "codigoIbge": "3301900",
+        "codigoUnidade": "985837",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE ITABORAI - RJ"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "AQUISIÇÃO DE VEÍCULO TIPO VAN COM ACESSIBILIDADE",
+    "informacaoComplementar": "- Pregão Eletrônico cadastrado no Município de Itaboraí com o nº 90058/2026;\n- Os descritivos reais dos itens foram elencados no Termo de Referência;\n- Para maiores informações: licitacaoesclarecimentos@itaborai.rj.gov.br\n",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-30T11:47:05"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-09-30T11:47:04",
+    "dataAberturaProposta": "2026-10-01T08:00:00",
+    "dataEncerramentoProposta": "2026-10-16T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-30T11:47:04",
+    "dataAtualizacao": "2026-09-30T11:47:04",
+    "dataAtualizacaoGlobal": "2026-09-30T11:48:05",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/19876424000142/compras/2026/110/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/19876424000142/compras/2026/110/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-31T09:28:28",
+        "cnpj": "19876424000142",
+        "anoCompra": 2026,
+        "sequencialCompra": 110,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL__PE_024.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

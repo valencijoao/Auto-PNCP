@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 6571962.09,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00508903000188-1-002271/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09001205001272026",
+    "linkProcessoEletronico": "https://sei.trf1.jus.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=26257645&infra_sistema=100000100&infra_unidade_atual=110002335&infra_hash=200366ebb390414034abf46ba992fb633983bcb23ac0577d23d729cb7d22eb6f",
+    "anoCompra": 2026,
+    "sequencialCompra": 2271,
+    "numeroCompra": "127",
+    "processo": "0001068-53.2026.4.01.8004",
+    "orgaoEntidade": {
+        "cnpj": "00508903000188",
+        "razaoSocial": "JUSTICA FEDERAL DE PRIMEIRA INSTANCIA",
+        "poderId": "J",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Bahia",
+        "ufSigla": "BA",
+        "municipioNome": "Salvador",
+        "codigoIbge": "2927408",
+        "codigoUnidade": "090012",
+        "nomeUnidade": "JUSTICA FEDERAL DE 1A. INSTANCIA - BA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de veículos, por meio de Sistema de Registro de Preços (SRP).",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-23T04:00:16"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-23T04:00:15",
+    "dataAberturaProposta": "2026-11-23T08:00:00",
+    "dataEncerramentoProposta": "2026-12-04T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-23T04:00:15",
+    "dataAtualizacao": "2026-11-23T04:00:15",
+    "dataAtualizacaoGlobal": "2026-11-23T04:01:11",
+    "usuarioNome": "Compras.gov.br"
+}

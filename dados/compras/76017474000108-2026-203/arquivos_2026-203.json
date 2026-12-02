@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76017474000108/compras/2026/203/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76017474000108/compras/2026/203/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "76017474000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 203,
+        "dataPublicacaoPncp": "2026-11-09T16:09:57",
+        "sequencialDocumento": 1,
+        "titulo": "ANEXO II - MODELO DE PROPOSTA DE PRECOS.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76017474000108/compras/2026/203/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76017474000108/compras/2026/203/arquivos/2",
+        "statusAtivo": true,
+        "cnpj": "76017474000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 203,
+        "dataPublicacaoPncp": "2026-11-09T16:10:58",
+        "sequencialDocumento": 2,
+        "titulo": "ANEXO I - TERMO DE REFERENCIA.pdf",
+        "tipoDocumentoId": 4,
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76017474000108/compras/2026/203/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76017474000108/compras/2026/203/arquivos/3",
+        "statusAtivo": true,
+        "cnpj": "76017474000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 203,
+        "dataPublicacaoPncp": "2026-11-09T16:10:58",
+        "sequencialDocumento": 3,
+        "titulo": "ANEXO IV - MINUTA DO TERMO DE CONTRATO.pdf",
+        "tipoDocumentoId": 3,
+        "tipoDocumentoNome": "Minuta do Contrato",
+        "tipoDocumentoDescricao": "Minuta do Contrato"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76017474000108/compras/2026/203/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76017474000108/compras/2026/203/arquivos/4",
+        "statusAtivo": true,
+        "cnpj": "76017474000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 203,
+        "dataPublicacaoPncp": "2026-11-09T16:10:59",
+        "sequencialDocumento": 4,
+        "titulo": "APENDICE DO ANEXO I - ETP.pdf",
+        "tipoDocumentoId": 7,
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/76017474000108/compras/2026/203/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76017474000108/compras/2026/203/arquivos/5",
+        "statusAtivo": true,
+        "cnpj": "76017474000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 203,
+        "dataPublicacaoPncp": "2026-11-09T16:11:02",
+        "sequencialDocumento": 5,
+        "titulo": "EDITAL PE 48_2026 - AQUISICAO DE VEICULOS AUTOMOTORES.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    }
+]

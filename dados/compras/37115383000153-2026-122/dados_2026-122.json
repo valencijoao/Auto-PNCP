@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "37115383000153-1-000122/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=11320605000382026",
+    "linkProcessoEletronico": "http://www.inb.gov.br/licitacoes",
+    "anoCompra": 2026,
+    "sequencialCompra": 122,
+    "numeroCompra": "38",
+    "processo": "CMANT.M-2026/02/0015",
+    "orgaoEntidade": {
+        "cnpj": "37115383000153",
+        "razaoSocial": "MINISTERIO DE MINAS E ENERGIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio de Janeiro",
+        "codigoUnidade": "113206",
+        "nomeUnidade": "INDUSTRIAS NUCLEARES DO BRASIL S/A",
+        "ufSigla": "RJ",
+        "municipioNome": "Rio de Janeiro",
+        "codigoIbge": "3304557"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Fornecimento de 04 (quatro) conjuntos motobomba acionadas por motores diesel com todos os itens e acessórios necessários para seu funcionamento, posto CIF nas Indústrias Nucleares do Brasil S/A - INB, localizada no município de Caetité/BA, em conformidade com o Termo de Referência. O Edital e suplementos referentes a esta licitação estarão disponíveis no site da INB (www.inb.gov.br/licitacoes).",
+    "informacaoComplementar": "Em caso de eventual divergência existente entre as especificações técnicas descritas no Compras.gov e as especificações constantes deste Edital, prevalecerá sempre o especificado no Edital do certame.",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-21T08:41:41"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-21T08:41:41",
+    "dataAberturaProposta": "2026-09-21T09:00:00",
+    "dataEncerramentoProposta": "2026-10-02T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-21T08:41:41",
+    "dataAtualizacao": "2026-09-21T08:41:41",
+    "dataAtualizacaoGlobal": "2026-09-21T08:42:49",
+    "usuarioNome": "Compras.gov.br"
+}

@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "49325434000150-1-000004/2027",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=38110105000942027",
+    "linkProcessoEletronico": "https://sei.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=143258380",
+    "anoCompra": 2027,
+    "sequencialCompra": 4,
+    "numeroCompra": "94",
+    "processo": "256.00004946/2026-54",
+    "orgaoEntidade": {
+        "cnpj": "49325434000150",
+        "razaoSocial": "FUNDACAO PROF.DR.MANOEL PEDRO PIMENTEL-FUNAP",
+        "poderId": "E",
+        "esferaId": "E"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "ufSigla": "SP",
+        "municipioNome": "São Paulo",
+        "codigoUnidade": "381101",
+        "codigoIbge": "3550308",
+        "nomeUnidade": "ESP-FUND PROF. DR. MANOEL PEDRO PIMENTEL"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 6,
+    "modoDisputaNome": "Fechado-Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Contratação de empresa para fornecimento de gases industriais (GLP, Oxigênio e Mistura Argônio\n/CO²).",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-11T17:36:59"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-11T17:36:59",
+    "dataAberturaProposta": "2026-11-11T18:00:00",
+    "dataEncerramentoProposta": "2026-11-26T08:59:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-11T17:36:59",
+    "dataAtualizacao": "2026-11-11T17:36:59",
+    "dataAtualizacaoGlobal": "2026-11-11T17:38:01",
+    "usuarioNome": "Compras.gov.br"
+}

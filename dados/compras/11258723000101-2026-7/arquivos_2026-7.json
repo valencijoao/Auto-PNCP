@@ -1,0 +1,58 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11258723000101/compras/2026/7/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11258723000101/compras/2026/7/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-18T07:15:37",
+        "cnpj": "11258723000101",
+        "anoCompra": 2026,
+        "sequencialCompra": 7,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL PE 014-2026-SRP - GÁS MEDICINAL",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11258723000101/compras/2026/7/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11258723000101/compras/2026/7/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-18T07:15:37",
+        "cnpj": "11258723000101",
+        "anoCompra": 2026,
+        "sequencialCompra": 7,
+        "sequencialDocumento": 2,
+        "titulo": "Termo de Referência",
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoId": 4,
+        "tipoDocumentoDescricao": "Termo de Referência"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11258723000101/compras/2026/7/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11258723000101/compras/2026/7/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-18T07:15:38",
+        "cnpj": "11258723000101",
+        "anoCompra": 2026,
+        "sequencialCompra": 7,
+        "sequencialDocumento": 3,
+        "titulo": "Certidao de publicação - 2026-08-18T071339.216",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/11258723000101/compras/2026/7/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11258723000101/compras/2026/7/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-18T13:14:33",
+        "cnpj": "11258723000101",
+        "anoCompra": 2026,
+        "sequencialCompra": 7,
+        "sequencialDocumento": 4,
+        "titulo": "PARECER JURIDICO INICIAL",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]

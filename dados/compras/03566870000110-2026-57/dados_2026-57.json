@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 563197.39,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "03566870000110-1-000057/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92733805000502026",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 57,
+    "numeroCompra": "50",
+    "processo": "PAC 2026/004",
+    "orgaoEntidade": {
+        "cnpj": "03566870000110",
+        "razaoSocial": "CONSELHO REGIONAL DE EDUCACAO FISICA DA 2 REGIAO - CREF2/RS",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Sul",
+        "ufSigla": "RS",
+        "municipioNome": "Porto Alegre",
+        "codigoIbge": "4314902",
+        "codigoUnidade": "927338",
+        "nomeUnidade": "CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA 2ª - RS"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Aquisição de 1 um veículo utilitário tipo furgão, teto alto, zero-quilômetro, transformado e adaptado para Van Escritório Móvel, destinado ao atendimento itinerante do CREF2/RS, incluindo o fornecimento do veículo-base, a elaboração do projeto executivo, a execução integral da transformação interna e externa, o fornecimento e a instalação de mobiliário, equipamentos e sistemas auxiliares, a regularização e a homologação perante os órgãos de trânsito, o emplacamento e o licenciamento em nome do C",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-16T09:07:36"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-11-16T09:07:36",
+    "dataAberturaProposta": "2026-11-16T10:00:00",
+    "dataEncerramentoProposta": "2026-11-27T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-11-16T09:07:36",
+    "dataAtualizacao": "2026-11-16T09:21:48",
+    "dataAtualizacaoGlobal": "2026-11-16T09:21:48",
+    "usuarioNome": "Compras.gov.br"
+}

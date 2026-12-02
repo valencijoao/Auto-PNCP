@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01809474000141/compras/2026/12/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01809474000141/compras/2026/12/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-23T11:10:41",
+        "cnpj": "01809474000141",
+        "anoCompra": 2026,
+        "sequencialCompra": 12,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL_PE_-_FORNECIMENTO_DE_OXIG_NIO.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01809474000141/compras/2026/12/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01809474000141/compras/2026/12/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-23T11:26:53",
+        "cnpj": "01809474000141",
+        "anoCompra": 2026,
+        "sequencialCompra": 12,
+        "sequencialDocumento": 2,
+        "titulo": "DFD.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01809474000141/compras/2026/12/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01809474000141/compras/2026/12/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-23T11:27:47",
+        "cnpj": "01809474000141",
+        "anoCompra": 2026,
+        "sequencialCompra": 12,
+        "sequencialDocumento": 3,
+        "titulo": "ESTUDO_T_CNICO_PRELIMINAR.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01809474000141/compras/2026/12/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01809474000141/compras/2026/12/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-23T11:28:43",
+        "cnpj": "01809474000141",
+        "anoCompra": 2026,
+        "sequencialCompra": 12,
+        "sequencialDocumento": 4,
+        "titulo": "TERMO_DE_REFER_NCIA.pdf",
+        "tipoDocumentoId": 4,
+        "tipoDocumentoNome": "Termo de Referência",
+        "tipoDocumentoDescricao": "Termo de Referência"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/01809474000141/compras/2026/12/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01809474000141/compras/2026/12/arquivos/5",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-09-23T11:29:23",
+        "cnpj": "01809474000141",
+        "anoCompra": 2026,
+        "sequencialCompra": 12,
+        "sequencialDocumento": 5,
+        "titulo": "d._COTA__O_OR_AMENTO.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]

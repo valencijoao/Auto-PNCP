@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 85329710.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "26989715000102-1-001729/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=20020005000572026",
+    "linkProcessoEletronico": "https://mpt-cosv2.mpt.mp.br/codin/manutencao.php?consultar=1&numProcesso=623752",
+    "anoCompra": 2026,
+    "sequencialCompra": 1729,
+    "numeroCompra": "57",
+    "processo": "20.02.0001.0005897/2025-49",
+    "orgaoEntidade": {
+        "cnpj": "26989715000102",
+        "razaoSocial": "MINISTERIO PUBLICO DA UNIAO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "nomeUnidade": "PROCURADORIA GERAL DO TRABALHO DF",
+        "codigoIbge": "5300108",
+        "codigoUnidade": "200200"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de preços para aquisição de veículos executivos e operacionais institucionais, para atender a demanda de transporte especializado de membros, servidores e cargas leves, em especial para as operações finalísticas do Ministério Público do Trabalho e partícipes, conforme disposto no Edital e seus anexos.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-26T08:00:57"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-26T08:00:57",
+    "dataAberturaProposta": "2026-11-11T08:00:00",
+    "dataEncerramentoProposta": "2026-11-26T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-26T08:00:57",
+    "dataAtualizacao": "2026-11-10T15:07:16",
+    "dataAtualizacaoGlobal": "2026-11-10T15:07:16",
+    "usuarioNome": "Compras.gov.br"
+}

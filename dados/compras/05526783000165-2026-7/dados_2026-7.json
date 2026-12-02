@@ -1,0 +1,68 @@
+{
+    "valorTotalEstimado": 19985.0,
+    "valorTotalHomologado": 19985.0,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "05526783000165-1-000007/2026",
+    "linkSistemaOrigem": null,
+    "linkProcessoEletronico": "https://sei.cidadania.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=19937596",
+    "anoCompra": 2026,
+    "sequencialCompra": 7,
+    "numeroCompra": "124",
+    "processo": "71000.006881/2026-68",
+    "orgaoEntidade": {
+        "cnpj": "05526783000165",
+        "razaoSocial": "MINISTERIO DA CIDADANIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoIbge": "5300108",
+        "codigoUnidade": "550005",
+        "nomeUnidade": "SUBSECRETARIA DE ASSUNTOS ADMINISTRATIVOS"
+    },
+    "orgaoSubRogado": {
+        "cnpj": "05526783000165",
+        "razaoSocial": "MINISTERIO DA CIDADANIA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeSubRogada": {
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF",
+        "municipioNome": "Brasília",
+        "codigoIbge": "5300108",
+        "codigoUnidade": "550006",
+        "nomeUnidade": "COORDENACAO GERAL DE RECURSOS HUMANOS"
+    },
+    "modalidadeId": 9,
+    "modalidadeNome": "Inexigibilidade",
+    "justificativaPresencial": null,
+    "modoDisputaId": 5,
+    "modoDisputaNome": "Não se aplica",
+    "tipoInstrumentoConvocatorioCodigo": 3,
+    "tipoInstrumentoConvocatorioNome": "Ato que autoriza a Contratação Direta",
+    "amparoLegal": {
+        "nome": "Lei 14.133/2021, Art. 74, III, f",
+        "descricao": "Inexigibilidade de Licitação: f) treinamento e aperfeiçoamento de pessoal",
+        "codigo": 13
+    },
+    "objetoCompra": "Participação de servidores no curso “Os Impactos da Reforma Tributária nos Contratos Administrativos do Novo Sistema Tributário Nacional”, a ser realizado nos dias 26 e 27 de fevereiro de 2026, na modalidade presencial, promovido pelo Instituto Brasil Planeja, no Hotel HPLUS Vision Executive, localizado no SHN Quadra 1, Asa Norte, Brasília/DF, CEP 70.701-000.",
+    "informacaoComplementar": "",
+    "srp": false,
+    "fontesOrcamentarias": [],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-03-03T15:56:57",
+    "dataAberturaProposta": null,
+    "dataEncerramentoProposta": null,
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": true,
+    "dataInclusao": "2026-03-03T15:56:57",
+    "dataAtualizacao": "2026-03-11T10:54:47",
+    "dataAtualizacaoGlobal": "2026-03-11T10:54:47",
+    "usuarioNome": "Compras.gov.br"
+}

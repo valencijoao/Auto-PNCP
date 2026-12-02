@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 107721.7,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "75095679000149-1-000581/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15307905000202026",
+    "linkProcessoEletronico": "https://sei.ufpr.br/sei/web/modulos/pesquisa/md_pesq_processo_exibir.php?acao_externa=md_pesq_processo_exibir&id_orgao_acesso_externo=0&id_procedimento=9380356",
+    "anoCompra": 2026,
+    "sequencialCompra": 581,
+    "numeroCompra": "20",
+    "processo": "23075013445202629",
+    "orgaoEntidade": {
+        "cnpj": "75095679000149",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DO PARANA",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "ufSigla": "PR",
+        "municipioNome": "Curitiba",
+        "codigoIbge": "4106902",
+        "codigoUnidade": "153079",
+        "nomeUnidade": "UNIVERSIDADE FEDERAL DO PARANA"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "codigo": 1,
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns"
+    },
+    "objetoCompra": "Aquisição de reagentes químicos controlados, para atender às necessidades de diversas Unidades da Universidade Federal do Paraná",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-10-20T04:00:29"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-10-20T04:00:29",
+    "dataAberturaProposta": "2026-10-20T08:00:00",
+    "dataEncerramentoProposta": "2026-11-03T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-10-20T04:00:29",
+    "dataAtualizacao": "2026-10-20T04:00:29",
+    "dataAtualizacaoGlobal": "2026-10-20T04:08:02",
+    "usuarioNome": "Compras.gov.br"
+}

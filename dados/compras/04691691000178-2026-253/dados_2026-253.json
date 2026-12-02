@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 355116.34,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "04691691000178-1-000253/2026",
+    "linkSistemaOrigem": "https://compras.empro.com.br/",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 253,
+    "numeroCompra": "3285",
+    "processo": "3285/2026",
+    "orgaoEntidade": {
+        "cnpj": "04691691000178",
+        "razaoSocial": "SERVICO MUNICIPAL AUTONOMO DE AGUA E ESGOTO",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "1",
+        "nomeUnidade": "SERVICO MUNICIPAL AUTONOMO DE AGUA E ESGOTO",
+        "ufSigla": "SP",
+        "municipioNome": "São José do Rio Preto",
+        "codigoIbge": "3549805"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "AQUISIÇÃO DE UM MOTOR ELÉTRICO TRIFÁSICO DE INDUÇÃO, ROTOR DE GAIOLA DE ESQUILO, POTÊNCIA NOMINAL DE 75KW (100CV), 14 POLOS, 440V, 60HZ, CARCAÇA 315G/F PARA O ACIONAMENTO DA BOMBA DE RECIRCULAÇÃO DE LODO NA ETE RIO PRETO",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-16T14:45:08"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-16T14:45:04",
+    "dataAberturaProposta": "2026-09-17T08:30:00",
+    "dataEncerramentoProposta": "2026-09-29T08:30:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-16T14:45:04",
+    "dataAtualizacao": "2026-09-16T14:45:13",
+    "dataAtualizacaoGlobal": "2026-09-16T14:45:13",
+    "usuarioNome": "EMPRO TECNOLOGIA E INFORMACAO"
+}

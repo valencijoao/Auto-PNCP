@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 4333.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00394452000103-1-019152/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16036006002262026",
+    "linkProcessoEletronico": "https://6bcom.eb.mil.br",
+    "anoCompra": 2026,
+    "sequencialCompra": 19152,
+    "numeroCompra": "226",
+    "processo": "64029.005020/2026-89",
+    "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "razaoSocial": "COMANDO DO EXERCITO",
+        "poderId": "E",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Rio Grande do Sul",
+        "codigoUnidade": "160360",
+        "nomeUnidade": "6 BATALHAO DE COMUNICACAO DIVISIONARIO/RS",
+        "ufSigla": "RS",
+        "municipioNome": "Bento Gonçalves",
+        "codigoIbge": "4302105"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 8,
+    "modalidadeNome": "Dispensa",
+    "justificativaPresencial": null,
+    "modoDisputaId": 4,
+    "modoDisputaNome": "Dispensa Com Disputa",
+    "tipoInstrumentoConvocatorioCodigo": 2,
+    "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+    "amparoLegal": {
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "nome": "Lei 14.133/2021, Art. 75, II",
+        "codigo": 19
+    },
+    "objetoCompra": "Aquisição de inversor de 12V para 220V em favor do 6º B Com",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-02T08:03:19"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-02T08:03:18",
+    "dataAberturaProposta": "2026-09-02T08:30:00",
+    "dataEncerramentoProposta": "2026-09-08T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-02T08:03:18",
+    "dataAtualizacao": "2026-09-02T08:03:18",
+    "dataAtualizacaoGlobal": "2026-09-02T08:11:20",
+    "usuarioNome": "Compras.gov.br"
+}

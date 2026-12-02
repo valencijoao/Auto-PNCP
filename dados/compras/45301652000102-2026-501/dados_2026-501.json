@@ -1,0 +1,75 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 3,
+    "orcamentoSigilosoDescricao": "Compra totalmente sigilosa",
+    "numeroControlePNCP": "45301652000102-1-000501/2026",
+    "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]l8HGQEXJT9a2cWx8ya2OEQdP5rQrt3nxQMkyNif/FG7rfXF70Bkt3/QGmMT_tmJNd0lYMC3fpkANAmX3VInvi/_mcN5fS2udBydW2t5RoQA=",
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 501,
+    "numeroCompra": "00000019",
+    "processo": "0000506",
+    "orgaoEntidade": {
+        "cnpj": "45301652000102",
+        "razaoSocial": "MUNICIPIO DE BRODOWSKI",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "São Paulo",
+        "codigoUnidade": "2",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE BRODOWSKI",
+        "ufSigla": "SP",
+        "municipioNome": "Brodowski",
+        "codigoIbge": "3507803"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preços para futura e eventual contratação de empresa especializada para a locação mensal de aparelhos tipo CPAP (Pressão Positiva Contínua nas Vias Aéreas), destinados ao tratamento domiciliar de pacientes atendidos pela Secretaria Municipal de Saúde de Brodowski/SP, incluindo todos os equipamentos, conforme termo de referência.",
+    "informacaoComplementar": null,
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-17T15:38:22"
+        },
+        {
+            "codigo": 3,
+            "nome": "Estadual",
+            "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-17T15:38:22"
+        },
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-17T15:38:22"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-17T15:38:22",
+    "dataAberturaProposta": "2026-08-18T08:00:00",
+    "dataEncerramentoProposta": "2026-08-31T08:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-17T15:38:22",
+    "dataAtualizacao": "2026-08-17T15:38:22",
+    "dataAtualizacaoGlobal": "2026-08-17T15:38:22",
+    "usuarioNome": "BLL Compras"
+}

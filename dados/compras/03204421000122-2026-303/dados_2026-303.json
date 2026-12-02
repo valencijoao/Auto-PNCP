@@ -1,0 +1,63 @@
+{
+    "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+    },
+    "anoCompra": 2026,
+    "dataAberturaProposta": "2026-11-24T08:00:00",
+    "dataAtualizacao": "2026-11-24T04:00:13",
+    "dataAtualizacaoGlobal": "2026-11-24T04:01:29",
+    "dataEncerramentoProposta": "2026-12-08T09:30:00",
+    "dataInclusao": "2026-11-24T04:00:13",
+    "dataPublicacaoPncp": "2026-11-24T04:00:13",
+    "emendaParlamentar": null,
+    "existeResultado": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-11-24T04:00:14"
+        }
+    ],
+    "informacaoComplementar": null,
+    "justificativaPresencial": null,
+    "linkProcessoEletronico": "https://sei.incra.gov.br/sei/controlador_externo.php?acao=usuario_externo_logar&id_orgao_acesso_externo=0",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=37308305000372026",
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "numeroCompra": "37",
+    "numeroControlePNCP": "03204421000122-1-000303/2026",
+    "objetoCompra": "Contratação de  serviços  de engenharia  de cunho geodésicos/cartográficos para medição e demarcação georreferenciada de perímetros e lotes de imóveis afetos a Reforma Agrária.",
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "orgaoEntidade": {
+        "cnpj": "03204421000122",
+        "esferaId": "F",
+        "poderId": "E",
+        "razaoSocial": "INST. NAC. COLON. REFORMA AGRARIA - INCRA"
+    },
+    "orgaoSubRogado": null,
+    "processo": "54000.022799/2026-61",
+    "sequencialCompra": 303,
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "srp": true,
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "unidadeOrgao": {
+        "codigoIbge": "5300108",
+        "codigoUnidade": "373083",
+        "municipioNome": "Brasília",
+        "nomeUnidade": "INCRA-SEDE/DF",
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF"
+    },
+    "unidadeSubRogada": null,
+    "usuarioNome": "Compras.gov.br",
+    "valorTotalEstimado": 29328232.08,
+    "valorTotalHomologado": null
+}

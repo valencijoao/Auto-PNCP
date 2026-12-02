@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 4374000.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "00508903000188-1-001831/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09000305000492026",
+    "linkProcessoEletronico": "https://sei.trf1.jus.br/sei/controlador_externo.php?acao=usuario_externo_logar&id_orgao_acesso_externo=0",
+    "anoCompra": 2026,
+    "sequencialCompra": 1831,
+    "numeroCompra": "49",
+    "processo": "0004620-08.2026.4.01.8010",
+    "orgaoEntidade": {
+        "cnpj": "00508903000188",
+        "razaoSocial": "JUSTICA FEDERAL DE PRIMEIRA INSTANCIA",
+        "poderId": "J",
+        "esferaId": "F"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pará",
+        "codigoUnidade": "090003",
+        "nomeUnidade": "JUSTICA FEDERAL DE PRIMEIRO GRAU - PA",
+        "ufSigla": "PA",
+        "municipioNome": "Belém",
+        "codigoIbge": "1501402"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "Registro de Preços para futura e eventual aquisição de veículos automotores novos, zero quilômetro, do tipo caminhonete pick-up cabine dupla, tração 4x4, e sedan médio de representação, destinados ao apoio das atividades institucionais, transporte de magistrados, servidores e cumprimento de diligências judiciais nas Subseções Judiciárias da Seção Judiciária do Pará, conforme condições, quantidades e exigências estabelecidas no Termo de Referência ",
+    "informacaoComplementar": "Verificar a descrição detalhada dos veículos, constante do item 4 do Termo de Referência.",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 4,
+            "nome": "Federal",
+            "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-09-22T04:00:09"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-22T04:00:09",
+    "dataAberturaProposta": "2026-09-22T08:00:00",
+    "dataEncerramentoProposta": "2026-10-02T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-22T04:00:09",
+    "dataAtualizacao": "2026-09-22T04:00:09",
+    "dataAtualizacaoGlobal": "2026-09-22T04:01:10",
+    "usuarioNome": "Compras.gov.br"
+}

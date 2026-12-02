@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/25086828000135/compras/2026/19/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/25086828000135/compras/2026/19/arquivos/1",
+        "cnpj": "25086828000135",
+        "anoCompra": 2026,
+        "sequencialCompra": 19,
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-11-04T17:09:09",
+        "sequencialDocumento": 1,
+        "titulo": "Edital_PE__Aquisicao_de_Caminhao_ass.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

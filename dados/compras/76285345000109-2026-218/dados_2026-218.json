@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 2574498.32,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "76285345000109-1-000218/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98767705000222026",
+    "linkProcessoEletronico": "https://mandaguari.oxy.elotech.com.br/portaltransparencia/1/licitacoes",
+    "anoCompra": 2026,
+    "sequencialCompra": 218,
+    "numeroCompra": "22",
+    "processo": "68",
+    "orgaoEntidade": {
+        "cnpj": "76285345000109",
+        "razaoSocial": "MUNICIPIO DE MANDAGUARI",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "987677",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE MANDAGUARÍ - PR",
+        "ufSigla": "PR",
+        "municipioNome": "Mandaguari",
+        "codigoIbge": "4114203"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "A AQUISIÇÃO DE VEÍCULOS ZERO QUILÔMETRO VISA ATENDER ÀS DEMANDAS OPERACIONAIS DE DIVERSAS SECRETARIAS E DEPARTAMENTOS DA ADMINISTRAÇÃO PÚBLICA MUNICIPAL DE MANDAGUARI. A MEDIDA TEM COMO OBJETIVO MODERNIZAR A FROTA, REDUZIR CUSTOS COM MANUTENÇÃO, GARANTIR MAIOR EFICIÊNCIA NO ATENDIMENTO À POPULAÇÃO E ASSEGURAR A CONTINUIDADE DOS SERVIÇOS PÚBLICOS ESSENCIAIS",
+    "informacaoComplementar": "\nCaso haja divergência entre o descritivo da Plataforma e o descritivo do termo de referência, sobressai o descritivo do termo de referência.\n",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-27T13:51:38"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-27T13:51:38",
+    "dataAberturaProposta": "2026-08-28T08:00:00",
+    "dataEncerramentoProposta": "2026-09-15T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-27T13:51:38",
+    "dataAtualizacao": "2026-08-27T13:51:38",
+    "dataAtualizacaoGlobal": "2026-08-27T13:56:30",
+    "usuarioNome": "Compras.gov.br"
+}

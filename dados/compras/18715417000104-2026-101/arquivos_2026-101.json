@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18715417000104/compras/2026/101/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18715417000104/compras/2026/101/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "18715417000104",
+        "anoCompra": 2026,
+        "sequencialCompra": 101,
+        "dataPublicacaoPncp": "2026-10-09T10:37:25",
+        "sequencialDocumento": 1,
+        "titulo": "Edital__PE_0292026__Recarga_de_oxigenio.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

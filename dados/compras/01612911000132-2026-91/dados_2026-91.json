@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 163540.55,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "01612911000132-1-000091/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98087805000272026",
+    "linkProcessoEletronico": "https://www.reservadoiguacu.pr.gov.br/licitacao/",
+    "anoCompra": 2026,
+    "sequencialCompra": 91,
+    "numeroCompra": "27",
+    "processo": "2752/2026",
+    "orgaoEntidade": {
+        "cnpj": "01612911000132",
+        "razaoSocial": "MUNICIPIO DE RESERVA DO IGUACU",
+        "poderId": "N",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Paraná",
+        "codigoUnidade": "980878",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE RESERVA DO IGUAÇU-PR",
+        "ufSigla": "PR",
+        "municipioNome": "Reserva do Iguaçu",
+        "codigoIbge": "4121752"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 1,
+    "modoDisputaNome": "Aberto",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I",
+        "codigo": 1
+    },
+    "objetoCompra": "O objeto da presente licitação é o registro de preço para futuro e eventual fornecimento de recargas de gás medicinal e aquisição de cilindros, objetivando atender a demanda da secretaria de saúde conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.",
+    "informacaoComplementar": "MUNICÍPIO DE RESERVA DO IGUAÇU\nPREGÃO ELETRÔNICO Nº 030/2026\nCONTRATAÇÃO PNCP Nº. 027/2026\n(Processo Administrativo n°.  2752/2026)",
+    "srp": true,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-06T13:37:20"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-08-06T13:37:20",
+    "dataAberturaProposta": "2026-08-14T08:00:00",
+    "dataEncerramentoProposta": "2026-08-28T09:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-06T13:37:20",
+    "dataAtualizacao": "2026-08-13T16:34:43",
+    "dataAtualizacaoGlobal": "2026-08-13T16:34:43",
+    "usuarioNome": "Compras.gov.br"
+}

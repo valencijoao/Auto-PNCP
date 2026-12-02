@@ -1,0 +1,72 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44482248000101/compras/2026/43/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44482248000101/compras/2026/43/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-14T13:51:48",
+        "cnpj": "44482248000101",
+        "anoCompra": 2026,
+        "sequencialCompra": 43,
+        "sequencialDocumento": 1,
+        "titulo": "EDITAL.pdf.pdf",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44482248000101/compras/2026/43/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44482248000101/compras/2026/43/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-14T13:51:52",
+        "cnpj": "44482248000101",
+        "anoCompra": 2026,
+        "sequencialCompra": 43,
+        "sequencialDocumento": 2,
+        "titulo": "ETP_LOCACAO_OXIGENIO.pdf.pdf",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoId": 7,
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44482248000101/compras/2026/43/arquivos/3",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44482248000101/compras/2026/43/arquivos/3",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-14T13:51:55",
+        "cnpj": "44482248000101",
+        "anoCompra": 2026,
+        "sequencialCompra": 43,
+        "sequencialDocumento": 3,
+        "titulo": "33_-_EXPEDIENTE_JULGAMENTO_DE_IMPUGNACAO_AUTMED.pd.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44482248000101/compras/2026/43/arquivos/4",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44482248000101/compras/2026/43/arquivos/4",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-14T13:51:56",
+        "cnpj": "44482248000101",
+        "anoCompra": 2026,
+        "sequencialCompra": 43,
+        "sequencialDocumento": 4,
+        "titulo": "RETIFICACAO_EDITAL.pdf.pdf",
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoDescricao": "Outros Documentos"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/44482248000101/compras/2026/43/arquivos/5",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44482248000101/compras/2026/43/arquivos/5",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-08-14T13:51:57",
+        "cnpj": "44482248000101",
+        "anoCompra": 2026,
+        "sequencialCompra": 43,
+        "sequencialDocumento": 5,
+        "titulo": "ETP_RETIFICADO.pdf.pdf",
+        "tipoDocumentoNome": "Estudo Técnico Preliminar",
+        "tipoDocumentoId": 7,
+        "tipoDocumentoDescricao": "Estudo Técnico Preliminar"
+    }
+]

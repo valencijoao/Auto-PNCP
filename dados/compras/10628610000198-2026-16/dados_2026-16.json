@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 0.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "10628610000198-1-000016/2026",
+    "linkSistemaOrigem": null,
+    "linkProcessoEletronico": null,
+    "anoCompra": 2026,
+    "sequencialCompra": 16,
+    "numeroCompra": "15",
+    "processo": "014/2026",
+    "orgaoEntidade": {
+        "cnpj": "10628610000198",
+        "razaoSocial": "FUNDO MUNICIPAL DE SAUDE",
+        "poderId": "E",
+        "esferaId": "M"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Pernambuco",
+        "codigoUnidade": "927969",
+        "nomeUnidade": "FUNDO MUNICIPAL DE SAUDE DE LIMOEIRO - PE",
+        "ufSigla": "PE",
+        "municipioNome": "Limoeiro",
+        "codigoIbge": "2608909"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 12,
+    "modalidadeNome": "Credenciamento",
+    "justificativaPresencial": null,
+    "modoDisputaId": 5,
+    "modoDisputaNome": "Não se aplica",
+    "tipoInstrumentoConvocatorioCodigo": 4,
+    "tipoInstrumentoConvocatorioNome": "Edital de Chamamento Público",
+    "amparoLegal": {
+        "descricao": "Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
+        "nome": "Lei 14.133/2021, Art. 79, I",
+        "codigo": 140
+    },
+    "objetoCompra": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇOS ODONTOLÓGICOS EM UNIDADE ODONTOLÓGICA MÓVEL (UOM) DA SECRETARIA DE SAÚDE DO MUNICÍPIO DE LIMOEIRO-PE, VISANDO O ATENDIMENTO DA DEMANDA POPULACIONAL.",
+    "informacaoComplementar": null,
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 1,
+            "nome": "Não se aplica",
+            "descricao": "Opção destinada às modalidades Leilão (Presencial ou Eletrônico), Credenciamento, Manifestação de Interesse e Pré-qualificação.",
+            "dataInclusao": "2026-09-14T10:34:28"
+        }
+    ],
+    "emendaParlamentar": false,
+    "dataPublicacaoPncp": "2026-09-14T10:34:28",
+    "dataAberturaProposta": "2026-09-14T12:00:00",
+    "dataEncerramentoProposta": "2027-08-26T08:00:00",
+    "situacaoCompraId": 3,
+    "situacaoCompraNome": "Anulada",
+    "existeResultado": false,
+    "dataInclusao": "2026-09-14T10:34:28",
+    "dataAtualizacao": "2026-09-14T11:17:52",
+    "dataAtualizacaoGlobal": "2026-09-14T11:17:52",
+    "usuarioNome": "Compras.gov.br"
+}

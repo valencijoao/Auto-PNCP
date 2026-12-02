@@ -1,0 +1,16 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/18239616000185/compras/2026/147/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18239616000185/compras/2026/147/arquivos/1",
+        "statusAtivo": true,
+        "cnpj": "18239616000185",
+        "anoCompra": 2026,
+        "sequencialCompra": 147,
+        "dataPublicacaoPncp": "2026-11-13T07:49:42",
+        "sequencialDocumento": 1,
+        "titulo": "06 - PREG?O ELETRO 84 - 2026 - AQ. UNIDADE ODONTOM",
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital",
+        "tipoDocumentoId": 2
+    }
+]

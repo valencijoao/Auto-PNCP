@@ -1,0 +1,63 @@
+{
+    "valorTotalEstimado": 667336.0,
+    "valorTotalHomologado": null,
+    "orcamentoSigilosoCodigo": 1,
+    "orcamentoSigilosoDescricao": "Compra sem sigilo",
+    "numeroControlePNCP": "17161837000115-1-000009/2026",
+    "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=93050805000072026",
+    "linkProcessoEletronico": "https://emhur.boavista.rr.gov.br/licitacoes",
+    "anoCompra": 2026,
+    "sequencialCompra": 9,
+    "numeroCompra": "7",
+    "processo": "006310/2026",
+    "orgaoEntidade": {
+        "cnpj": "17161837000115",
+        "esferaId": "N",
+        "razaoSocial": "COMPANHIA DE HABITACAO DO ESTADO DE MINAS GERAIS - COHAB MINAS",
+        "poderId": "N"
+    },
+    "unidadeOrgao": {
+        "ufNome": "Roraima",
+        "ufSigla": "RR",
+        "municipioNome": "Boa Vista",
+        "codigoUnidade": "930508",
+        "nomeUnidade": "MRR-EMPRESA DE DESEN.URBANO E HABITACIONAL",
+        "codigoIbge": "1400100"
+    },
+    "orgaoSubRogado": null,
+    "unidadeSubRogada": null,
+    "modalidadeId": 6,
+    "modalidadeNome": "Pregão - Eletrônico",
+    "justificativaPresencial": null,
+    "modoDisputaId": 3,
+    "modoDisputaNome": "Aberto-Fechado",
+    "tipoInstrumentoConvocatorioCodigo": 1,
+    "tipoInstrumentoConvocatorioNome": "Edital",
+    "amparoLegal": {
+        "nome": "Lei 13.303/2016, Art. 32, IV",
+        "descricao": "Pregão: modalidade de licitação preferencial para a aquisição de bens e serviços comuns, assim considerados aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos pelo edital, por meio de especificações usuais no mercado;",
+        "codigo": 113
+    },
+    "objetoCompra": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE SERVIÇOS DE LEVANTAMENTO TOPOGRÁFICO PLANIMÉTRICO PARA ATENDER AS NECESSIDADES DA EMHUR.",
+    "informacaoComplementar": "Lei N.º 13.303/2016, Regulamento de Licitações e Contratos da EMHUR – RLCE, portaria nº 078/2025-EMHUR, aplicando-se subsidiariamente a Lei n.º 14.133/2021, e demais legislações aplicáveis e pelas condições e exigências constantes do presente Edital .",
+    "srp": false,
+    "fontesOrcamentarias": [
+        {
+            "codigo": 2,
+            "nome": "Municipal",
+            "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+            "dataInclusao": "2026-08-20T11:12:25"
+        }
+    ],
+    "emendaParlamentar": null,
+    "dataPublicacaoPncp": "2026-08-20T11:12:25",
+    "dataAberturaProposta": "2026-09-30T10:00:00",
+    "dataEncerramentoProposta": "2026-10-22T10:00:00",
+    "situacaoCompraId": 1,
+    "situacaoCompraNome": "Divulgada no PNCP",
+    "existeResultado": false,
+    "dataInclusao": "2026-08-20T11:12:25",
+    "dataAtualizacao": "2026-09-29T14:27:48",
+    "dataAtualizacaoGlobal": "2026-09-29T14:27:48",
+    "usuarioNome": "Compras.gov.br"
+}

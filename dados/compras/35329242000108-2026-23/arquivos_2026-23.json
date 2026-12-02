@@ -1,0 +1,30 @@
+[
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/35329242000108/compras/2026/23/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/35329242000108/compras/2026/23/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-05T14:48:59",
+        "cnpj": "35329242000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 23,
+        "sequencialDocumento": 1,
+        "titulo": "Edital PE 1-2026 PGE-PE - fornec. Gerador com instalacao.pdf",
+        "tipoDocumentoId": 2,
+        "tipoDocumentoNome": "Edital",
+        "tipoDocumentoDescricao": "Edital"
+    },
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/35329242000108/compras/2026/23/arquivos/2",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/35329242000108/compras/2026/23/arquivos/2",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-10-05T14:50:01",
+        "cnpj": "35329242000108",
+        "anoCompra": 2026,
+        "sequencialCompra": 23,
+        "sequencialDocumento": 2,
+        "titulo": "Aviso_de_Licitacao_Proc.0017.2026.CPL.PE.0002.PGEPE_PE_1-2026 Gerador.pdf",
+        "tipoDocumentoId": 16,
+        "tipoDocumentoNome": "Outros Documentos",
+        "tipoDocumentoDescricao": "Outros Documentos"
+    }
+]
